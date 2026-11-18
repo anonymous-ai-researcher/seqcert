@@ -1,0 +1,259 @@
+circuit,init,k,method,status,time,tail
+iscas99-b17,zero,1,dsec,EQ,12.949,Networks are equivalent.  Time =    12.79 sec
+iscas99-b17,zero,1,pdr,UNDECIDED,600.302,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.13 sec
+iscas99-b17,zero,1,dprove,EQ,13.189,Reached local conflict limit (2000). | Networks are equivalent.  Time =    11.40 sec
+iscas99-b17,zero,2,dsec,EQ,10.903,Networks are equivalent.  Time =    10.76 sec
+iscas99-b17,zero,2,pdr,UNDECIDED,600.265,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.11 sec
+iscas99-b17,zero,2,dprove,EQ,13.82,Reached local conflict limit (2000). | Networks are equivalent.  Time =    12.01 sec
+iscas99-b17,zero,3,dsec,EQ,12.457,Networks are equivalent.  Time =    12.30 sec
+iscas99-b17,zero,3,pdr,UNDECIDED,600.268,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.13 sec
+iscas99-b17,zero,3,dprove,EQ,15.367,Reached local conflict limit (2000). | Networks are equivalent.  Time =    12.46 sec
+iscas99-b17,zero,4,dsec,EQ,13.341,Networks are equivalent.  Time =    13.18 sec
+iscas99-b17,zero,4,pdr,UNDECIDED,600.286,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.12 sec
+iscas99-b17,zero,4,dprove,EQ,15.334,Reached local conflict limit (2000). | Networks are equivalent.  Time =    13.43 sec
+iscas99-b17,zero,6,dsec,EQ,12.656,Networks are equivalent.  Time =    12.51 sec
+iscas99-b17,zero,6,pdr,UNDECIDED,600.278,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.13 sec
+iscas99-b17,zero,6,dprove,EQ,14.416,Reached local conflict limit (2000). | Networks are equivalent.  Time =    12.74 sec
+iscas99-b17,rand,1,dsec,EQ,18.332,Networks are equivalent.  Time =    18.17 sec
+iscas99-b17,rand,1,pdr,EQ,293.503,Verification of invariant with 5903 clauses was successful.  Time =     1.50 sec | Property proved.  Time =   293.33 sec
+iscas99-b17,rand,1,dprove,EQ,21.104,Reached local conflict limit (2000). | Networks are equivalent.  Time =    16.85 sec
+iscas99-b17,rand,2,dsec,EQ,20.759,Networks are equivalent.  Time =    20.60 sec
+iscas99-b17,rand,2,pdr,EQ,182.596,Verification of invariant with 4378 clauses was successful.  Time =     0.61 sec | Property proved.  Time =   182.46 sec
+iscas99-b17,rand,2,dprove,EQ,25.386,Reached local conflict limit (2000). | Networks are equivalent.  Time =    19.11 sec
+iscas99-b17,rand,3,dsec,EQ,20.398,Networks are equivalent.  Time =    20.25 sec
+iscas99-b17,rand,3,pdr,EQ,219.68,Verification of invariant with 4327 clauses was successful.  Time =     0.65 sec | Property proved.  Time =   219.50 sec
+iscas99-b17,rand,3,dprove,EQ,24.321,Reached local conflict limit (2000). | Networks are equivalent.  Time =    19.87 sec
+iscas99-b17,rand,4,dsec,EQ,17.123,Networks are equivalent.  Time =    16.96 sec
+iscas99-b17,rand,4,pdr,EQ,268.924,Verification of invariant with 5290 clauses was successful.  Time =     0.89 sec | Property proved.  Time =   268.77 sec
+iscas99-b17,rand,4,dprove,EQ,21.108,Reached local conflict limit (2000). | Networks are equivalent.  Time =    16.66 sec
+iscas99-b17,rand,6,dsec,EQ,17.679,Networks are equivalent.  Time =    17.46 sec
+iscas99-b17,rand,6,pdr,EQ,179.503,Verification of invariant with 4183 clauses was successful.  Time =     0.51 sec | Property proved.  Time =   179.36 sec
+iscas99-b17,rand,6,dprove,EQ,23.76,Reached local conflict limit (2000). | Networks are equivalent.  Time =    17.57 sec
+iscas99-b18,zero,1,dsec,EQ,21.724,Networks are equivalent.  Time =    21.29 sec
+iscas99-b18,zero,1,pdr,UNDECIDED,600.593,Reached timeout (600 seconds) in frame 11. | Property UNDECIDED.  Time =   600.23 sec
+iscas99-b18,zero,1,dprove,EQ,24.668,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    21.28 sec
+iscas99-b18,zero,2,dsec,UNDECIDED,446.708,"Networks are UNDECIDED.   Time =   446.21 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas99-b18,zero,2,pdr,UNDECIDED,600.667,Reached timeout (600 seconds) in frame 11. | Property UNDECIDED.  Time =   600.30 sec
+iscas99-b18,zero,2,dprove,TIMEOUT,630.143,No output failed in 19 frames.  Time =     4.37 sec | Reached limit on the number of timeframes (20).
+iscas99-b18,zero,3,dsec,EQ,21.546,Networks are equivalent.  Time =    20.99 sec
+iscas99-b18,zero,3,pdr,UNDECIDED,600.625,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.24 sec
+iscas99-b18,zero,3,dprove,EQ,25.162,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    21.25 sec
+iscas99-b18,zero,4,dsec,EQ,21.546,Networks are equivalent.  Time =    21.08 sec
+iscas99-b18,zero,4,pdr,UNDECIDED,600.597,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.24 sec
+iscas99-b18,zero,4,dprove,EQ,24.346,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    20.67 sec
+iscas99-b18,zero,6,dsec,EQ,22.097,Networks are equivalent.  Time =    21.68 sec
+iscas99-b18,zero,6,pdr,UNDECIDED,600.639,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.25 sec
+iscas99-b18,zero,6,dprove,EQ,26.329,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    22.87 sec
+iscas99-b18,rand,1,dsec,TIMEOUT,630.133,
+iscas99-b18,rand,1,pdr,UNDECIDED,600.633,Reached timeout (600 seconds) in frame 14. | Property UNDECIDED.  Time =   600.27 sec
+iscas99-b18,rand,1,dprove,TIMEOUT,630.145,No output failed in 15 frames.  Time =     4.11 sec | Reached local conflict limit (2000).
+iscas99-b18,rand,2,dsec,TIMEOUT,630.145,
+iscas99-b18,rand,2,pdr,UNDECIDED,600.773,Reached timeout (600 seconds) in frame 9. | Property UNDECIDED.  Time =   600.31 sec
+iscas99-b18,rand,2,dprove,TIMEOUT,630.148,No output failed in 15 frames.  Time =     3.88 sec | Reached local conflict limit (2000).
+iscas99-b18,rand,3,dsec,TIMEOUT,630.144,
+iscas99-b18,rand,3,pdr,UNDECIDED,600.667,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.26 sec
+iscas99-b18,rand,3,dprove,TIMEOUT,630.147,No output failed in 15 frames.  Time =     3.07 sec | Reached local conflict limit (2000).
+iscas99-b18,rand,4,dsec,TIMEOUT,630.137,
+iscas99-b18,rand,4,pdr,UNDECIDED,600.647,Reached timeout (600 seconds) in frame 9. | Property UNDECIDED.  Time =   600.22 sec
+iscas99-b18,rand,4,dprove,TIMEOUT,630.143,No output failed in 15 frames.  Time =     3.80 sec | Reached local conflict limit (2000).
+iscas99-b18,rand,6,dsec,TIMEOUT,630.141,
+iscas99-b18,rand,6,pdr,UNDECIDED,600.759,Reached timeout (600 seconds) in frame 15. | Property UNDECIDED.  Time =   600.27 sec
+iscas99-b18,rand,6,dprove,TIMEOUT,630.137,No output failed in 15 frames.  Time =     3.29 sec | Reached local conflict limit (2000).
+iscas99-b19,zero,1,dsec,EQ,57.405,Networks are equivalent.  Time =    56.55 sec
+iscas99-b19,zero,1,pdr,UNDECIDED,601.17,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.42 sec
+iscas99-b19,zero,1,dprove,EQ,65.85,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    58.38 sec
+iscas99-b19,zero,2,dsec,EQ,64.541,Networks are equivalent.  Time =    63.66 sec
+iscas99-b19,zero,2,pdr,UNDECIDED,601.059,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.34 sec
+iscas99-b19,zero,2,dprove,EQ,72.006,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    64.06 sec
+iscas99-b19,zero,3,dsec,EQ,68.844,Networks are equivalent.  Time =    67.64 sec
+iscas99-b19,zero,3,pdr,UNDECIDED,601.12,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.37 sec
+iscas99-b19,zero,3,dprove,EQ,71.195,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    64.06 sec
+iscas99-b19,zero,4,dsec,EQ,67.335,Networks are equivalent.  Time =    66.38 sec
+iscas99-b19,zero,4,pdr,UNDECIDED,601.33,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.35 sec
+iscas99-b19,zero,4,dprove,EQ,75.149,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    67.61 sec
+iscas99-b19,zero,6,dsec,EQ,66.012,Networks are equivalent.  Time =    65.12 sec
+iscas99-b19,zero,6,pdr,UNDECIDED,601.239,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.38 sec
+iscas99-b19,zero,6,dprove,EQ,74.854,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    66.90 sec
+iscas99-b19,rand,1,dsec,TIMEOUT,630.123,
+iscas99-b19,rand,1,pdr,UNDECIDED,601.308,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.49 sec
+iscas99-b19,rand,1,dprove,TIMEOUT,630.121,No output failed in 12 frames.  Time =     6.19 sec | Reached local conflict limit (2000).
+iscas99-b19,rand,2,dsec,TIMEOUT,630.14,
+iscas99-b19,rand,2,pdr,UNDECIDED,601.185,Reached timeout (600 seconds) in frame 9. | Property UNDECIDED.  Time =   600.39 sec
+iscas99-b19,rand,2,dprove,TIMEOUT,630.151,No output failed in 12 frames.  Time =     6.77 sec | Reached local conflict limit (2000).
+iscas99-b19,rand,3,dsec,TIMEOUT,630.14,
+iscas99-b19,rand,3,pdr,UNDECIDED,601.275,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.38 sec
+iscas99-b19,rand,3,dprove,TIMEOUT,630.145,No output failed in 12 frames.  Time =     5.65 sec | Reached local conflict limit (2000).
+iscas99-b19,rand,4,dsec,TIMEOUT,630.145,
+iscas99-b19,rand,4,pdr,UNDECIDED,601.433,Reached timeout (600 seconds) in frame 11. | Property UNDECIDED.  Time =   600.59 sec
+iscas99-b19,rand,4,dprove,TIMEOUT,630.127,No output failed in 12 frames.  Time =     6.29 sec | Reached local conflict limit (2000).
+iscas99-b19,rand,6,dsec,TIMEOUT,630.124,
+iscas99-b19,rand,6,pdr,UNDECIDED,601.145,Reached timeout (600 seconds) in frame 9. | Property UNDECIDED.  Time =   600.36 sec
+iscas99-b19,rand,6,dprove,TIMEOUT,630.154,No output failed in 12 frames.  Time =     5.68 sec | Reached local conflict limit (2000).
+iwls05-ac97_ctrl,zero,1,dsec,EQ,36.156,Networks are equivalent.  Time =    35.98 sec
+iwls05-ac97_ctrl,zero,1,pdr,UNDECIDED,600.209,Reached timeout (600 seconds) in frame 15. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-ac97_ctrl,zero,1,dprove,EQ,41.224,Reached local conflict limit (2000). | Networks are equivalent.  Time =    40.95 sec
+iwls05-ac97_ctrl,zero,2,dsec,UNDECIDED,130.16,"Networks are UNDECIDED.   Time =   129.96 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-ac97_ctrl,zero,2,pdr,UNDECIDED,600.309,Reached timeout (600 seconds) in frame 15. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-ac97_ctrl,zero,2,dprove,TIMEOUT,630.199,No output failed in 5 frames.  Time =     0.11 sec | Reached local conflict limit (2000).
+iwls05-ac97_ctrl,rand,1,dsec,EQ,27.182,Networks are equivalent.  Time =    27.03 sec
+iwls05-ac97_ctrl,rand,1,pdr,UNDECIDED,600.2,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-ac97_ctrl,rand,1,dprove,EQ,25.263,Reached local conflict limit (2000). | Networks are equivalent.  Time =    24.76 sec
+iwls05-ac97_ctrl,rand,2,dsec,EQ,26.472,Networks are equivalent.  Time =    26.34 sec
+iwls05-ac97_ctrl,rand,2,pdr,UNDECIDED,600.209,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.05 sec
+iwls05-ac97_ctrl,rand,2,dprove,EQ,26.235,Reached local conflict limit (2000). | Networks are equivalent.  Time =    25.82 sec
+iwls05-ac97_ctrl,rand,3,dsec,EQ,31.898,Networks are equivalent.  Time =    31.71 sec
+iwls05-ac97_ctrl,rand,3,pdr,UNDECIDED,600.189,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.04 sec
+iwls05-ac97_ctrl,rand,3,dprove,EQ,31.877,Reached local conflict limit (2000). | Networks are equivalent.  Time =    31.36 sec
+iwls05-ac97_ctrl,rand,4,dsec,EQ,30.405,Networks are equivalent.  Time =    30.19 sec
+iwls05-ac97_ctrl,rand,4,pdr,UNDECIDED,600.278,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-ac97_ctrl,rand,4,dprove,EQ,28.795,Reached local conflict limit (2000). | Networks are equivalent.  Time =    28.31 sec
+iwls05-ethernet,zero,1,dsec,TIMEOUT,630.113,
+iwls05-ethernet,zero,1,pdr,UNDECIDED,600.921,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.25 sec
+iwls05-ethernet,zero,1,dprove,TIMEOUT,630.173,No output failed in 2 frames.  Time =     0.33 sec | Reached local conflict limit (2000).
+iwls05-ethernet,zero,2,dsec,TIMEOUT,630.141,
+iwls05-ethernet,zero,2,pdr,UNDECIDED,600.638,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.18 sec
+iwls05-ethernet,zero,2,dprove,TIMEOUT,630.142,No output failed in 2 frames.  Time =     0.20 sec | Reached local conflict limit (2000).
+iwls05-ethernet,zero,3,dsec,TIMEOUT,630.138,
+iwls05-ethernet,zero,3,pdr,UNDECIDED,600.786,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.24 sec
+iwls05-ethernet,zero,3,dprove,TIMEOUT,630.151,No output failed in 2 frames.  Time =     0.25 sec | Reached local conflict limit (2000).
+iwls05-ethernet,zero,4,dsec,TIMEOUT,630.137,
+iwls05-ethernet,zero,4,pdr,UNDECIDED,600.956,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.29 sec
+iwls05-ethernet,zero,4,dprove,TIMEOUT,630.145,No output failed in 2 frames.  Time =     0.25 sec | Reached local conflict limit (2000).
+iwls05-ethernet,zero,6,dsec,TIMEOUT,630.143,
+iwls05-ethernet,zero,6,pdr,UNDECIDED,600.743,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.16 sec
+iwls05-ethernet,zero,6,dprove,TIMEOUT,630.143,No output failed in 2 frames.  Time =     0.21 sec | Reached local conflict limit (2000).
+iwls05-ethernet,rand,1,dsec,TIMEOUT,630.128,
+iwls05-ethernet,rand,1,pdr,UNDECIDED,600.863,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.21 sec
+iwls05-ethernet,rand,1,dprove,TIMEOUT,630.147,No output failed in 2 frames.  Time =     0.31 sec | Reached local conflict limit (2000).
+iwls05-ethernet,rand,2,dsec,TIMEOUT,630.135,
+iwls05-ethernet,rand,2,pdr,UNDECIDED,600.788,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.19 sec
+iwls05-ethernet,rand,2,dprove,EQ,559.115,Reached local conflict limit (2000). | Networks are equivalent.  Time =   557.60 sec
+iwls05-ethernet,rand,3,dsec,TIMEOUT,630.113,
+iwls05-ethernet,rand,3,pdr,UNDECIDED,600.894,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.21 sec
+iwls05-ethernet,rand,3,dprove,TIMEOUT,630.14,No output failed in 2 frames.  Time =     0.35 sec | Reached local conflict limit (2000).
+iwls05-ethernet,rand,4,dsec,EQ,602.365,Networks are equivalent.  Time =   601.72 sec
+iwls05-ethernet,rand,4,pdr,UNDECIDED,600.768,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.17 sec
+iwls05-ethernet,rand,4,dprove,EQ,597.1,Reached local conflict limit (2000). | Networks are equivalent.  Time =   595.45 sec
+iwls05-ethernet,rand,6,dsec,EQ,510.712,Networks are equivalent.  Time =   509.72 sec
+iwls05-ethernet,rand,6,pdr,UNDECIDED,601.069,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.23 sec
+iwls05-ethernet,rand,6,dprove,TIMEOUT,630.154,No output failed in 2 frames.  Time =     0.30 sec | Reached local conflict limit (2000).
+iwls05-mem_ctrl,zero,1,dsec,EQ,22.955,Networks are equivalent.  Time =    22.75 sec
+iwls05-mem_ctrl,zero,1,pdr,UNDECIDED,601.481,Reached timeout (600 seconds) in frame 254. | Property UNDECIDED.  Time =   601.26 sec
+iwls05-mem_ctrl,zero,1,dprove,EQ,22.835,Reached local conflict limit (2000). | Networks are equivalent.  Time =    22.41 sec
+iwls05-mem_ctrl,zero,2,dsec,EQ,16.732,Networks are equivalent.  Time =    16.55 sec
+iwls05-mem_ctrl,zero,2,pdr,UNDECIDED,600.628,Reached timeout (600 seconds) in frame 174. | Property UNDECIDED.  Time =   600.42 sec
+iwls05-mem_ctrl,zero,2,dprove,EQ,18.881,Reached local conflict limit (2000). | Networks are equivalent.  Time =    18.54 sec
+iwls05-mem_ctrl,zero,3,dsec,EQ,23.484,Networks are equivalent.  Time =    23.17 sec
+iwls05-mem_ctrl,zero,3,pdr,UNDECIDED,600.638,Reached timeout (600 seconds) in frame 113. | Property UNDECIDED.  Time =   600.31 sec
+iwls05-mem_ctrl,zero,3,dprove,EQ,20.823,Reached local conflict limit (2000). | Networks are equivalent.  Time =    20.25 sec
+iwls05-mem_ctrl,zero,4,dsec,EQ,22.095,Networks are equivalent.  Time =    21.78 sec
+iwls05-mem_ctrl,zero,4,pdr,UNDECIDED,600.64,Reached timeout (600 seconds) in frame 124. | Property UNDECIDED.  Time =   600.35 sec
+iwls05-mem_ctrl,zero,4,dprove,EQ,22.77,Reached local conflict limit (2000). | Networks are equivalent.  Time =    22.35 sec
+iwls05-mem_ctrl,zero,6,dsec,EQ,17.295,Networks are equivalent.  Time =    17.12 sec
+iwls05-mem_ctrl,zero,6,pdr,UNDECIDED,600.694,Reached timeout (600 seconds) in frame 142. | Property UNDECIDED.  Time =   600.39 sec
+iwls05-mem_ctrl,zero,6,dprove,EQ,20.525,Reached local conflict limit (2000). | Networks are equivalent.  Time =    19.96 sec
+iwls05-mem_ctrl,rand,1,dsec,EQ,20.862,Networks are equivalent.  Time =    20.66 sec
+iwls05-mem_ctrl,rand,1,pdr,UNDECIDED,600.635,Reached timeout (600 seconds) in frame 162. | Property UNDECIDED.  Time =   600.42 sec
+iwls05-mem_ctrl,rand,1,dprove,EQ,20.998,Reached local conflict limit (2000). | Networks are equivalent.  Time =    20.39 sec
+iwls05-mem_ctrl,rand,2,dsec,EQ,17.698,Networks are equivalent.  Time =    17.48 sec
+iwls05-mem_ctrl,rand,2,pdr,UNDECIDED,600.598,Reached timeout (600 seconds) in frame 101. | Property UNDECIDED.  Time =   600.30 sec
+iwls05-mem_ctrl,rand,2,dprove,EQ,18.757,Reached local conflict limit (2000). | Networks are equivalent.  Time =    17.98 sec
+iwls05-mem_ctrl,rand,3,dsec,EQ,22.711,Networks are equivalent.  Time =    22.49 sec
+iwls05-mem_ctrl,rand,3,pdr,UNDECIDED,600.846,Reached timeout (600 seconds) in frame 171. | Property UNDECIDED.  Time =   600.49 sec
+iwls05-mem_ctrl,rand,3,dprove,EQ,22.064,Reached local conflict limit (2000). | Networks are equivalent.  Time =    21.41 sec
+iwls05-mem_ctrl,rand,4,dsec,EQ,20.519,Networks are equivalent.  Time =    20.17 sec
+iwls05-mem_ctrl,rand,4,pdr,UNDECIDED,600.69,Reached timeout (600 seconds) in frame 98. | Property UNDECIDED.  Time =   600.34 sec
+iwls05-mem_ctrl,rand,4,dprove,EQ,20.118,Reached local conflict limit (2000). | Networks are equivalent.  Time =    19.51 sec
+iwls05-mem_ctrl,rand,6,dsec,EQ,19.986,Networks are equivalent.  Time =    19.70 sec
+iwls05-mem_ctrl,rand,6,pdr,UNDECIDED,600.798,Reached timeout (600 seconds) in frame 157. | Property UNDECIDED.  Time =   600.43 sec
+iwls05-mem_ctrl,rand,6,dprove,EQ,16.99,Reached local conflict limit (2000). | Networks are equivalent.  Time =    16.38 sec
+iwls05-pci,zero,1,dsec,UNDECIDED,612.084,"Networks are UNDECIDED.   Time =   611.73 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,zero,1,pdr,UNDECIDED,600.395,Reached timeout (600 seconds) in frame 21. | Property UNDECIDED.  Time =   600.15 sec
+iwls05-pci,zero,1,dprove,TIMEOUT,630.145,No output failed in 8 frames.  Time =     0.25 sec | Reached local conflict limit (2000).
+iwls05-pci,zero,2,dsec,TIMEOUT,630.145,
+iwls05-pci,zero,2,pdr,UNDECIDED,600.389,Reached timeout (600 seconds) in frame 20. | Property UNDECIDED.  Time =   600.14 sec
+iwls05-pci,zero,2,dprove,TIMEOUT,630.155,No output failed in 7 frames.  Time =     0.14 sec | Reached local conflict limit (2000).
+iwls05-pci,zero,3,dsec,TIMEOUT,630.154,
+iwls05-pci,zero,3,pdr,UNDECIDED,600.344,Reached timeout (600 seconds) in frame 19. | Property UNDECIDED.  Time =   600.15 sec
+iwls05-pci,zero,3,dprove,TIMEOUT,630.164,No output failed in 7 frames.  Time =     0.13 sec | Reached local conflict limit (2000).
+iwls05-pci,zero,4,dsec,TIMEOUT,630.146,
+iwls05-pci,zero,4,pdr,UNDECIDED,600.51,Reached timeout (600 seconds) in frame 20. | Property UNDECIDED.  Time =   600.17 sec
+iwls05-pci,zero,4,dprove,TIMEOUT,630.127,No output failed in 7 frames.  Time =     0.12 sec | Reached local conflict limit (2000).
+iwls05-pci,zero,6,dsec,UNDECIDED,604.628,"Networks are UNDECIDED.   Time =   604.37 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,zero,6,pdr,UNDECIDED,600.467,Reached timeout (600 seconds) in frame 20. | Property UNDECIDED.  Time =   600.15 sec
+iwls05-pci,zero,6,dprove,TIMEOUT,630.124,No output failed in 0 frames.  Time =     0.09 sec | Reached local conflict limit (2000).
+iwls05-pci,rand,1,dsec,UNDECIDED,606.265,"Networks are UNDECIDED.   Time =   605.77 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,rand,1,pdr,UNDECIDED,600.602,Reached timeout (600 seconds) in frame 14. | Property UNDECIDED.  Time =   600.14 sec
+iwls05-pci,rand,1,dprove,TIMEOUT,630.133,No output failed in 4 frames.  Time =     0.54 sec | Reached local conflict limit (2000).
+iwls05-pci,rand,2,dsec,TIMEOUT,630.114,
+iwls05-pci,rand,2,pdr,UNDECIDED,600.572,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.11 sec
+iwls05-pci,rand,2,dprove,TIMEOUT,630.135,No output failed in 4 frames.  Time =     0.54 sec | Reached local conflict limit (2000).
+iwls05-pci,rand,3,dsec,UNDECIDED,569.113,"Networks are UNDECIDED.   Time =   568.65 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,rand,3,pdr,UNDECIDED,600.535,Reached timeout (600 seconds) in frame 14. | Property UNDECIDED.  Time =   600.10 sec
+iwls05-pci,rand,3,dprove,TIMEOUT,630.128,No output failed in 4 frames.  Time =     0.35 sec | Reached local conflict limit (2000).
+iwls05-pci,rand,4,dsec,UNDECIDED,597.503,"Networks are UNDECIDED.   Time =   597.19 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,rand,4,pdr,UNDECIDED,600.431,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-pci,rand,4,dprove,TIMEOUT,630.142,No output failed in 3 frames.  Time =     0.13 sec | Reached local conflict limit (2000).
+iwls05-pci,rand,6,dsec,UNDECIDED,473.679,"Networks are UNDECIDED.   Time =   473.44 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,rand,6,pdr,UNDECIDED,600.289,Reached timeout (600 seconds) in frame 15. | Property UNDECIDED.  Time =   600.09 sec
+iwls05-pci,rand,6,dprove,TIMEOUT,630.133,No output failed in 3 frames.  Time =     0.12 sec | Reached local conflict limit (2000).
+iwls05-tv80,zero,1,dsec,EQ,11.161,Networks are equivalent.  Time =    11.03 sec
+iwls05-tv80,zero,1,pdr,UNDECIDED,600.15,Reached timeout (600 seconds) in frame 11. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-tv80,zero,1,dprove,EQ,13.82,Reached local conflict limit (2000). | Networks are equivalent.  Time =    11.54 sec
+iwls05-tv80,zero,2,dsec,EQ,11.446,Networks are equivalent.  Time =    11.23 sec
+iwls05-tv80,zero,2,pdr,UNDECIDED,600.128,Reached timeout (600 seconds) in frame 11. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-tv80,zero,2,dprove,EQ,12.574,Reached local conflict limit (2000). | Networks are equivalent.  Time =    10.80 sec
+iwls05-tv80,zero,3,dsec,NEQ,0.099,Networks are NOT EQUIVALENT.  Time =     0.00 sec
+iwls05-tv80,zero,3,pdr,NEQ,0.309,"Output 0 of miter ""work/bench/iwls05-tv80__zero_work/big/stage1/iwls05-tv80__zero__chain3_miter"" was asserted in frame 0.  Time =     0.14 sec"
+iwls05-tv80,zero,3,dprove,NEQ,0.322,"Output 0 of miter ""work/bench/iwls05-tv80__zero_work/big/stage1/iwls05-tv80__zero__chain3_miter"" was asserted in frame 0. Time =     0.11 sec | Networks are not equivalent."
+iwls05-tv80,zero,4,dsec,NEQ,0.156,Networks are NOT EQUIVALENT.  Time =     0.00 sec
+iwls05-tv80,zero,4,pdr,NEQ,0.175,"Output 0 of miter ""work/bench/iwls05-tv80__zero_work/big/stage1/iwls05-tv80__zero__chain4_miter"" was asserted in frame 0.  Time =     0.07 sec"
+iwls05-tv80,zero,4,dprove,NEQ,0.215,"Output 0 of miter ""work/bench/iwls05-tv80__zero_work/big/stage1/iwls05-tv80__zero__chain4_miter"" was asserted in frame 0. Time =     0.04 sec | Networks are not equivalent."
+iwls05-tv80,zero,6,dsec,NEQ,0.176,Networks are NOT EQUIVALENT.  Time =     0.01 sec
+iwls05-tv80,zero,6,pdr,NEQ,0.195,"Output 0 of miter ""work/bench/iwls05-tv80__zero_work/big/stage1/iwls05-tv80__zero__chain6_miter"" was asserted in frame 0.  Time =     0.08 sec"
+iwls05-tv80,zero,6,dprove,NEQ,0.292,"Output 0 of miter ""work/bench/iwls05-tv80__zero_work/big/stage1/iwls05-tv80__zero__chain6_miter"" was asserted in frame 0. Time =     0.09 sec | Networks are not equivalent."
+iwls05-tv80,rand,1,dsec,EQ,9.888,Networks are equivalent.  Time =     9.72 sec
+iwls05-tv80,rand,1,pdr,UNDECIDED,600.205,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-tv80,rand,1,dprove,EQ,12.124,Reached local conflict limit (2000). | Networks are equivalent.  Time =    10.60 sec
+iwls05-tv80,rand,2,dsec,EQ,9.931,Networks are equivalent.  Time =     9.83 sec
+iwls05-tv80,rand,2,pdr,UNDECIDED,600.219,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-tv80,rand,2,dprove,EQ,13.392,Reached local conflict limit (2000). | Networks are equivalent.  Time =    12.10 sec
+iwls05-tv80,rand,3,dsec,EQ,12.983,Networks are equivalent.  Time =    12.87 sec
+iwls05-tv80,rand,3,pdr,UNDECIDED,600.13,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.05 sec
+iwls05-tv80,rand,3,dprove,EQ,15.281,Reached local conflict limit (2000). | Networks are equivalent.  Time =    12.75 sec
+iwls05-tv80,rand,4,dsec,EQ,10.101,Networks are equivalent.  Time =     9.96 sec
+iwls05-tv80,rand,4,pdr,UNDECIDED,600.257,Reached timeout (600 seconds) in frame 11. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-tv80,rand,4,dprove,EQ,14.206,Reached local conflict limit (2000). | Networks are equivalent.  Time =    11.65 sec
+iwls05-tv80,rand,6,dsec,EQ,13.494,Networks are equivalent.  Time =    13.29 sec
+iwls05-tv80,rand,6,pdr,UNDECIDED,600.132,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.05 sec
+iwls05-tv80,rand,6,dprove,EQ,13.828,Reached local conflict limit (2000). | Networks are equivalent.  Time =    11.57 sec
+iwls05-wb_conmax,zero,1,dsec,EQ,68.566,Networks are equivalent.  Time =    68.23 sec
+iwls05-wb_conmax,zero,1,pdr,EQ,516.731,Verification of invariant with 1882 clauses was successful.  Time =     0.71 sec | Property proved.  Time =   516.39 sec
+iwls05-wb_conmax,zero,1,dprove,EQ,70.325,Reached local conflict limit (2000). | Networks are equivalent.  Time =    69.58 sec
+iwls05-wb_conmax,zero,2,dsec,EQ,72.138,Networks are equivalent.  Time =    71.83 sec
+iwls05-wb_conmax,zero,2,pdr,EQ,454.448,Verification of invariant with 1887 clauses was successful.  Time =     0.61 sec | Property proved.  Time =   454.08 sec
+iwls05-wb_conmax,zero,2,dprove,EQ,71.328,Reached local conflict limit (2000). | Networks are equivalent.  Time =    70.64 sec
+iwls05-wb_conmax,zero,3,dsec,EQ,69.136,Networks are equivalent.  Time =    68.70 sec
+iwls05-wb_conmax,zero,3,pdr,EQ,433.171,Verification of invariant with 1876 clauses was successful.  Time =     0.55 sec | Property proved.  Time =   432.90 sec
+iwls05-wb_conmax,zero,3,dprove,EQ,74.904,Reached local conflict limit (2000). | Networks are equivalent.  Time =    74.28 sec
+iwls05-wb_conmax,zero,4,dsec,EQ,73.525,Networks are equivalent.  Time =    73.13 sec
+iwls05-wb_conmax,zero,4,pdr,EQ,510.219,Verification of invariant with 1879 clauses was successful.  Time =     0.71 sec | Property proved.  Time =   510.03 sec
+iwls05-wb_conmax,zero,4,dprove,EQ,70.417,Reached local conflict limit (2000). | Networks are equivalent.  Time =    69.38 sec
+iwls05-wb_conmax,zero,6,dsec,EQ,70.925,Networks are equivalent.  Time =    70.57 sec
+iwls05-wb_conmax,zero,6,pdr,EQ,425.957,Verification of invariant with 1887 clauses was successful.  Time =     0.59 sec | Property proved.  Time =   425.70 sec
+iwls05-wb_conmax,zero,6,dprove,EQ,71.977,Reached local conflict limit (2000). | Networks are equivalent.  Time =    71.12 sec
+iwls05-wb_conmax,rand,1,dsec,EQ,72.179,Networks are equivalent.  Time =    71.87 sec
+iwls05-wb_conmax,rand,1,pdr,EQ,477.638,Verification of invariant with 1973 clauses was successful.  Time =     0.52 sec | Property proved.  Time =   477.24 sec
+iwls05-wb_conmax,rand,1,dprove,EQ,65.54,Reached local conflict limit (2000). | Networks are equivalent.  Time =    65.05 sec
+iwls05-wb_conmax,rand,2,dsec,EQ,65.06,Networks are equivalent.  Time =    64.82 sec
+iwls05-wb_conmax,rand,2,pdr,EQ,562.201,Verification of invariant with 2002 clauses was successful.  Time =     0.61 sec | Property proved.  Time =   561.96 sec
+iwls05-wb_conmax,rand,2,dprove,EQ,61.364,Reached local conflict limit (2000). | Networks are equivalent.  Time =    60.84 sec
+iwls05-wb_conmax,rand,3,dsec,EQ,66.974,Networks are equivalent.  Time =    66.74 sec
+iwls05-wb_conmax,rand,3,pdr,UNDECIDED,600.307,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.10 sec
+iwls05-wb_conmax,rand,3,dprove,EQ,65.164,Reached local conflict limit (2000). | Networks are equivalent.  Time =    64.47 sec
+iwls05-wb_conmax,rand,4,dsec,EQ,59.669,Networks are equivalent.  Time =    59.34 sec
+iwls05-wb_conmax,rand,4,pdr,EQ,571.818,Verification of invariant with 1948 clauses was successful.  Time =     0.56 sec | Property proved.  Time =   571.49 sec
+iwls05-wb_conmax,rand,4,dprove,EQ,64.752,Reached local conflict limit (2000). | Networks are equivalent.  Time =    64.17 sec
+iwls05-wb_conmax,rand,6,dsec,EQ,62.182,Networks are equivalent.  Time =    61.90 sec
+iwls05-wb_conmax,rand,6,pdr,UNDECIDED,600.416,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.10 sec
+iwls05-wb_conmax,rand,6,dprove,EQ,50.272,Reached local conflict limit (2000). | Networks are equivalent.  Time =    49.54 sec

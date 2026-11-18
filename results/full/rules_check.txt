@@ -1,0 +1,34 @@
+rule          D  result
+comm          0  VALID
+assoc-l       0  VALID
+assoc-r       0  VALID
+dneg          0  VALID
+idem          0  VALID
+contra        0  VALID
+zero          0  VALID
+one           0  VALID
+absorb        0  VALID
+absorb-neg    0  VALID
+factor        0  VALID
+distrib       0  VALID
+fwd-00        1  VALID
+fwd-01        1  VALID
+fwd-11        1  VALID
+bwd-0         1  VALID
+bwd-1         1  VALID
+not-r0        1  VALID
+not-r1        1  VALID
+r1-not        1  VALID
+r0-not        1  VALID
+r0-c0         1  VALID
+r1-c1         1  VALID
+ag-fwd-00     1  VALID
+ag-fwd-01     1  VALID
+ag-fwd-11     1  INVALID (t=0, {'?a': (0, 0), '?b': (0, 0)})
+ag-bwd-0      1  VALID
+ag-bwd-1      1  INVALID (t=0, {'?a': (0, 0), '?b': (0, 0)})
+ag-not-r0     1  INVALID (t=0, {'?a': (0, 0)})
+ag-not-r1     1  VALID
+
+23 init-aware rules, 0 invalid; 7 init-agnostic ablation rules (expected to include invalid ones)
+certificate checker rule library identical to the engine's init-aware rules: YES (23 rules)

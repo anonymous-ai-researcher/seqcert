@@ -1,0 +1,79 @@
+SEC recheck started 2026-11-16T21:30:45 on server2 nproc=64 load1=9.35 jobs=50
+CPU(s):                          64
+Thread(s) per core:              2
+Core(s) per socket:              16
+Socket(s):                       2
+Model name:                      AMD EPYC 7282 16-Core Processor
+recheck items: chains 33/441, bounded 29/360, outputs 42/1295 -> 104 items x 3 engines = 312 runs
+host=server2 cpu='AMD EPYC 7282 16-Core Processor' nproc=64 jobs=50 timeout=600s load=(9.35, 9.3, 9.58) abc_md5=e3e39a1fed3302f963ca8c7b84a9fa1d
+  [recheck-files] 5/104 done, 0s elapsed
+  [recheck-files] 10/104 done, 0s elapsed
+  [recheck-files] 15/104 done, 0s elapsed
+  [recheck-files] 20/104 done, 0s elapsed
+  [recheck-files] 25/104 done, 0s elapsed
+  [recheck-files] 30/104 done, 0s elapsed
+  [recheck-files] 35/104 done, 0s elapsed
+  [recheck-files] 40/104 done, 0s elapsed
+  [recheck-files] 45/104 done, 0s elapsed
+  [recheck-files] 50/104 done, 0s elapsed
+  [recheck-files] 55/104 done, 0s elapsed
+  [recheck-files] 60/104 done, 0s elapsed
+  [recheck-files] 65/104 done, 0s elapsed
+  [recheck-files] 70/104 done, 0s elapsed
+  [recheck-files] 75/104 done, 0s elapsed
+  [recheck-files] 80/104 done, 0s elapsed
+  [recheck-files] 85/104 done, 0s elapsed
+  [recheck-files] 90/104 done, 0s elapsed
+  [recheck-files] 95/104 done, 0s elapsed
+  [recheck-files] 100/104 done, 0s elapsed
+  [recheck-files] 104/104 done, 0s elapsed
+files: 104/104 present, size mismatches: 0
+recheck: 312 SEC runs, 50 at a time
+  [recheck-sec] 15/312 done, 601s elapsed
+  [recheck-sec] 30/312 done, 630s elapsed
+  [recheck-sec] 45/312 done, 630s elapsed
+  [recheck-sec] 60/312 done, 1230s elapsed
+  [recheck-sec] 75/312 done, 1231s elapsed
+  [recheck-sec] 90/312 done, 1260s elapsed
+  [recheck-sec] 105/312 done, 1740s elapsed
+  [recheck-sec] 120/312 done, 1831s elapsed
+  [recheck-sec] 135/312 done, 1861s elapsed
+  [recheck-sec] 150/312 done, 1891s elapsed
+  [recheck-sec] 165/312 done, 2370s elapsed
+  [recheck-sec] 180/312 done, 2461s elapsed
+  [recheck-sec] 195/312 done, 2491s elapsed
+  [recheck-sec] 210/312 done, 2611s elapsed
+  [recheck-sec] 225/312 done, 2893s elapsed
+  [recheck-sec] 240/312 done, 3046s elapsed
+  [recheck-sec] 255/312 done, 3092s elapsed
+  [recheck-sec] 270/312 done, 3190s elapsed
+  [recheck-sec] 285/312 done, 3411s elapsed
+  [recheck-sec] 300/312 done, 3682s elapsed
+  [recheck-sec] 312/312 done, 3739s elapsed
+# SEC re-verification of the undecided items
+
+Host server2, CPU AMD EPYC 7282 16-Core Processor, 64 logical CPUs; 50 runs at a time, 600 s per engine (same ABC binary, engines and limit as the paper). Wall time 3739 s.
+
+Load average (1 min) during the run: median 59.4, max 60.1 (125 samples, 30 s apart); logical CPUs 64.
+
+CPU time / wall time of SEC runs longer than 10 s: median 1.00, 10th percentile 1.00, min 1.00 (n = 312).
+
+Files: 104/104 present; register/AND count mismatches: 0.
+
+
+## Result per category
+
+| category | total | undecided before | still undecided | now EQ | now NEQ | before on server1 | still undecided of those |
+|---|---|---|---|---|---|---|---|
+| chains | 441 | 33 | 33 | 0 | 0 | 10 | 10 |
+| bounded | 360 | 29 | 29 | 0 | 0 | 26 | 26 |
+| outputs | 1295 | 42 | 42 | 0 | 0 | 20 | 20 |
+
+Run statuses: {'TIMEOUT': 131, 'UNDECIDED': 181}
+
+## Checks
+
+
+CHECK: PASS
+
+recheck wall time: 3742 s

@@ -1,0 +1,19 @@
+\centering
+\caption{Wall time in seconds of the main configuration on 120 instances. Saturation, extraction and emission are recorded for the last round, the invariant for every round, checking for all rounds together.}
+\label{tab:time}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+step & median & 90th pct. & max \\
+\midrule
+inductive invariant, round 1 & 0.23 & 155 & 5045 \\
+inductive invariant, round 2 & 0.11 & 74.6 & 4807 \\
+inductive invariant, round 3 & 0.11 & 80.8 & 4801 \\
+saturation, round 3 & 0.46 & 0.75 & 4.28 \\
+extraction (CP-SAT), round 3 & 300 & 301 & 301 \\
+certificate emission, round 3 & 0.81 & 1.32 & 2.57 \\
+certificate checking, all rounds & 1.93 & 23.4 & 4034 \\
+whole run (three rounds) & 762 & 1005 & 19{,}289 \\
+\bottomrule
+\end{tabular}

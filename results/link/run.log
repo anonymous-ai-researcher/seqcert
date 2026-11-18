@@ -1,0 +1,125 @@
+link certificates started 2026-11-18T06:21:14 nproc=192 load1=52.22 jobs=16 configs=full,wsens
+92e9eda051bf6843057384e1b5205363  scripts/certcheck.py
+582ba481f9899dfbc8357f0c9026fec9  scripts/aiger.py
+dd66533dc29499944352f9f1b528eca2  scripts/induct.py
+24dc5b66ae9b256ed1d982a3e6f40bb9  scripts/link_cert.py
+[full] 1311 accepted result certificates, 16 at a time
+  [full] 50/1311 done, 0s elapsed
+  [full] 100/1311 done, 1s elapsed
+  [full] 150/1311 done, 1s elapsed
+  [full] 200/1311 done, 1s elapsed
+  [full] 250/1311 done, 1s elapsed
+  [full] 300/1311 done, 2s elapsed
+  [full] 350/1311 done, 2s elapsed
+  [full] 400/1311 done, 2s elapsed
+  [full] 450/1311 done, 3s elapsed
+  [full] 500/1311 done, 3s elapsed
+  [full] 550/1311 done, 3s elapsed
+  [full] 600/1311 done, 4s elapsed
+  [full] 650/1311 done, 4s elapsed
+  [full] 700/1311 done, 5s elapsed
+  [full] 750/1311 done, 8s elapsed
+  [full] 800/1311 done, 14s elapsed
+  [full] 850/1311 done, 22s elapsed
+  [full] 900/1311 done, 43s elapsed
+  [full] 950/1311 done, 48s elapsed
+  [full] 1000/1311 done, 49s elapsed
+  [full] 1050/1311 done, 51s elapsed
+  [full] 1100/1311 done, 92s elapsed
+  [full] 1150/1311 done, 3120s elapsed
+  [full] 1200/1311 done, 3883s elapsed
+  [full] 1250/1311 done, 3964s elapsed
+  [full] 1300/1311 done, 4364s elapsed
+  [full] 1311/1311 done, 6359s elapsed
+# Link certificates (full)
+
+Accepted result certificates: 1311. Status: {'OK': 1280, 'EMIT_FAIL': 31}.
+
+- circuits of the checker and of the dc2 step already identical: 205
+- results with at least one rewritten register: 1042
+- results with registers removed by the cleanup: 62
+- dc2 certificate re-checked from the circuit written for the link certificate: 6; existing one applies: 1251
+- final circuit identical to the published result: 1280
+- how the link was found: {'rules': 1222, 'registers': 29, 'normal form': 26, 'signals': 3}
+- checking a link certificate: median 0.015 s, max 3.448 s
+
+## Not closed
+
+- iscas89-s13207 / rand / abl:1 round: EMIT_FAIL register 28 of the cleaned circuit is not congruent to register 28 of the certified one; normal form: A: register 28 of the cleaned circuit is not congruent to register 28 of the certified one
+- iscas89-s13207 / rand / comb+retime+ind|P0.7: EMIT_FAIL register 101 of the cleaned circuit is not congruent to register 101 of the certified one; normal form: A: register 101 of the cleaned circuit is not congruent to register 101 of the certified one
+- iscas89-s13207 / rand / seed:3: EMIT_FAIL register 93 of the cleaned circuit is not congruent to register 94 of the certified one; normal form: A: register 93 of the cleaned circuit is not congruent to register 94 of the certified one
+- iscas89-s15850 / zero / comb: EMIT_FAIL register 1 of the cleaned circuit is not congruent to register 1 of the certified one; normal form: B: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas89-s15850 / zero / comb+retime: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: B: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b13 / rand / comb: EMIT_FAIL two registers of the cleaned circuit fall into one e-class; normal form: B: register 6 of the cleaned circuit is not congruent to register 6 of the certified one
+- iscas99-b17 / rand / comb: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: B: register 0 of the cleaned circuit is not congruent to register 1 of the certified one
+- iscas99-b17 / rand / comb+retime: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: B: register 0 of the cleaned circuit is not congruent to register 2 of the certified one
+- iscas99-b17 / zero / comb+retime: EMIT_FAIL register 1 of the cleaned circuit is not congruent to register 2 of the certified one; normal form: B: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b18 / rand / comb: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b18 / rand / comb+retime: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b18 / rand / comb+retime_agnostic: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b18 / zero / comb: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b18 / zero / comb+retime: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / rand / abl:1 round: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / rand / abl:no dc2 between rounds: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / rand / comb: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / rand / comb+retime: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / rand / comb+retime_agnostic: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / zero / abl:1 round: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 1 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 1 of the certified one
+- iscas99-b19 / zero / abl:ind+dc2, no saturation: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / zero / abl:no dc2 between rounds: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / zero / abl:no retiming rules: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / zero / comb: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 1 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 1 of the certified one
+- iscas99-b19 / zero / comb+retime: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 1 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 1 of the certified one
+- iscas99-b19 / zero / comb+retime+ind: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / zero / comb+retime+ind|P1: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iwls05-pci / rand / comb: EMIT_FAIL register 1 of the cleaned circuit is not congruent to register 1 of the certified one; normal form: A: register 1 of the cleaned circuit is not congruent to register 1 of the certified one
+- iwls05-pci / rand / comb+retime: EMIT_FAIL register 43 of the cleaned circuit is not congruent to register 43 of the certified one; normal form: B: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iwls05-pci / zero / comb: EMIT_FAIL register 1 of the cleaned circuit is not congruent to register 1 of the certified one; normal form: B: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iwls05-pci / zero / comb+retime: EMIT_FAIL register 1 of the cleaned circuit is not congruent to register 1 of the certified one; normal form: B: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+
+Wall time 6359 s, 16 jobs.
+
+CHECK: 31 OPEN
+[wsens] 659 accepted result certificates, 16 at a time
+  [wsens] 50/659 done, 0s elapsed
+  [wsens] 100/659 done, 1s elapsed
+  [wsens] 150/659 done, 1s elapsed
+  [wsens] 200/659 done, 1s elapsed
+  [wsens] 250/659 done, 1s elapsed
+  [wsens] 300/659 done, 2s elapsed
+  [wsens] 350/659 done, 2s elapsed
+  [wsens] 400/659 done, 2s elapsed
+  [wsens] 450/659 done, 5s elapsed
+  [wsens] 500/659 done, 9s elapsed
+  [wsens] 550/659 done, 11s elapsed
+  [wsens] 600/659 done, 14s elapsed
+  [wsens] 650/659 done, 34s elapsed
+  [wsens] 659/659 done, 3820s elapsed
+# Link certificates (wsens)
+
+Accepted result certificates: 659. Status: {'OK': 650, 'EMIT_FAIL': 9}.
+
+- circuits of the checker and of the dc2 step already identical: 21
+- results with at least one rewritten register: 628
+- results with registers removed by the cleanup: 4
+- dc2 certificate re-checked from the circuit written for the link certificate: 0; existing one applies: 650
+- final circuit identical to the published result: 650
+- how the link was found: {'rules': 649, 'registers': 1}
+- checking a link certificate: median 0.012 s, max 3.112 s
+
+## Not closed
+
+- iscas89-s13207 / rand / w_reg:1: EMIT_FAIL register 14 of the cleaned circuit is not congruent to register 14 of the certified one; normal form: A: register 14 of the cleaned circuit is not congruent to register 14 of the certified one
+- iscas89-s13207 / rand / w_reg:1|P0.7: EMIT_FAIL register 21 of the cleaned circuit is not congruent to register 22 of the certified one; normal form: A: register 21 of the cleaned circuit is not congruent to register 22 of the certified one
+- iscas89-s13207 / rand / w_reg:3: EMIT_FAIL register 11 of the cleaned circuit is not congruent to register 11 of the certified one; normal form: A: register 11 of the cleaned circuit is not congruent to register 11 of the certified one
+- iscas89-s13207 / rand / w_reg:3|P0.7: EMIT_FAIL register 11 of the cleaned circuit is not congruent to register 11 of the certified one; normal form: A: register 11 of the cleaned circuit is not congruent to register 11 of the certified one
+- iscas89-s13207 / rand / w_reg:5.67|P0.7: EMIT_FAIL register 58 of the cleaned circuit is not congruent to register 59 of the certified one; normal form: A: register 58 of the cleaned circuit is not congruent to register 59 of the certified one
+- iscas99-b19 / zero / w_reg:1: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / zero / w_reg:3: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / zero / w_reg:4.25: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+- iscas99-b19 / zero / w_reg:5.67: EMIT_FAIL register 0 of the cleaned circuit is not congruent to register 0 of the certified one; normal form: A: register 0 of the cleaned circuit is not congruent to register 0 of the certified one
+
+Wall time 3821 s, 16 jobs.
+
+CHECK: 9 OPEN
+link wall time: 10180 s

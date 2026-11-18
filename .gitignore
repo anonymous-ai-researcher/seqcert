@@ -1,0 +1,16 @@
+# created by setup.sh and the run scripts
+.venv/
+third_party/
+work/
+seqegg/target/
+lib/NangateOpenCellLibrary_typical.lib
+analysis/out/
+results/smoke/
+results/quick/
+config/big.json
+config/pabl.json
+config/wsens.json
+__pycache__/
+*.pyc
+abc.history
+*_launcher.log

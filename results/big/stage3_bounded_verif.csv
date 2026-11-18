@@ -1,0 +1,25 @@
+circuit,init,k,method,status,time,tail
+iscas99-b19,zero,1,dsec,EQ,100.1,Networks are equivalent.  Time =    99.41 sec
+iscas99-b19,zero,1,pdr,UNDECIDED,600.639,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.22 sec
+iscas99-b19,zero,1,dprove,EQ,93.819,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    89.41 sec
+iscas99-b19,zero,2,dsec,EQ,87.778,Networks are equivalent.  Time =    87.17 sec
+iscas99-b19,zero,2,pdr,UNDECIDED,600.698,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.24 sec
+iscas99-b19,zero,2,dprove,EQ,101.089,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    95.52 sec
+iscas99-b19,zero,4,dsec,EQ,106.642,Networks are equivalent.  Time =   106.08 sec
+iscas99-b19,zero,4,pdr,UNDECIDED,600.735,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.23 sec
+iscas99-b19,zero,4,dprove,EQ,105.724,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =   101.57 sec
+iscas99-b19,zero,6,dsec,EQ,81.579,Networks are equivalent.  Time =    80.97 sec
+iscas99-b19,zero,6,pdr,UNDECIDED,600.727,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.24 sec
+iscas99-b19,zero,6,dprove,EQ,91.906,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    88.40 sec
+iscas99-b19,rand1,1,dsec,TIMEOUT,630.125,
+iscas99-b19,rand1,1,pdr,UNDECIDED,600.918,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.26 sec
+iscas99-b19,rand1,1,dprove,TIMEOUT,630.092,No output failed in 7 frames.  Time =     3.39 sec | Reached local conflict limit (2000).
+iscas99-b19,rand1,2,dsec,TIMEOUT,630.124,
+iscas99-b19,rand1,2,pdr,UNDECIDED,600.74,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.22 sec
+iscas99-b19,rand1,2,dprove,TIMEOUT,630.121,No output failed in 7 frames.  Time =     3.53 sec | Reached local conflict limit (2000).
+iscas99-b19,rand1,4,dsec,TIMEOUT,630.121,
+iscas99-b19,rand1,4,pdr,UNDECIDED,600.807,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.27 sec
+iscas99-b19,rand1,4,dprove,TIMEOUT,630.115,No output failed in 7 frames.  Time =     2.90 sec | Reached local conflict limit (2000).
+iscas99-b19,rand1,6,dsec,TIMEOUT,630.124,
+iscas99-b19,rand1,6,pdr,UNDECIDED,600.643,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.22 sec
+iscas99-b19,rand1,6,dprove,TIMEOUT,630.12,No output failed in 7 frames.  Time =     2.80 sec | Reached local conflict limit (2000).

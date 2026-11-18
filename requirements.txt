@@ -1,0 +1,8 @@
+# Solver versions used for all results of the paper (exact pins):
+ortools==9.15.6755
+python-sat==1.9.dev21
+# Analysis and plotting (versions the release was tested with):
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+scipy==1.18.1

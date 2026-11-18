@@ -1,0 +1,14 @@
+\centering
+\caption{Rerun of all SEC-undecided items with \texttt{dsec}, \texttt{pdr} and \texttt{dprove} (600\,s each) at 50 concurrent jobs on two EPYC~7282 CPUs. Items: undecided in the paper; runs: three engines per item, ending in a timeout or without a verdict.}
+\label{tab:recheck}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+category & total & items & runs & timeout & undec. & decided \\
+\midrule
+interleaved chains & 441 & 33 & 99 & 42 & 57 & 0 \\
+bounded chains & 360 & 29 & 87 & 38 & 49 & 0 \\
+\sysname{} results & 1295 & 42 & 126 & 51 & 75 & 0 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,1441 @@
+circuit,init,k,method,status,time,tail
+iscas89-s27,zero,1,dsec,EQ,0.144,Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,zero,1,pdr,EQ,0.051,Verification of invariant with 8 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas89-s27,zero,1,dprove,EQ,0.053,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,zero,2,dsec,EQ,0.038,Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,zero,2,pdr,EQ,0.046,Verification of invariant with 8 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.01 sec
+iscas89-s27,zero,2,dprove,EQ,0.053,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,zero,4,dsec,EQ,0.036,Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,zero,4,pdr,EQ,0.051,Verification of invariant with 8 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.01 sec
+iscas89-s27,zero,4,dprove,EQ,0.045,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,zero,6,dsec,EQ,0.036,Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,zero,6,pdr,EQ,0.046,Verification of invariant with 8 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas89-s27,zero,6,dprove,EQ,0.04,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,rand1,1,dsec,EQ,0.04,Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,rand1,1,pdr,EQ,0.049,Verification of invariant with 8 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas89-s27,rand1,1,dprove,EQ,0.043,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,rand1,2,dsec,EQ,0.041,Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,rand1,2,pdr,EQ,0.051,Verification of invariant with 8 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.01 sec
+iscas89-s27,rand1,2,dprove,EQ,0.052,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,rand1,4,dsec,EQ,0.034,Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,rand1,4,pdr,EQ,0.047,Verification of invariant with 8 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.01 sec
+iscas89-s27,rand1,4,dprove,EQ,0.049,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,rand1,6,dsec,EQ,0.035,Networks are equivalent.  Time =     0.00 sec
+iscas89-s27,rand1,6,pdr,EQ,0.051,Verification of invariant with 8 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas89-s27,rand1,6,dprove,EQ,0.052,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s208,zero,1,dsec,EQ,0.037,Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,zero,1,pdr,EQ,0.074,Verification of invariant with 21 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s208,zero,1,dprove,EQ,0.068,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,zero,2,dsec,EQ,0.04,Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,zero,2,pdr,EQ,0.09,Verification of invariant with 21 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.06 sec
+iscas89-s208,zero,2,dprove,EQ,0.065,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,zero,4,dsec,EQ,0.045,Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,zero,4,pdr,EQ,0.09,Verification of invariant with 21 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s208,zero,4,dprove,EQ,0.078,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,zero,6,dsec,EQ,0.044,Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,zero,6,pdr,EQ,0.08,Verification of invariant with 21 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s208,zero,6,dprove,EQ,0.064,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,rand1,1,dsec,EQ,0.036,Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,rand1,1,pdr,EQ,0.063,Verification of invariant with 20 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s208,rand1,1,dprove,EQ,0.058,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,rand1,2,dsec,EQ,0.044,Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,rand1,2,pdr,EQ,0.071,Verification of invariant with 20 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s208,rand1,2,dprove,EQ,0.064,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,rand1,4,dsec,EQ,0.04,Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,rand1,4,pdr,EQ,0.078,Verification of invariant with 22 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s208,rand1,4,dprove,EQ,0.063,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,rand1,6,dsec,EQ,0.042,Networks are equivalent.  Time =     0.01 sec
+iscas89-s208,rand1,6,pdr,EQ,0.086,Verification of invariant with 22 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s208,rand1,6,dprove,EQ,0.062,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s298,zero,1,dsec,EQ,0.042,Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,zero,1,pdr,EQ,0.146,Verification of invariant with 48 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.11 sec
+iscas89-s298,zero,1,dprove,EQ,0.116,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,zero,2,dsec,EQ,0.173,Networks are equivalent.  Time =     0.14 sec
+iscas89-s298,zero,2,pdr,EQ,0.142,Verification of invariant with 51 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.11 sec
+iscas89-s298,zero,2,dprove,EQ,0.232,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.13 sec
+iscas89-s298,zero,4,dsec,EQ,0.06,Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,zero,4,pdr,EQ,0.159,Verification of invariant with 43 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.12 sec
+iscas89-s298,zero,4,dprove,EQ,0.121,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,zero,6,dsec,EQ,0.041,Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,zero,6,pdr,EQ,0.165,Verification of invariant with 58 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.13 sec
+iscas89-s298,zero,6,dprove,EQ,0.136,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,rand1,1,dsec,EQ,0.062,Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,rand1,1,pdr,EQ,0.142,Verification of invariant with 57 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.10 sec
+iscas89-s298,rand1,1,dprove,EQ,0.129,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,rand1,2,dsec,EQ,0.045,Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,rand1,2,pdr,EQ,0.157,Verification of invariant with 57 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.11 sec
+iscas89-s298,rand1,2,dprove,EQ,0.113,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,rand1,4,dsec,EQ,0.062,Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,rand1,4,pdr,EQ,0.147,Verification of invariant with 57 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.10 sec
+iscas89-s298,rand1,4,dprove,EQ,0.13,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,rand1,6,dsec,EQ,0.059,Networks are equivalent.  Time =     0.01 sec
+iscas89-s298,rand1,6,pdr,EQ,0.129,Verification of invariant with 57 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.09 sec
+iscas89-s298,rand1,6,dprove,EQ,0.123,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,zero,1,dsec,EQ,0.047,Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,zero,1,pdr,EQ,0.094,Verification of invariant with 50 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s344,zero,1,dprove,EQ,0.152,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,zero,2,dsec,EQ,0.05,Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,zero,2,pdr,EQ,0.092,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s344,zero,2,dprove,EQ,0.147,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,zero,4,dsec,EQ,0.055,Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,zero,4,pdr,EQ,0.092,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s344,zero,4,dprove,EQ,0.151,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,zero,6,dsec,EQ,0.062,Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,zero,6,pdr,EQ,0.103,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s344,zero,6,dprove,EQ,0.146,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,rand1,1,dsec,EQ,0.056,Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,rand1,1,pdr,EQ,0.099,Verification of invariant with 39 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s344,rand1,1,dprove,EQ,0.165,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,rand1,2,dsec,EQ,0.062,Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,rand1,2,pdr,EQ,0.102,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s344,rand1,2,dprove,EQ,0.162,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,rand1,4,dsec,EQ,0.049,Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,rand1,4,pdr,EQ,0.09,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s344,rand1,4,dprove,EQ,0.141,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,rand1,6,dsec,EQ,0.061,Networks are equivalent.  Time =     0.01 sec
+iscas89-s344,rand1,6,pdr,EQ,0.098,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s344,rand1,6,dprove,EQ,0.159,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s382,zero,1,dsec,EQ,0.081,Networks are equivalent.  Time =     0.03 sec
+iscas89-s382,zero,1,pdr,EQ,2.844,Verification of invariant with 115 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     2.79 sec
+iscas89-s382,zero,1,dprove,EQ,0.108,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s382,zero,2,dsec,EQ,0.092,Networks are equivalent.  Time =     0.03 sec
+iscas89-s382,zero,2,pdr,EQ,63.702,Verification of invariant with 133 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    63.65 sec
+iscas89-s382,zero,2,dprove,EQ,0.107,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s382,zero,4,dsec,EQ,0.106,Networks are equivalent.  Time =     0.04 sec
+iscas89-s382,zero,4,pdr,EQ,33.428,Verification of invariant with 138 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    33.36 sec
+iscas89-s382,zero,4,dprove,EQ,0.101,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s382,zero,6,dsec,EQ,0.087,Networks are equivalent.  Time =     0.03 sec
+iscas89-s382,zero,6,pdr,EQ,91.919,Verification of invariant with 149 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    91.86 sec
+iscas89-s382,zero,6,dprove,EQ,0.105,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s382,rand1,1,dsec,EQ,0.085,Networks are equivalent.  Time =     0.02 sec
+iscas89-s382,rand1,1,pdr,EQ,4.355,Verification of invariant with 151 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     4.29 sec
+iscas89-s382,rand1,1,dprove,EQ,0.239,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s382,rand1,2,dsec,EQ,0.083,Networks are equivalent.  Time =     0.03 sec
+iscas89-s382,rand1,2,pdr,EQ,10.202,Verification of invariant with 159 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    10.15 sec
+iscas89-s382,rand1,2,dprove,EQ,0.224,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s382,rand1,4,dsec,EQ,0.088,Networks are equivalent.  Time =     0.03 sec
+iscas89-s382,rand1,4,pdr,EQ,35.65,Verification of invariant with 147 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    35.59 sec
+iscas89-s382,rand1,4,dprove,EQ,0.206,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s382,rand1,6,dsec,EQ,0.098,Networks are equivalent.  Time =     0.04 sec
+iscas89-s382,rand1,6,pdr,EQ,2.022,Verification of invariant with 134 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     1.96 sec
+iscas89-s382,rand1,6,dprove,EQ,0.225,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,zero,1,dsec,EQ,0.066,Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,zero,1,pdr,EQ,0.094,Verification of invariant with 20 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s386,zero,1,dprove,EQ,0.227,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,zero,2,dsec,EQ,0.064,Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,zero,2,pdr,EQ,0.09,Verification of invariant with 22 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s386,zero,2,dprove,EQ,0.23,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,zero,4,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,zero,4,pdr,EQ,0.07,Verification of invariant with 27 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s386,zero,4,dprove,EQ,0.229,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,zero,6,dsec,EQ,0.069,Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,zero,6,pdr,EQ,0.089,Verification of invariant with 23 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s386,zero,6,dprove,EQ,0.233,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,rand1,1,dsec,EQ,0.077,Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,rand1,1,pdr,EQ,0.095,Verification of invariant with 23 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s386,rand1,1,dprove,EQ,0.241,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,rand1,2,dsec,EQ,0.084,Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,rand1,2,pdr,EQ,0.096,Verification of invariant with 24 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s386,rand1,2,dprove,EQ,0.24,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,rand1,4,dsec,EQ,0.073,Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,rand1,4,pdr,EQ,0.098,Verification of invariant with 23 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s386,rand1,4,dprove,EQ,0.232,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,rand1,6,dsec,EQ,0.08,Networks are equivalent.  Time =     0.01 sec
+iscas89-s386,rand1,6,pdr,EQ,0.093,Verification of invariant with 20 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas89-s386,rand1,6,dprove,EQ,0.228,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s400,zero,1,dsec,EQ,0.098,Networks are equivalent.  Time =     0.04 sec
+iscas89-s400,zero,1,pdr,EQ,7.338,Verification of invariant with 138 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     7.25 sec
+iscas89-s400,zero,1,dprove,EQ,0.107,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s400,zero,2,dsec,EQ,0.086,Networks are equivalent.  Time =     0.03 sec
+iscas89-s400,zero,2,pdr,EQ,7.479,Verification of invariant with 148 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     7.43 sec
+iscas89-s400,zero,2,dprove,EQ,0.111,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s400,zero,4,dsec,EQ,0.111,Networks are equivalent.  Time =     0.05 sec
+iscas89-s400,zero,4,pdr,EQ,22.338,Verification of invariant with 143 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    22.27 sec
+iscas89-s400,zero,4,dprove,EQ,0.112,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s400,zero,6,dsec,EQ,0.109,Networks are equivalent.  Time =     0.05 sec
+iscas89-s400,zero,6,pdr,EQ,26.358,Verification of invariant with 145 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    26.30 sec
+iscas89-s400,zero,6,dprove,EQ,0.102,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s400,rand1,1,dsec,EQ,0.091,Networks are equivalent.  Time =     0.04 sec
+iscas89-s400,rand1,1,pdr,EQ,34.55,Verification of invariant with 198 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    34.49 sec
+iscas89-s400,rand1,1,dprove,EQ,0.104,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s400,rand1,2,dsec,EQ,0.1,Networks are equivalent.  Time =     0.05 sec
+iscas89-s400,rand1,2,pdr,EQ,5.265,Verification of invariant with 179 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     5.20 sec
+iscas89-s400,rand1,2,dprove,EQ,0.103,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s400,rand1,4,dsec,EQ,0.099,Networks are equivalent.  Time =     0.05 sec
+iscas89-s400,rand1,4,pdr,EQ,232.49,Verification of invariant with 247 clauses was successful.  Time =     0.00 sec | Property proved.  Time =   232.42 sec
+iscas89-s400,rand1,4,dprove,EQ,0.121,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s400,rand1,6,dsec,EQ,0.098,Networks are equivalent.  Time =     0.05 sec
+iscas89-s400,rand1,6,pdr,EQ,243.67,Verification of invariant with 247 clauses was successful.  Time =     0.00 sec | Property proved.  Time =   243.61 sec
+iscas89-s400,rand1,6,dprove,EQ,0.114,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,zero,1,dsec,EQ,0.077,Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,zero,1,pdr,EQ,0.1,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s420,zero,1,dprove,EQ,0.091,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,zero,2,dsec,EQ,0.069,Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,zero,2,pdr,EQ,0.102,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s420,zero,2,dprove,EQ,0.106,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,zero,4,dsec,EQ,0.077,Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,zero,4,pdr,EQ,0.096,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s420,zero,4,dprove,EQ,0.12,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,zero,6,dsec,EQ,0.084,Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,zero,6,pdr,EQ,0.116,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s420,zero,6,dprove,EQ,0.121,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,rand1,1,dsec,EQ,0.084,Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,rand1,1,pdr,EQ,0.111,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s420,rand1,1,dprove,EQ,0.108,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,rand1,2,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas89-s420,rand1,2,pdr,EQ,0.087,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s420,rand1,2,dprove,EQ,0.102,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,rand1,4,dsec,EQ,0.08,Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,rand1,4,pdr,EQ,0.1,Verification of invariant with 45 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s420,rand1,4,dprove,EQ,0.087,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s420,rand1,6,dsec,EQ,0.073,Networks are equivalent.  Time =     0.02 sec
+iscas89-s420,rand1,6,pdr,EQ,0.093,Verification of invariant with 45 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s420,rand1,6,dprove,EQ,0.099,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s444,zero,1,dsec,EQ,0.07,Networks are equivalent.  Time =     0.02 sec
+iscas89-s444,zero,1,pdr,EQ,3.486,Verification of invariant with 141 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     3.42 sec
+iscas89-s444,zero,1,dprove,EQ,0.121,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s444,zero,2,dsec,EQ,0.109,Networks are equivalent.  Time =     0.04 sec
+iscas89-s444,zero,2,pdr,EQ,6.314,Verification of invariant with 145 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     6.25 sec
+iscas89-s444,zero,2,dprove,EQ,0.109,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s444,zero,4,dsec,EQ,0.11,Networks are equivalent.  Time =     0.05 sec
+iscas89-s444,zero,4,pdr,EQ,1.16,Verification of invariant with 104 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     1.10 sec
+iscas89-s444,zero,4,dprove,EQ,0.092,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s444,zero,6,dsec,EQ,0.105,Networks are equivalent.  Time =     0.05 sec
+iscas89-s444,zero,6,pdr,EQ,17.777,Verification of invariant with 157 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    17.71 sec
+iscas89-s444,zero,6,dprove,EQ,0.107,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s444,rand1,1,dsec,EQ,0.09,Networks are equivalent.  Time =     0.03 sec
+iscas89-s444,rand1,1,pdr,EQ,4.12,Verification of invariant with 173 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     4.06 sec
+iscas89-s444,rand1,1,dprove,EQ,0.216,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s444,rand1,2,dsec,EQ,0.101,Networks are equivalent.  Time =     0.03 sec
+iscas89-s444,rand1,2,pdr,EQ,7.041,Verification of invariant with 183 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     6.98 sec
+iscas89-s444,rand1,2,dprove,EQ,0.236,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s444,rand1,4,dsec,EQ,0.084,Networks are equivalent.  Time =     0.03 sec
+iscas89-s444,rand1,4,pdr,EQ,2.246,Verification of invariant with 164 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     2.20 sec
+iscas89-s444,rand1,4,dprove,EQ,0.222,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s444,rand1,6,dsec,EQ,0.093,Networks are equivalent.  Time =     0.04 sec
+iscas89-s444,rand1,6,pdr,EQ,2.42,Verification of invariant with 164 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     2.37 sec
+iscas89-s444,rand1,6,dprove,EQ,0.239,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,zero,1,dsec,EQ,0.09,Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,zero,1,pdr,EQ,0.122,Verification of invariant with 12 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.06 sec
+iscas89-s510,zero,1,dprove,EQ,0.447,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,zero,2,dsec,EQ,0.09,Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,zero,2,pdr,EQ,0.176,Verification of invariant with 30 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.11 sec
+iscas89-s510,zero,2,dprove,EQ,0.488,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,zero,4,dsec,EQ,0.072,Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,zero,4,pdr,EQ,0.156,Verification of invariant with 19 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.10 sec
+iscas89-s510,zero,4,dprove,EQ,0.485,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,zero,6,dsec,EQ,0.086,Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,zero,6,pdr,EQ,0.133,Verification of invariant with 18 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.07 sec
+iscas89-s510,zero,6,dprove,EQ,0.47,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,rand1,1,dsec,EQ,0.074,Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,rand1,1,pdr,EQ,0.096,Verification of invariant with 12 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s510,rand1,1,dprove,EQ,0.306,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,rand1,2,dsec,EQ,0.067,Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,rand1,2,pdr,EQ,0.104,Verification of invariant with 12 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s510,rand1,2,dprove,EQ,0.398,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,rand1,4,dsec,EQ,0.089,Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,rand1,4,pdr,EQ,0.128,Verification of invariant with 24 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.07 sec
+iscas89-s510,rand1,4,dprove,EQ,0.35,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,rand1,6,dsec,EQ,0.084,Networks are equivalent.  Time =     0.02 sec
+iscas89-s510,rand1,6,pdr,EQ,0.145,Verification of invariant with 24 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.08 sec
+iscas89-s510,rand1,6,dprove,EQ,0.331,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s526,zero,1,dsec,EQ,0.104,Networks are equivalent.  Time =     0.04 sec
+iscas89-s526,zero,1,pdr,EQ,2.833,Verification of invariant with 141 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     2.77 sec
+iscas89-s526,zero,1,dprove,EQ,0.11,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s526,zero,2,dsec,EQ,0.103,Networks are equivalent.  Time =     0.04 sec
+iscas89-s526,zero,2,pdr,EQ,4.237,Verification of invariant with 150 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     4.17 sec
+iscas89-s526,zero,2,dprove,EQ,0.122,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s526,zero,4,dsec,EQ,0.102,Networks are equivalent.  Time =     0.03 sec
+iscas89-s526,zero,4,pdr,EQ,17.018,Verification of invariant with 171 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    16.95 sec
+iscas89-s526,zero,4,dprove,EQ,0.113,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s526,zero,6,dsec,EQ,0.083,Networks are equivalent.  Time =     0.03 sec
+iscas89-s526,zero,6,pdr,EQ,6.028,Verification of invariant with 171 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     5.97 sec
+iscas89-s526,zero,6,dprove,EQ,0.119,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s526,rand1,1,dsec,EQ,0.088,Networks are equivalent.  Time =     0.02 sec
+iscas89-s526,rand1,1,pdr,EQ,2.886,Verification of invariant with 185 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     2.82 sec
+iscas89-s526,rand1,1,dprove,EQ,0.361,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s526,rand1,2,dsec,EQ,0.081,Networks are equivalent.  Time =     0.02 sec
+iscas89-s526,rand1,2,pdr,EQ,1.157,Verification of invariant with 159 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     1.09 sec
+iscas89-s526,rand1,2,dprove,EQ,0.335,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s526,rand1,4,dsec,EQ,0.081,Networks are equivalent.  Time =     0.02 sec
+iscas89-s526,rand1,4,pdr,EQ,7.332,Verification of invariant with 205 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     7.28 sec
+iscas89-s526,rand1,4,dprove,EQ,0.312,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s526,rand1,6,dsec,EQ,0.078,Networks are equivalent.  Time =     0.02 sec
+iscas89-s526,rand1,6,pdr,EQ,7.744,Verification of invariant with 205 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     7.69 sec
+iscas89-s526,rand1,6,dprove,EQ,0.318,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s641,zero,1,dsec,EQ,0.056,Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,zero,1,pdr,EQ,0.089,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s641,zero,1,dprove,EQ,0.274,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,zero,2,dsec,EQ,0.071,Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,zero,2,pdr,EQ,0.087,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s641,zero,2,dprove,EQ,0.218,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,zero,4,dsec,EQ,0.064,Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,zero,4,pdr,EQ,0.112,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s641,zero,4,dprove,EQ,0.208,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,zero,6,dsec,EQ,0.064,Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,zero,6,pdr,EQ,0.081,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s641,zero,6,dprove,EQ,0.223,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,rand1,1,dsec,EQ,0.062,Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,rand1,1,pdr,EQ,0.077,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s641,rand1,1,dprove,EQ,0.283,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,rand1,2,dsec,EQ,0.066,Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,rand1,2,pdr,EQ,0.104,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s641,rand1,2,dprove,EQ,0.293,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,rand1,4,dsec,EQ,0.041,Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,rand1,4,pdr,EQ,0.098,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s641,rand1,4,dprove,EQ,0.294,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,rand1,6,dsec,EQ,0.063,Networks are equivalent.  Time =     0.00 sec
+iscas89-s641,rand1,6,pdr,EQ,0.103,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s641,rand1,6,dprove,EQ,0.271,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,zero,1,dsec,EQ,0.055,Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,zero,1,pdr,EQ,0.095,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s713,zero,1,dprove,EQ,0.19,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,zero,2,dsec,EQ,0.056,Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,zero,2,pdr,EQ,0.101,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s713,zero,2,dprove,EQ,0.233,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,zero,4,dsec,EQ,0.067,Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,zero,4,pdr,EQ,0.085,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s713,zero,4,dprove,EQ,0.227,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,zero,6,dsec,EQ,0.063,Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,zero,6,pdr,EQ,0.085,Verification of invariant with 37 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s713,zero,6,dprove,EQ,0.225,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,rand1,1,dsec,EQ,0.06,Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,rand1,1,pdr,EQ,0.095,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s713,rand1,1,dprove,EQ,0.12,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,rand1,2,dsec,EQ,0.06,Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,rand1,2,pdr,EQ,0.097,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s713,rand1,2,dprove,EQ,0.137,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,rand1,4,dsec,EQ,0.081,Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,rand1,4,pdr,EQ,0.092,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s713,rand1,4,dprove,EQ,0.13,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,rand1,6,dsec,EQ,0.054,Networks are equivalent.  Time =     0.00 sec
+iscas89-s713,rand1,6,pdr,EQ,0.091,Verification of invariant with 38 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas89-s713,rand1,6,dprove,EQ,0.143,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.00 sec
+iscas89-s820,zero,1,dsec,EQ,0.086,Networks are equivalent.  Time =     0.03 sec
+iscas89-s820,zero,1,pdr,EQ,0.103,Verification of invariant with 16 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s820,zero,1,dprove,EQ,0.415,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s820,zero,2,dsec,EQ,0.086,Networks are equivalent.  Time =     0.03 sec
+iscas89-s820,zero,2,pdr,EQ,0.104,Verification of invariant with 17 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s820,zero,2,dprove,EQ,0.369,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s820,zero,4,dsec,EQ,0.094,Networks are equivalent.  Time =     0.03 sec
+iscas89-s820,zero,4,pdr,EQ,0.114,Verification of invariant with 17 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s820,zero,4,dprove,EQ,0.519,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s820,zero,6,dsec,EQ,0.08,Networks are equivalent.  Time =     0.02 sec
+iscas89-s820,zero,6,pdr,EQ,0.11,Verification of invariant with 15 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s820,zero,6,dprove,EQ,0.452,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s820,rand1,1,dsec,EQ,0.078,Networks are equivalent.  Time =     0.02 sec
+iscas89-s820,rand1,1,pdr,EQ,0.098,Verification of invariant with 20 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s820,rand1,1,dprove,EQ,1.006,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s820,rand1,2,dsec,EQ,0.077,Networks are equivalent.  Time =     0.02 sec
+iscas89-s820,rand1,2,pdr,EQ,0.104,Verification of invariant with 18 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s820,rand1,2,dprove,EQ,0.723,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s820,rand1,4,dsec,EQ,0.087,Networks are equivalent.  Time =     0.03 sec
+iscas89-s820,rand1,4,pdr,EQ,0.104,Verification of invariant with 18 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s820,rand1,4,dprove,EQ,0.692,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s820,rand1,6,dsec,EQ,0.083,Networks are equivalent.  Time =     0.02 sec
+iscas89-s820,rand1,6,pdr,EQ,0.101,Verification of invariant with 18 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s820,rand1,6,dprove,EQ,0.468,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s838,zero,1,dsec,EQ,0.103,Networks are equivalent.  Time =     0.04 sec
+iscas89-s838,zero,1,pdr,EQ,0.118,Verification of invariant with 69 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s838,zero,1,dprove,EQ,0.13,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,zero,2,dsec,EQ,0.093,Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,zero,2,pdr,EQ,0.1,Verification of invariant with 69 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s838,zero,2,dprove,EQ,0.123,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,zero,4,dsec,EQ,0.088,Networks are equivalent.  Time =     0.04 sec
+iscas89-s838,zero,4,pdr,EQ,0.11,Verification of invariant with 70 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s838,zero,4,dprove,EQ,0.13,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,zero,6,dsec,EQ,0.083,Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,zero,6,pdr,EQ,0.106,Verification of invariant with 69 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s838,zero,6,dprove,EQ,0.124,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,rand1,1,dsec,EQ,0.101,Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,rand1,1,pdr,EQ,0.1,Verification of invariant with 81 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s838,rand1,1,dprove,EQ,0.12,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s838,rand1,2,dsec,EQ,0.088,Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,rand1,2,pdr,EQ,0.094,Verification of invariant with 83 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s838,rand1,2,dprove,EQ,0.112,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s838,rand1,4,dsec,EQ,0.109,Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,rand1,4,pdr,EQ,0.101,Verification of invariant with 93 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s838,rand1,4,dprove,EQ,0.12,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s838,rand1,6,dsec,EQ,0.104,Networks are equivalent.  Time =     0.04 sec
+iscas89-s838,rand1,6,pdr,EQ,0.112,Verification of invariant with 89 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s838,rand1,6,dprove,EQ,0.134,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s953,zero,1,dsec,EQ,0.079,Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,zero,1,pdr,EQ,1.666,Verification of invariant with 841 clauses was successful.  Time =     0.04 sec | Property proved.  Time =     1.61 sec
+iscas89-s953,zero,1,dprove,EQ,0.534,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,zero,2,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas89-s953,zero,2,pdr,EQ,1.605,Verification of invariant with 814 clauses was successful.  Time =     0.04 sec | Property proved.  Time =     1.56 sec
+iscas89-s953,zero,2,dprove,EQ,0.575,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s953,zero,4,dsec,EQ,0.092,Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,zero,4,pdr,EQ,1.535,Verification of invariant with 842 clauses was successful.  Time =     0.04 sec | Property proved.  Time =     1.47 sec
+iscas89-s953,zero,4,dprove,EQ,0.563,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,zero,6,dsec,EQ,0.078,Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,zero,6,pdr,EQ,1.57,Verification of invariant with 838 clauses was successful.  Time =     0.03 sec | Property proved.  Time =     1.51 sec
+iscas89-s953,zero,6,dprove,EQ,0.515,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s953,rand1,1,dsec,EQ,0.085,Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,rand1,1,pdr,EQ,0.183,Verification of invariant with 59 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.11 sec
+iscas89-s953,rand1,1,dprove,EQ,0.494,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,rand1,2,dsec,EQ,0.097,Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,rand1,2,pdr,EQ,0.161,Verification of invariant with 60 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.10 sec
+iscas89-s953,rand1,2,dprove,EQ,0.537,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,rand1,4,dsec,EQ,0.084,Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,rand1,4,pdr,EQ,0.165,Verification of invariant with 60 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.11 sec
+iscas89-s953,rand1,4,dprove,EQ,0.485,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s953,rand1,6,dsec,EQ,0.088,Networks are equivalent.  Time =     0.02 sec
+iscas89-s953,rand1,6,pdr,EQ,0.167,Verification of invariant with 60 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.11 sec
+iscas89-s953,rand1,6,dprove,EQ,0.56,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas89-s1196,zero,1,dsec,EQ,0.081,Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,zero,1,pdr,EQ,0.1,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s1196,zero,1,dprove,EQ,0.432,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,zero,2,dsec,EQ,0.061,Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,zero,2,pdr,EQ,0.109,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas89-s1196,zero,2,dprove,EQ,0.344,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,zero,4,dsec,EQ,0.081,Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,zero,4,pdr,EQ,0.099,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s1196,zero,4,dprove,EQ,0.468,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,zero,6,dsec,EQ,0.074,Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,zero,6,pdr,EQ,0.111,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s1196,zero,6,dprove,EQ,0.209,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,rand1,1,dsec,EQ,0.089,Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,rand1,1,pdr,EQ,0.108,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas89-s1196,rand1,1,dprove,EQ,0.543,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,rand1,2,dsec,EQ,0.078,Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,rand1,2,pdr,EQ,0.129,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.06 sec
+iscas89-s1196,rand1,2,dprove,EQ,0.348,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,rand1,4,dsec,EQ,0.076,Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,rand1,4,pdr,EQ,0.124,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.06 sec
+iscas89-s1196,rand1,4,dprove,EQ,0.418,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,rand1,6,dsec,EQ,0.087,Networks are equivalent.  Time =     0.01 sec
+iscas89-s1196,rand1,6,pdr,EQ,0.12,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.06 sec
+iscas89-s1196,rand1,6,dprove,EQ,0.147,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas89-s1423,zero,1,dsec,EQ,0.107,Networks are equivalent.  Time =     0.05 sec
+iscas89-s1423,zero,1,pdr,EQ,140.61,Verification of invariant with 256 clauses was successful.  Time =     0.01 sec | Property proved.  Time =   140.52 sec
+iscas89-s1423,zero,1,dprove,EQ,0.241,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,zero,2,dsec,EQ,0.127,Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,zero,2,pdr,EQ,555.692,Verification of invariant with 293 clauses was successful.  Time =     0.01 sec | Property proved.  Time =   555.62 sec
+iscas89-s1423,zero,2,dprove,EQ,0.276,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,zero,4,dsec,EQ,0.117,Networks are equivalent.  Time =     0.05 sec
+iscas89-s1423,zero,4,pdr,UNDECIDED,600.112,Reached timeout (600 seconds) in frame 30. | Property UNDECIDED.  Time =   600.04 sec
+iscas89-s1423,zero,4,dprove,EQ,0.25,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,zero,6,dsec,EQ,0.102,Networks are equivalent.  Time =     0.05 sec
+iscas89-s1423,zero,6,pdr,UNDECIDED,600.103,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.03 sec
+iscas89-s1423,zero,6,dprove,EQ,0.265,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,rand1,1,dsec,EQ,0.114,Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,rand1,1,pdr,UNDECIDED,600.173,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.09 sec
+iscas89-s1423,rand1,1,dprove,EQ,0.33,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,rand1,2,dsec,EQ,0.106,Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,rand1,2,pdr,UNDECIDED,600.146,Reached timeout (600 seconds) in frame 15. | Property UNDECIDED.  Time =   600.07 sec
+iscas89-s1423,rand1,2,dprove,EQ,0.311,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,rand1,4,dsec,EQ,0.088,Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,rand1,4,pdr,UNDECIDED,600.137,Reached timeout (600 seconds) in frame 20. | Property UNDECIDED.  Time =   600.06 sec
+iscas89-s1423,rand1,4,dprove,EQ,0.309,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,rand1,6,dsec,EQ,0.107,Networks are equivalent.  Time =     0.04 sec
+iscas89-s1423,rand1,6,pdr,UNDECIDED,600.191,Reached timeout (600 seconds) in frame 22. | Property UNDECIDED.  Time =   600.11 sec
+iscas89-s1423,rand1,6,dprove,EQ,0.323,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.03 sec
+iscas89-s1488,zero,1,dsec,EQ,0.146,Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,zero,1,pdr,EQ,0.212,Verification of invariant with 26 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.14 sec
+iscas89-s1488,zero,1,dprove,EQ,0.662,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,zero,2,dsec,EQ,0.14,Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,zero,2,pdr,EQ,0.198,Verification of invariant with 25 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.13 sec
+iscas89-s1488,zero,2,dprove,EQ,0.871,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,zero,4,dsec,EQ,0.143,Networks are equivalent.  Time =     0.08 sec
+iscas89-s1488,zero,4,pdr,EQ,0.205,Verification of invariant with 30 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.13 sec
+iscas89-s1488,zero,4,dprove,EQ,0.719,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.08 sec
+iscas89-s1488,zero,6,dsec,EQ,0.145,Networks are equivalent.  Time =     0.08 sec
+iscas89-s1488,zero,6,pdr,EQ,0.16,Verification of invariant with 23 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.10 sec
+iscas89-s1488,zero,6,dprove,EQ,0.504,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.08 sec
+iscas89-s1488,rand1,1,dsec,EQ,0.139,Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,rand1,1,pdr,EQ,0.158,Verification of invariant with 22 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.09 sec
+iscas89-s1488,rand1,1,dprove,EQ,0.636,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,rand1,2,dsec,EQ,0.146,Networks are equivalent.  Time =     0.08 sec
+iscas89-s1488,rand1,2,pdr,EQ,0.189,Verification of invariant with 24 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.12 sec
+iscas89-s1488,rand1,2,dprove,EQ,0.72,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.08 sec
+iscas89-s1488,rand1,4,dsec,EQ,0.141,Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,rand1,4,pdr,EQ,0.162,Verification of invariant with 22 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.10 sec
+iscas89-s1488,rand1,4,dprove,EQ,0.575,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,rand1,6,dsec,EQ,0.113,Networks are equivalent.  Time =     0.07 sec
+iscas89-s1488,rand1,6,pdr,EQ,0.195,Verification of invariant with 23 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.11 sec
+iscas89-s1488,rand1,6,dprove,EQ,1.016,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iscas89-s5378,zero,1,dsec,EQ,0.402,Networks are equivalent.  Time =     0.33 sec
+iscas89-s5378,zero,1,pdr,EQ,5.222,Verification of invariant with 895 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     5.15 sec
+iscas89-s5378,zero,1,dprove,EQ,0.431,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.32 sec
+iscas89-s5378,zero,2,dsec,EQ,0.48,Networks are equivalent.  Time =     0.41 sec
+iscas89-s5378,zero,2,pdr,EQ,3.774,Verification of invariant with 698 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     3.70 sec
+iscas89-s5378,zero,2,dprove,EQ,0.535,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.41 sec
+iscas89-s5378,zero,4,dsec,EQ,5.58,Verification of invariant with 345 clauses was successful.  Time =     0.00 sec | Networks are equivalent.  Time =     5.50 sec
+iscas89-s5378,zero,4,pdr,EQ,4.626,Verification of invariant with 774 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     4.56 sec
+iscas89-s5378,zero,4,dprove,EQ,5.29,Verification of invariant with 345 clauses was successful.  Time =     0.00 sec | Networks are equivalent.  Time =     5.16 sec
+iscas89-s5378,zero,6,dsec,EQ,6.146,Verification of invariant with 309 clauses was successful.  Time =     0.00 sec | Networks are equivalent.  Time =     6.07 sec
+iscas89-s5378,zero,6,pdr,EQ,5.705,Verification of invariant with 867 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     5.63 sec
+iscas89-s5378,zero,6,dprove,EQ,6.223,Verification of invariant with 309 clauses was successful.  Time =     0.00 sec | Networks are equivalent.  Time =     6.10 sec
+iscas89-s5378,rand1,1,dsec,EQ,0.429,Networks are equivalent.  Time =     0.36 sec
+iscas89-s5378,rand1,1,pdr,EQ,15.876,Verification of invariant with 4533 clauses was successful.  Time =     0.03 sec | Property proved.  Time =    15.81 sec
+iscas89-s5378,rand1,1,dprove,EQ,0.488,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.37 sec
+iscas89-s5378,rand1,2,dsec,EQ,0.476,Networks are equivalent.  Time =     0.40 sec
+iscas89-s5378,rand1,2,pdr,EQ,23.322,Verification of invariant with 4132 clauses was successful.  Time =     0.03 sec | Property proved.  Time =    23.25 sec
+iscas89-s5378,rand1,2,dprove,EQ,0.523,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.41 sec
+iscas89-s5378,rand1,4,dsec,EQ,0.449,Networks are equivalent.  Time =     0.36 sec
+iscas89-s5378,rand1,4,pdr,EQ,26.85,Verification of invariant with 4778 clauses was successful.  Time =     0.04 sec | Property proved.  Time =    26.77 sec
+iscas89-s5378,rand1,4,dprove,EQ,0.475,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.36 sec
+iscas89-s5378,rand1,6,dsec,EQ,0.59,Networks are equivalent.  Time =     0.53 sec
+iscas89-s5378,rand1,6,pdr,EQ,24.063,Verification of invariant with 4398 clauses was successful.  Time =     0.04 sec | Property proved.  Time =    23.98 sec
+iscas89-s5378,rand1,6,dprove,EQ,0.684,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.57 sec
+iscas89-s9234,zero,1,dsec,EQ,0.393,Networks are equivalent.  Time =     0.32 sec
+iscas89-s9234,zero,1,pdr,UNDECIDED,600.705,Reached timeout (600 seconds) in frame 163. | Property UNDECIDED.  Time =   600.59 sec
+iscas89-s9234,zero,1,dprove,EQ,0.556,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.32 sec
+iscas89-s9234,zero,2,dsec,EQ,0.396,Networks are equivalent.  Time =     0.33 sec
+iscas89-s9234,zero,2,pdr,UNDECIDED,600.136,Reached timeout (600 seconds) in frame 27. | Property UNDECIDED.  Time =   600.05 sec
+iscas89-s9234,zero,2,dprove,EQ,0.599,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.32 sec
+iscas89-s9234,zero,4,dsec,EQ,0.368,Networks are equivalent.  Time =     0.29 sec
+iscas89-s9234,zero,4,pdr,UNDECIDED,600.141,Reached timeout (600 seconds) in frame 29. | Property UNDECIDED.  Time =   600.04 sec
+iscas89-s9234,zero,4,dprove,EQ,0.648,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.30 sec
+iscas89-s9234,zero,6,dsec,EQ,0.393,Networks are equivalent.  Time =     0.32 sec
+iscas89-s9234,zero,6,pdr,UNDECIDED,600.264,Reached timeout (600 seconds) in frame 51. | Property UNDECIDED.  Time =   600.16 sec
+iscas89-s9234,zero,6,dprove,EQ,0.699,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.32 sec
+iscas89-s9234,rand1,1,dsec,EQ,0.248,Networks are equivalent.  Time =     0.17 sec
+iscas89-s9234,rand1,1,pdr,UNDECIDED,600.215,Reached timeout (600 seconds) in frame 15. | Property UNDECIDED.  Time =   600.12 sec
+iscas89-s9234,rand1,1,dprove,EQ,0.409,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.17 sec
+iscas89-s9234,rand1,2,dsec,EQ,0.421,Networks are equivalent.  Time =     0.35 sec
+iscas89-s9234,rand1,2,pdr,UNDECIDED,600.224,Reached timeout (600 seconds) in frame 30. | Property UNDECIDED.  Time =   600.14 sec
+iscas89-s9234,rand1,2,dprove,EQ,0.566,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.35 sec
+iscas89-s9234,rand1,4,dsec,EQ,0.351,Networks are equivalent.  Time =     0.29 sec
+iscas89-s9234,rand1,4,pdr,UNDECIDED,600.127,Reached timeout (600 seconds) in frame 18. | Property UNDECIDED.  Time =   600.04 sec
+iscas89-s9234,rand1,4,dprove,EQ,0.546,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.34 sec
+iscas89-s9234,rand1,6,dsec,EQ,0.416,Networks are equivalent.  Time =     0.34 sec
+iscas89-s9234,rand1,6,pdr,UNDECIDED,600.189,Reached timeout (600 seconds) in frame 15. | Property UNDECIDED.  Time =   600.10 sec
+iscas89-s9234,rand1,6,dprove,EQ,0.56,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.33 sec
+iscas89-s13207,zero,1,dsec,EQ,0.726,Networks are equivalent.  Time =     0.65 sec
+iscas89-s13207,zero,1,pdr,UNDECIDED,600.327,Reached timeout (600 seconds) in frame 142. | Property UNDECIDED.  Time =   600.20 sec
+iscas89-s13207,zero,1,dprove,EQ,1.466,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.65 sec
+iscas89-s13207,zero,2,dsec,EQ,0.855,Networks are equivalent.  Time =     0.78 sec
+iscas89-s13207,zero,2,pdr,UNDECIDED,600.318,Reached timeout (600 seconds) in frame 150. | Property UNDECIDED.  Time =   600.21 sec
+iscas89-s13207,zero,2,dprove,EQ,1.556,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.79 sec
+iscas89-s13207,zero,4,dsec,EQ,0.871,Networks are equivalent.  Time =     0.80 sec
+iscas89-s13207,zero,4,pdr,UNDECIDED,600.512,Reached timeout (600 seconds) in frame 129. | Property UNDECIDED.  Time =   600.42 sec
+iscas89-s13207,zero,4,dprove,EQ,1.548,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.78 sec
+iscas89-s13207,zero,6,dsec,EQ,0.789,Networks are equivalent.  Time =     0.72 sec
+iscas89-s13207,zero,6,pdr,UNDECIDED,600.372,Reached timeout (600 seconds) in frame 101. | Property UNDECIDED.  Time =   600.14 sec
+iscas89-s13207,zero,6,dprove,EQ,1.511,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.67 sec
+iscas89-s13207,rand1,1,dsec,EQ,73.87,Networks are equivalent.  Time =    73.79 sec
+iscas89-s13207,rand1,1,pdr,UNDECIDED,600.252,Reached timeout (600 seconds) in frame 78. | Property UNDECIDED.  Time =   600.13 sec
+iscas89-s13207,rand1,1,dprove,EQ,76.379,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    75.85 sec
+iscas89-s13207,rand1,2,dsec,EQ,104.08,Networks are equivalent.  Time =   103.99 sec
+iscas89-s13207,rand1,2,pdr,UNDECIDED,600.336,Reached timeout (600 seconds) in frame 130. | Property UNDECIDED.  Time =   600.19 sec
+iscas89-s13207,rand1,2,dprove,EQ,99.854,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    99.32 sec
+iscas89-s13207,rand1,4,dsec,EQ,45.369,Networks are equivalent.  Time =    45.29 sec
+iscas89-s13207,rand1,4,pdr,UNDECIDED,600.357,Reached timeout (600 seconds) in frame 85. | Property UNDECIDED.  Time =   600.23 sec
+iscas89-s13207,rand1,4,dprove,EQ,47.756,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    47.26 sec
+iscas89-s13207,rand1,6,dsec,UNDECIDED,82.542,"Networks are UNDECIDED.   Time =    82.45 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s13207,rand1,6,pdr,UNDECIDED,600.509,Reached timeout (600 seconds) in frame 83. | Property UNDECIDED.  Time =   600.38 sec
+iscas89-s13207,rand1,6,dprove,UNDECIDED,624.168,"Networks are UNDECIDED.   Time =   623.56 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,zero,1,dsec,UNDECIDED,76.554,"Networks are UNDECIDED.   Time =    76.46 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,zero,1,pdr,UNDECIDED,600.219,Reached timeout (600 seconds) in frame 56. | Property UNDECIDED.  Time =   600.12 sec
+iscas89-s15850,zero,1,dprove,UNDECIDED,616.866,"Networks are UNDECIDED.   Time =   616.60 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,zero,2,dsec,UNDECIDED,74.951,"Networks are UNDECIDED.   Time =    74.84 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,zero,2,pdr,UNDECIDED,600.328,Reached timeout (600 seconds) in frame 99. | Property UNDECIDED.  Time =   600.18 sec
+iscas89-s15850,zero,2,dprove,UNDECIDED,614.354,"Networks are UNDECIDED.   Time =   614.10 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,zero,4,dsec,UNDECIDED,74.996,"Networks are UNDECIDED.   Time =    74.91 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,zero,4,pdr,UNDECIDED,600.202,Reached timeout (600 seconds) in frame 57. | Property UNDECIDED.  Time =   600.10 sec
+iscas89-s15850,zero,4,dprove,UNDECIDED,615.265,"Networks are UNDECIDED.   Time =   615.04 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,zero,6,dsec,UNDECIDED,75.169,"Networks are UNDECIDED.   Time =    75.06 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,zero,6,pdr,UNDECIDED,600.184,Reached timeout (600 seconds) in frame 19. | Property UNDECIDED.  Time =   600.10 sec
+iscas89-s15850,zero,6,dprove,UNDECIDED,615.559,"Networks are UNDECIDED.   Time =   615.30 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s15850,rand1,1,dsec,EQ,1.214,Networks are equivalent.  Time =     1.14 sec
+iscas89-s15850,rand1,1,pdr,UNDECIDED,600.155,Reached timeout (600 seconds) in frame 21. | Property UNDECIDED.  Time =   600.06 sec
+iscas89-s15850,rand1,1,dprove,EQ,1.274,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.12 sec
+iscas89-s15850,rand1,2,dsec,EQ,3.72,Networks are equivalent.  Time =     3.64 sec
+iscas89-s15850,rand1,2,pdr,UNDECIDED,600.152,Reached timeout (600 seconds) in frame 21. | Property UNDECIDED.  Time =   600.06 sec
+iscas89-s15850,rand1,2,dprove,EQ,3.764,Reached local conflict limit (2000). | Networks are equivalent.  Time =     3.62 sec
+iscas89-s15850,rand1,4,dsec,EQ,2.267,Networks are equivalent.  Time =     2.19 sec
+iscas89-s15850,rand1,4,pdr,UNDECIDED,600.133,Reached timeout (600 seconds) in frame 22. | Property UNDECIDED.  Time =   600.06 sec
+iscas89-s15850,rand1,4,dprove,EQ,2.337,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.19 sec
+iscas89-s15850,rand1,6,dsec,EQ,2.222,Networks are equivalent.  Time =     2.14 sec
+iscas89-s15850,rand1,6,pdr,UNDECIDED,600.257,Reached timeout (600 seconds) in frame 42. | Property UNDECIDED.  Time =   600.14 sec
+iscas89-s15850,rand1,6,dprove,EQ,2.27,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.13 sec
+iscas89-s35932,zero,1,dsec,EQ,4.289,Networks are equivalent.  Time =     4.17 sec
+iscas89-s35932,zero,1,pdr,UNDECIDED,600.158,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.05 sec
+iscas89-s35932,zero,1,dprove,EQ,4.293,Reached local conflict limit (2000). | Networks are equivalent.  Time =     3.98 sec
+iscas89-s35932,zero,2,dsec,EQ,5.038,Networks are equivalent.  Time =     4.93 sec
+iscas89-s35932,zero,2,pdr,UNDECIDED,600.175,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.07 sec
+iscas89-s35932,zero,2,dprove,EQ,5.209,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.93 sec
+iscas89-s35932,zero,4,dsec,EQ,4.969,Networks are equivalent.  Time =     4.85 sec
+iscas89-s35932,zero,4,pdr,UNDECIDED,600.148,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.05 sec
+iscas89-s35932,zero,4,dprove,EQ,4.879,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.63 sec
+iscas89-s35932,zero,6,dsec,EQ,4.665,Networks are equivalent.  Time =     4.56 sec
+iscas89-s35932,zero,6,pdr,UNDECIDED,600.145,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.04 sec
+iscas89-s35932,zero,6,dprove,EQ,5.002,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.73 sec
+iscas89-s35932,rand1,1,dsec,EQ,1.389,Networks are equivalent.  Time =     1.27 sec
+iscas89-s35932,rand1,1,pdr,UNDECIDED,600.172,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.06 sec
+iscas89-s35932,rand1,1,dprove,EQ,2.021,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.44 sec
+iscas89-s35932,rand1,2,dsec,EQ,1.609,Networks are equivalent.  Time =     1.50 sec
+iscas89-s35932,rand1,2,pdr,UNDECIDED,600.144,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.04 sec
+iscas89-s35932,rand1,2,dprove,EQ,2.201,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.59 sec
+iscas89-s35932,rand1,4,dsec,EQ,1.591,Networks are equivalent.  Time =     1.49 sec
+iscas89-s35932,rand1,4,pdr,UNDECIDED,600.162,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.05 sec
+iscas89-s35932,rand1,4,dprove,EQ,2.149,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.56 sec
+iscas89-s35932,rand1,6,dsec,EQ,1.564,Networks are equivalent.  Time =     1.46 sec
+iscas89-s35932,rand1,6,pdr,UNDECIDED,600.14,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.04 sec
+iscas89-s35932,rand1,6,dprove,EQ,2.266,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.72 sec
+iscas89-s38417,zero,1,dsec,TIMEOUT,630.151,
+iscas89-s38417,zero,1,pdr,UNDECIDED,600.303,Reached timeout (600 seconds) in frame 73. | Property UNDECIDED.  Time =   600.18 sec
+iscas89-s38417,zero,1,dprove,TIMEOUT,630.142,No output failed in 9 frames.  Time =     0.14 sec | Reached local conflict limit (2000).
+iscas89-s38417,zero,2,dsec,EQ,17.229,Networks are equivalent.  Time =    17.12 sec
+iscas89-s38417,zero,2,pdr,UNDECIDED,626.929,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   626.83 sec
+iscas89-s38417,zero,2,dprove,EQ,17.756,Reached local conflict limit (2000). | Networks are equivalent.  Time =    17.25 sec
+iscas89-s38417,zero,4,dsec,TIMEOUT,630.142,
+iscas89-s38417,zero,4,pdr,UNDECIDED,600.428,Reached timeout (600 seconds) in frame 85. | Property UNDECIDED.  Time =   600.30 sec
+iscas89-s38417,zero,4,dprove,TIMEOUT,630.132,No output failed in 10 frames.  Time =     0.26 sec | Reached local conflict limit (2000).
+iscas89-s38417,zero,6,dsec,UNDECIDED,201.849,"Networks are UNDECIDED.   Time =   201.68 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38417,zero,6,pdr,UNDECIDED,600.696,Reached timeout (600 seconds) in frame 92. | Property UNDECIDED.  Time =   600.56 sec
+iscas89-s38417,zero,6,dprove,TIMEOUT,630.277,No output failed in 10 frames.  Time =     0.25 sec | Reached local conflict limit (2000).
+iscas89-s38417,rand1,1,dsec,TIMEOUT,630.156,
+iscas89-s38417,rand1,1,pdr,UNDECIDED,600.252,Reached timeout (600 seconds) in frame 19. | Property UNDECIDED.  Time =   600.14 sec
+iscas89-s38417,rand1,1,dprove,TIMEOUT,630.159,No output failed in 9 frames.  Time =     0.38 sec | Reached local conflict limit (2000).
+iscas89-s38417,rand1,2,dsec,UNDECIDED,479.819,"Networks are UNDECIDED.   Time =   479.68 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38417,rand1,2,pdr,UNDECIDED,612.517,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   612.41 sec
+iscas89-s38417,rand1,2,dprove,TIMEOUT,630.156,No output failed in 9 frames.  Time =     0.34 sec | Reached local conflict limit (2000).
+iscas89-s38417,rand1,4,dsec,UNDECIDED,535.606,"Networks are UNDECIDED.   Time =   535.45 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38417,rand1,4,pdr,UNDECIDED,600.201,Reached timeout (600 seconds) in frame 17. | Property UNDECIDED.  Time =   600.09 sec
+iscas89-s38417,rand1,4,dprove,TIMEOUT,630.152,No output failed in 9 frames.  Time =     0.34 sec | Reached local conflict limit (2000).
+iscas89-s38417,rand1,6,dsec,UNDECIDED,422.18,"Networks are UNDECIDED.   Time =   422.03 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38417,rand1,6,pdr,UNDECIDED,600.199,Reached timeout (600 seconds) in frame 19. | Property UNDECIDED.  Time =   600.08 sec
+iscas89-s38417,rand1,6,dprove,TIMEOUT,630.193,No output failed in 9 frames.  Time =     0.32 sec | Reached local conflict limit (2000).
+iscas89-s38584,zero,1,dsec,EQ,10.188,Networks are equivalent.  Time =    10.08 sec
+iscas89-s38584,zero,1,pdr,UNDECIDED,600.156,Reached timeout (600 seconds) in frame 9. | Property UNDECIDED.  Time =   600.05 sec
+iscas89-s38584,zero,1,dprove,EQ,10.224,Reached local conflict limit (2000). | Networks are equivalent.  Time =     9.82 sec
+iscas89-s38584,zero,2,dsec,EQ,11.336,Networks are equivalent.  Time =    11.23 sec
+iscas89-s38584,zero,2,pdr,UNDECIDED,600.163,Reached timeout (600 seconds) in frame 9. | Property UNDECIDED.  Time =   600.05 sec
+iscas89-s38584,zero,2,dprove,EQ,11.439,Reached local conflict limit (2000). | Networks are equivalent.  Time =    11.04 sec
+iscas89-s38584,zero,4,dsec,UNDECIDED,179.046,"Networks are UNDECIDED.   Time =   178.95 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38584,zero,4,pdr,UNDECIDED,600.199,Reached timeout (600 seconds) in frame 10. | Property UNDECIDED.  Time =   600.09 sec
+iscas89-s38584,zero,4,dprove,TIMEOUT,630.137,No output failed in 4 frames.  Time =     0.18 sec | Reached local conflict limit (2000).
+iscas89-s38584,zero,6,dsec,UNDECIDED,155.771,"Networks are UNDECIDED.   Time =   155.65 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38584,zero,6,pdr,UNDECIDED,600.156,Reached timeout (600 seconds) in frame 9. | Property UNDECIDED.  Time =   600.05 sec
+iscas89-s38584,zero,6,dprove,TIMEOUT,630.125,No output failed in 4 frames.  Time =     0.24 sec | Reached local conflict limit (2000).
+iscas89-s38584,rand1,1,dsec,UNDECIDED,101.602,"Networks are UNDECIDED.   Time =   101.48 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38584,rand1,1,pdr,UNDECIDED,600.18,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.07 sec
+iscas89-s38584,rand1,1,dprove,TIMEOUT,630.122,No output failed in 3 frames.  Time =     0.31 sec | Reached local conflict limit (2000).
+iscas89-s38584,rand1,2,dsec,UNDECIDED,104.796,"Networks are UNDECIDED.   Time =   104.66 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38584,rand1,2,pdr,UNDECIDED,600.188,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.07 sec
+iscas89-s38584,rand1,2,dprove,TIMEOUT,630.128,No output failed in 3 frames.  Time =     0.31 sec | Reached local conflict limit (2000).
+iscas89-s38584,rand1,4,dsec,EQ,46.889,Verification of invariant with 382 clauses was successful.  Time =     0.03 sec | Networks are equivalent.  Time =    46.80 sec
+iscas89-s38584,rand1,4,pdr,UNDECIDED,600.173,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.06 sec
+iscas89-s38584,rand1,4,dprove,EQ,45.032,Verification of invariant with 382 clauses was successful.  Time =     0.03 sec | Networks are equivalent.  Time =    44.54 sec
+iscas89-s38584,rand1,6,dsec,UNDECIDED,109.117,"Networks are UNDECIDED.   Time =   109.00 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iscas89-s38584,rand1,6,pdr,UNDECIDED,600.149,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.04 sec
+iscas89-s38584,rand1,6,dprove,TIMEOUT,630.133,No output failed in 3 frames.  Time =     0.33 sec | Reached local conflict limit (2000).
+iscas99-b01,zero,1,dsec,EQ,0.067,Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,zero,1,pdr,EQ,0.096,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas99-b01,zero,1,dprove,EQ,0.089,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b01,zero,2,dsec,EQ,0.067,Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,zero,2,pdr,EQ,0.101,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas99-b01,zero,2,dprove,EQ,0.092,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b01,zero,4,dsec,EQ,0.067,Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,zero,4,pdr,EQ,0.097,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas99-b01,zero,4,dprove,EQ,0.09,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b01,zero,6,dsec,EQ,0.068,Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,zero,6,pdr,EQ,0.098,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas99-b01,zero,6,dprove,EQ,0.088,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b01,rand1,1,dsec,EQ,0.069,Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,rand1,1,pdr,EQ,0.09,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b01,rand1,1,dprove,EQ,0.092,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,rand1,2,dsec,EQ,0.072,Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,rand1,2,pdr,EQ,0.106,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.05 sec
+iscas99-b01,rand1,2,dprove,EQ,0.09,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,rand1,4,dsec,EQ,0.07,Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,rand1,4,pdr,EQ,0.101,Verification of invariant with 12 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.04 sec
+iscas99-b01,rand1,4,dprove,EQ,0.089,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,rand1,6,dsec,EQ,0.067,Networks are equivalent.  Time =     0.01 sec
+iscas99-b01,rand1,6,pdr,EQ,0.094,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b01,rand1,6,dprove,EQ,0.086,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b02,zero,1,dsec,EQ,0.067,Networks are equivalent.  Time =     0.01 sec
+iscas99-b02,zero,1,pdr,EQ,0.095,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b02,zero,1,dprove,EQ,0.085,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b02,zero,2,dsec,EQ,0.071,Networks are equivalent.  Time =     0.01 sec
+iscas99-b02,zero,2,pdr,EQ,0.095,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b02,zero,2,dprove,EQ,0.079,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b02,zero,4,dsec,EQ,0.067,Networks are equivalent.  Time =     0.01 sec
+iscas99-b02,zero,4,pdr,EQ,0.093,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b02,zero,4,dprove,EQ,0.08,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b02,zero,6,dsec,EQ,0.066,Networks are equivalent.  Time =     0.01 sec
+iscas99-b02,zero,6,pdr,EQ,0.092,Verification of invariant with 10 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b02,zero,6,dprove,EQ,0.08,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b02,rand1,1,dsec,EQ,0.066,Networks are equivalent.  Time =     0.01 sec
+iscas99-b02,rand1,1,pdr,EQ,0.087,Verification of invariant with 9 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b02,rand1,1,dprove,EQ,0.085,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b02,rand1,2,dsec,EQ,0.068,Networks are equivalent.  Time =     0.01 sec
+iscas99-b02,rand1,2,pdr,EQ,0.086,Verification of invariant with 9 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas99-b02,rand1,2,dprove,EQ,0.079,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b02,rand1,4,dsec,EQ,0.065,Networks are equivalent.  Time =     0.01 sec
+iscas99-b02,rand1,4,pdr,EQ,0.084,Verification of invariant with 9 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas99-b02,rand1,4,dprove,EQ,0.083,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b02,rand1,6,dsec,EQ,0.068,Networks are equivalent.  Time =     0.01 sec
+iscas99-b02,rand1,6,pdr,EQ,0.084,Verification of invariant with 9 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas99-b02,rand1,6,dprove,EQ,0.079,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b03,zero,1,dsec,EQ,0.076,Networks are equivalent.  Time =     0.02 sec
+iscas99-b03,zero,1,pdr,EQ,0.191,Verification of invariant with 123 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.13 sec
+iscas99-b03,zero,1,dprove,EQ,0.095,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,zero,2,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,zero,2,pdr,EQ,0.238,Verification of invariant with 113 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.18 sec
+iscas99-b03,zero,2,dprove,EQ,0.097,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,zero,4,dsec,EQ,0.076,Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,zero,4,pdr,EQ,0.46,Verification of invariant with 163 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.40 sec
+iscas99-b03,zero,4,dprove,EQ,0.089,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,zero,6,dsec,EQ,0.071,Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,zero,6,pdr,EQ,0.188,Verification of invariant with 110 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.12 sec
+iscas99-b03,zero,6,dprove,EQ,0.09,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,rand1,1,dsec,EQ,0.073,Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,rand1,1,pdr,EQ,0.307,Verification of invariant with 111 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.25 sec
+iscas99-b03,rand1,1,dprove,EQ,0.107,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,rand1,2,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,rand1,2,pdr,EQ,0.37,Verification of invariant with 87 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.31 sec
+iscas99-b03,rand1,2,dprove,EQ,0.12,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b03,rand1,4,dsec,EQ,0.087,Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,rand1,4,pdr,EQ,0.3,Verification of invariant with 90 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.25 sec
+iscas99-b03,rand1,4,dprove,EQ,0.112,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,rand1,6,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas99-b03,rand1,6,pdr,EQ,0.425,Verification of invariant with 111 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.36 sec
+iscas99-b03,rand1,6,dprove,EQ,0.1,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b04,zero,1,dsec,EQ,0.082,Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,zero,1,pdr,EQ,0.307,Verification of invariant with 146 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     0.27 sec
+iscas99-b04,zero,1,dprove,EQ,0.151,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,zero,2,dsec,EQ,0.083,Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,zero,2,pdr,EQ,0.236,Verification of invariant with 142 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     0.20 sec
+iscas99-b04,zero,2,dprove,EQ,0.143,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,zero,4,dsec,EQ,0.062,Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,zero,4,pdr,EQ,0.333,Verification of invariant with 137 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     0.27 sec
+iscas99-b04,zero,4,dprove,EQ,0.099,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b04,zero,6,dsec,EQ,0.08,Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,zero,6,pdr,EQ,0.254,Verification of invariant with 144 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     0.22 sec
+iscas99-b04,zero,6,dprove,EQ,0.098,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b04,rand1,1,dsec,EQ,0.084,Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,rand1,1,pdr,EQ,0.328,Verification of invariant with 139 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     0.27 sec
+iscas99-b04,rand1,1,dprove,EQ,0.14,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,rand1,2,dsec,EQ,0.087,Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,rand1,2,pdr,EQ,0.341,Verification of invariant with 146 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     0.28 sec
+iscas99-b04,rand1,2,dprove,EQ,0.128,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,rand1,4,dsec,EQ,0.083,Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,rand1,4,pdr,EQ,0.288,Verification of invariant with 138 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     0.24 sec
+iscas99-b04,rand1,4,dprove,EQ,0.14,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,rand1,6,dsec,EQ,0.084,Networks are equivalent.  Time =     0.02 sec
+iscas99-b04,rand1,6,pdr,EQ,0.27,Verification of invariant with 139 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     0.23 sec
+iscas99-b04,rand1,6,dprove,EQ,0.156,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b06,zero,1,dsec,EQ,0.067,Networks are equivalent.  Time =     0.01 sec
+iscas99-b06,zero,1,pdr,EQ,0.093,Verification of invariant with 19 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b06,zero,1,dprove,EQ,0.096,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,zero,2,dsec,EQ,0.062,Networks are equivalent.  Time =     0.01 sec
+iscas99-b06,zero,2,pdr,EQ,0.064,Verification of invariant with 19 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b06,zero,2,dprove,EQ,0.093,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,zero,4,dsec,EQ,0.04,Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,zero,4,pdr,EQ,0.088,Verification of invariant with 19 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b06,zero,4,dprove,EQ,0.089,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,zero,6,dsec,EQ,0.064,Networks are equivalent.  Time =     0.01 sec
+iscas99-b06,zero,6,pdr,EQ,0.093,Verification of invariant with 19 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b06,zero,6,dprove,EQ,0.06,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,rand1,1,dsec,EQ,0.078,Networks are equivalent.  Time =     0.01 sec
+iscas99-b06,rand1,1,pdr,EQ,0.093,Verification of invariant with 18 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b06,rand1,1,dprove,EQ,0.078,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,rand1,2,dsec,EQ,0.051,Networks are equivalent.  Time =     0.01 sec
+iscas99-b06,rand1,2,pdr,EQ,0.056,Verification of invariant with 18 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas99-b06,rand1,2,dprove,EQ,0.097,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,rand1,4,dsec,EQ,0.068,Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,rand1,4,pdr,EQ,0.089,Verification of invariant with 18 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.03 sec
+iscas99-b06,rand1,4,dprove,EQ,0.095,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b06,rand1,6,dsec,EQ,0.051,Networks are equivalent.  Time =     0.01 sec
+iscas99-b06,rand1,6,pdr,EQ,0.055,Verification of invariant with 18 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.02 sec
+iscas99-b06,rand1,6,dprove,EQ,0.096,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b07,zero,1,dsec,EQ,0.08,Networks are equivalent.  Time =     0.04 sec
+iscas99-b07,zero,1,pdr,EQ,6.752,Verification of invariant with 417 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     6.69 sec
+iscas99-b07,zero,1,dprove,EQ,0.209,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.04 sec
+iscas99-b07,zero,2,dsec,EQ,0.079,Networks are equivalent.  Time =     0.03 sec
+iscas99-b07,zero,2,pdr,EQ,3.492,Verification of invariant with 469 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     3.45 sec
+iscas99-b07,zero,2,dprove,EQ,0.196,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.04 sec
+iscas99-b07,zero,4,dsec,EQ,0.103,Networks are equivalent.  Time =     0.04 sec
+iscas99-b07,zero,4,pdr,EQ,5.384,Verification of invariant with 447 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     5.32 sec
+iscas99-b07,zero,4,dprove,EQ,0.131,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas99-b07,zero,6,dsec,EQ,0.085,Networks are equivalent.  Time =     0.04 sec
+iscas99-b07,zero,6,pdr,EQ,4.025,Verification of invariant with 438 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     3.97 sec
+iscas99-b07,zero,6,dprove,EQ,0.145,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.04 sec
+iscas99-b07,rand1,1,dsec,EQ,0.063,Networks are equivalent.  Time =     0.00 sec
+iscas99-b07,rand1,1,pdr,EQ,0.408,Verification of invariant with 79 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.35 sec
+iscas99-b07,rand1,1,dprove,EQ,0.076,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b07,rand1,2,dsec,EQ,0.061,Networks are equivalent.  Time =     0.00 sec
+iscas99-b07,rand1,2,pdr,EQ,0.356,Verification of invariant with 71 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.32 sec
+iscas99-b07,rand1,2,dprove,EQ,0.071,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b07,rand1,4,dsec,EQ,0.065,Networks are equivalent.  Time =     0.00 sec
+iscas99-b07,rand1,4,pdr,EQ,0.485,Verification of invariant with 106 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.42 sec
+iscas99-b07,rand1,4,dprove,EQ,0.094,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b07,rand1,6,dsec,EQ,0.061,Networks are equivalent.  Time =     0.00 sec
+iscas99-b07,rand1,6,pdr,EQ,0.5,Verification of invariant with 92 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.44 sec
+iscas99-b07,rand1,6,dprove,EQ,0.072,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.00 sec
+iscas99-b08,zero,1,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,zero,1,pdr,EQ,0.246,Verification of invariant with 46 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.18 sec
+iscas99-b08,zero,1,dprove,EQ,0.122,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,zero,2,dsec,EQ,0.074,Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,zero,2,pdr,EQ,0.263,Verification of invariant with 47 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.20 sec
+iscas99-b08,zero,2,dprove,EQ,0.122,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,zero,4,dsec,EQ,0.074,Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,zero,4,pdr,EQ,0.214,Verification of invariant with 45 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.15 sec
+iscas99-b08,zero,4,dprove,EQ,0.117,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,zero,6,dsec,EQ,0.074,Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,zero,6,pdr,EQ,0.235,Verification of invariant with 44 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.17 sec
+iscas99-b08,zero,6,dprove,EQ,0.098,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,rand1,1,dsec,EQ,0.082,Networks are equivalent.  Time =     0.02 sec
+iscas99-b08,rand1,1,pdr,EQ,0.255,Verification of invariant with 47 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.19 sec
+iscas99-b08,rand1,1,dprove,EQ,0.129,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b08,rand1,2,dsec,EQ,0.046,Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,rand1,2,pdr,EQ,0.161,Verification of invariant with 47 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.13 sec
+iscas99-b08,rand1,2,dprove,EQ,0.123,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.02 sec
+iscas99-b08,rand1,4,dsec,EQ,0.08,Networks are equivalent.  Time =     0.02 sec
+iscas99-b08,rand1,4,pdr,EQ,0.368,Verification of invariant with 52 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.30 sec
+iscas99-b08,rand1,4,dprove,EQ,0.087,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b08,rand1,6,dsec,EQ,0.078,Networks are equivalent.  Time =     0.02 sec
+iscas99-b08,rand1,6,pdr,EQ,0.351,Verification of invariant with 52 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.29 sec
+iscas99-b08,rand1,6,dprove,EQ,0.088,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,zero,1,dsec,EQ,0.072,Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,zero,1,pdr,EQ,0.216,Verification of invariant with 122 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.18 sec
+iscas99-b09,zero,1,dprove,EQ,0.095,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,zero,2,dsec,EQ,0.073,Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,zero,2,pdr,EQ,0.267,Verification of invariant with 77 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.20 sec
+iscas99-b09,zero,2,dprove,EQ,0.093,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,zero,4,dsec,EQ,0.065,Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,zero,4,pdr,EQ,0.243,Verification of invariant with 61 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.18 sec
+iscas99-b09,zero,4,dprove,EQ,0.09,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,zero,6,dsec,EQ,0.079,Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,zero,6,pdr,EQ,0.269,Verification of invariant with 68 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.21 sec
+iscas99-b09,zero,6,dprove,EQ,0.095,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,rand1,1,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,rand1,1,pdr,EQ,0.322,Verification of invariant with 102 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.26 sec
+iscas99-b09,rand1,1,dprove,EQ,0.092,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,rand1,2,dsec,EQ,0.078,Networks are equivalent.  Time =     0.02 sec
+iscas99-b09,rand1,2,pdr,EQ,0.678,Verification of invariant with 377 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.62 sec
+iscas99-b09,rand1,2,dprove,EQ,0.096,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,rand1,4,dsec,EQ,0.075,Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,rand1,4,pdr,EQ,0.644,Verification of invariant with 366 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.58 sec
+iscas99-b09,rand1,4,dprove,EQ,0.096,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,rand1,6,dsec,EQ,0.044,Networks are equivalent.  Time =     0.01 sec
+iscas99-b09,rand1,6,pdr,EQ,0.694,Verification of invariant with 358 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     0.63 sec
+iscas99-b09,rand1,6,dprove,EQ,0.063,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,zero,1,dsec,EQ,0.069,Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,zero,1,pdr,EQ,0.191,Verification of invariant with 36 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.14 sec
+iscas99-b10,zero,1,dprove,EQ,0.437,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,zero,2,dsec,EQ,0.072,Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,zero,2,pdr,EQ,0.105,Verification of invariant with 34 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.06 sec
+iscas99-b10,zero,2,dprove,EQ,0.42,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,zero,4,dsec,EQ,0.045,Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,zero,4,pdr,EQ,0.113,Verification of invariant with 40 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.08 sec
+iscas99-b10,zero,4,dprove,EQ,0.414,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,zero,6,dsec,EQ,0.077,Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,zero,6,pdr,EQ,0.143,Verification of invariant with 42 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.11 sec
+iscas99-b10,zero,6,dprove,EQ,0.403,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,rand1,1,dsec,EQ,0.078,Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,rand1,1,pdr,EQ,0.198,Verification of invariant with 40 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.13 sec
+iscas99-b10,rand1,1,dprove,EQ,0.513,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,rand1,2,dsec,EQ,0.048,Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,rand1,2,pdr,EQ,0.223,Verification of invariant with 49 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.16 sec
+iscas99-b10,rand1,2,dprove,EQ,0.537,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,rand1,4,dsec,EQ,0.074,Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,rand1,4,pdr,EQ,0.18,Verification of invariant with 42 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.13 sec
+iscas99-b10,rand1,4,dprove,EQ,0.522,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,rand1,6,dsec,EQ,0.072,Networks are equivalent.  Time =     0.01 sec
+iscas99-b10,rand1,6,pdr,EQ,0.17,Verification of invariant with 43 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     0.11 sec
+iscas99-b10,rand1,6,dprove,EQ,0.513,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.01 sec
+iscas99-b11,zero,1,dsec,EQ,0.122,Networks are equivalent.  Time =     0.06 sec
+iscas99-b11,zero,1,pdr,EQ,2.813,Verification of invariant with 155 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.75 sec
+iscas99-b11,zero,1,dprove,EQ,0.897,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.05 sec
+iscas99-b11,zero,2,dsec,EQ,0.091,Networks are equivalent.  Time =     0.05 sec
+iscas99-b11,zero,2,pdr,EQ,3.953,Verification of invariant with 173 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     3.89 sec
+iscas99-b11,zero,2,dprove,EQ,0.812,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.05 sec
+iscas99-b11,zero,4,dsec,EQ,0.12,Networks are equivalent.  Time =     0.05 sec
+iscas99-b11,zero,4,pdr,EQ,2.931,Verification of invariant with 152 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.87 sec
+iscas99-b11,zero,4,dprove,EQ,0.798,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.05 sec
+iscas99-b11,zero,6,dsec,EQ,0.122,Networks are equivalent.  Time =     0.06 sec
+iscas99-b11,zero,6,pdr,EQ,2.553,Verification of invariant with 157 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.51 sec
+iscas99-b11,zero,6,dprove,EQ,0.757,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iscas99-b11,rand1,1,dsec,EQ,0.103,Networks are equivalent.  Time =     0.04 sec
+iscas99-b11,rand1,1,pdr,EQ,4.101,Verification of invariant with 188 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     4.04 sec
+iscas99-b11,rand1,1,dprove,EQ,0.847,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.04 sec
+iscas99-b11,rand1,2,dsec,EQ,0.098,Networks are equivalent.  Time =     0.04 sec
+iscas99-b11,rand1,2,pdr,EQ,3.988,Verification of invariant with 198 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     3.93 sec
+iscas99-b11,rand1,2,dprove,EQ,0.923,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas99-b11,rand1,4,dsec,EQ,0.104,Networks are equivalent.  Time =     0.04 sec
+iscas99-b11,rand1,4,pdr,EQ,5.32,Verification of invariant with 171 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     5.25 sec
+iscas99-b11,rand1,4,dprove,EQ,1.081,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.04 sec
+iscas99-b11,rand1,6,dsec,EQ,0.099,Networks are equivalent.  Time =     0.04 sec
+iscas99-b11,rand1,6,pdr,EQ,5.553,Verification of invariant with 198 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     5.49 sec
+iscas99-b11,rand1,6,dprove,EQ,0.765,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.03 sec
+iscas99-b13,zero,1,dsec,EQ,63.068,The miter is proved unreachable after 3204 iterations.  Time =     6.10 sec | Networks are equivalent.  Time =    63.00 sec
+iscas99-b13,zero,1,pdr,EQ,107.196,Verification of invariant with 1037 clauses was successful.  Time =     0.01 sec | Property proved.  Time =   107.03 sec
+iscas99-b13,zero,1,dprove,EQ,68.165,The miter is proved unreachable after 3204 iterations.  Time =     6.22 sec | Networks are equivalent.  Time =    68.05 sec
+iscas99-b13,zero,2,dsec,EQ,128.706,The miter is proved unreachable after 3204 iterations.  Time =    10.69 sec | Networks are equivalent.  Time =   128.65 sec
+iscas99-b13,zero,2,pdr,EQ,143.75,Verification of invariant with 945 clauses was successful.  Time =     0.01 sec | Property proved.  Time =   143.53 sec
+iscas99-b13,zero,2,dprove,EQ,125.647,The miter is proved unreachable after 3204 iterations.  Time =    10.29 sec | Networks are equivalent.  Time =   125.53 sec
+iscas99-b13,zero,4,dsec,EQ,40.959,The miter is proved unreachable after 3204 iterations.  Time =     5.37 sec | Networks are equivalent.  Time =    40.89 sec
+iscas99-b13,zero,4,pdr,EQ,65.057,Verification of invariant with 915 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    64.93 sec
+iscas99-b13,zero,4,dprove,EQ,43.144,The miter is proved unreachable after 3204 iterations.  Time =     5.84 sec | Networks are equivalent.  Time =    43.03 sec
+iscas99-b13,zero,6,dsec,EQ,55.53,The miter is proved unreachable after 3204 iterations.  Time =     7.04 sec | Networks are equivalent.  Time =    55.46 sec
+iscas99-b13,zero,6,pdr,EQ,81.358,Verification of invariant with 942 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    81.22 sec
+iscas99-b13,zero,6,dprove,EQ,54.328,The miter is proved unreachable after 3204 iterations.  Time =     6.78 sec | Networks are equivalent.  Time =    54.21 sec
+iscas99-b13,rand1,1,dsec,EQ,0.096,Networks are equivalent.  Time =     0.04 sec
+iscas99-b13,rand1,1,pdr,EQ,38.008,Verification of invariant with 345 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    37.92 sec
+iscas99-b13,rand1,1,dprove,EQ,0.157,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.04 sec
+iscas99-b13,rand1,2,dsec,EQ,0.102,Networks are equivalent.  Time =     0.04 sec
+iscas99-b13,rand1,2,pdr,EQ,45.886,Verification of invariant with 331 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    45.80 sec
+iscas99-b13,rand1,2,dprove,EQ,0.152,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.04 sec
+iscas99-b13,rand1,4,dsec,EQ,86.1,Verification of invariant with 534 clauses was successful.  Time =     0.01 sec | Networks are equivalent.  Time =    85.88 sec
+iscas99-b13,rand1,4,pdr,EQ,55.055,Verification of invariant with 510 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    54.96 sec
+iscas99-b13,rand1,4,dprove,EQ,88.664,Verification of invariant with 534 clauses was successful.  Time =     0.01 sec | Networks are equivalent.  Time =    88.39 sec
+iscas99-b13,rand1,6,dsec,EQ,186.262,Verification of invariant with 575 clauses was successful.  Time =     0.01 sec | Networks are equivalent.  Time =   186.02 sec
+iscas99-b13,rand1,6,pdr,EQ,34.026,Verification of invariant with 401 clauses was successful.  Time =     0.00 sec | Property proved.  Time =    33.94 sec
+iscas99-b13,rand1,6,dprove,EQ,165.167,Verification of invariant with 575 clauses was successful.  Time =     0.01 sec | Networks are equivalent.  Time =   164.92 sec
+iscas99-b12,zero,1,dsec,EQ,0.272,Networks are equivalent.  Time =     0.21 sec
+iscas99-b12,zero,1,pdr,UNDECIDED,601.594,Reached timeout (600 seconds) in frame 763. | Property UNDECIDED.  Time =   601.39 sec
+iscas99-b12,zero,1,dprove,EQ,0.969,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.22 sec
+iscas99-b12,zero,2,dsec,EQ,0.29,Networks are equivalent.  Time =     0.23 sec
+iscas99-b12,zero,2,pdr,UNDECIDED,601.662,Reached timeout (600 seconds) in frame 788. | Property UNDECIDED.  Time =   601.47 sec
+iscas99-b12,zero,2,dprove,EQ,1.045,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.21 sec
+iscas99-b12,zero,4,dsec,EQ,0.307,Networks are equivalent.  Time =     0.24 sec
+iscas99-b12,zero,4,pdr,UNDECIDED,600.862,Reached timeout (600 seconds) in frame 776. | Property UNDECIDED.  Time =   600.69 sec
+iscas99-b12,zero,4,dprove,EQ,1.049,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.24 sec
+iscas99-b12,zero,6,dsec,EQ,0.302,Networks are equivalent.  Time =     0.24 sec
+iscas99-b12,zero,6,pdr,UNDECIDED,601.183,Reached timeout (600 seconds) in frame 665. | Property UNDECIDED.  Time =   601.00 sec
+iscas99-b12,zero,6,dprove,EQ,1.074,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.25 sec
+iscas99-b12,rand1,1,dsec,EQ,0.315,Networks are equivalent.  Time =     0.25 sec
+iscas99-b12,rand1,1,pdr,UNDECIDED,601.192,Reached timeout (600 seconds) in frame 563. | Property UNDECIDED.  Time =   601.01 sec
+iscas99-b12,rand1,1,dprove,EQ,1.584,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.24 sec
+iscas99-b12,rand1,2,dsec,EQ,0.299,Networks are equivalent.  Time =     0.24 sec
+iscas99-b12,rand1,2,pdr,UNDECIDED,601.441,Reached timeout (600 seconds) in frame 598. | Property UNDECIDED.  Time =   601.26 sec
+iscas99-b12,rand1,2,dprove,EQ,1.657,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.22 sec
+iscas99-b12,rand1,4,dsec,EQ,0.247,Networks are equivalent.  Time =     0.19 sec
+iscas99-b12,rand1,4,pdr,UNDECIDED,601.2,Reached timeout (600 seconds) in frame 574. | Property UNDECIDED.  Time =   601.06 sec
+iscas99-b12,rand1,4,dprove,EQ,2.256,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.25 sec
+iscas99-b12,rand1,6,dsec,EQ,0.322,Networks are equivalent.  Time =     0.25 sec
+iscas99-b12,rand1,6,pdr,UNDECIDED,601.172,Reached timeout (600 seconds) in frame 674. | Property UNDECIDED.  Time =   600.98 sec
+iscas99-b12,rand1,6,dprove,EQ,1.393,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.25 sec
+iscas99-b14,zero,1,dsec,EQ,0.502,Networks are equivalent.  Time =     0.43 sec
+iscas99-b14,zero,1,pdr,EQ,51.859,Verification of invariant with 522 clauses was successful.  Time =     4.80 sec | Property proved.  Time =    51.81 sec
+iscas99-b14,zero,1,dprove,EQ,0.653,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.43 sec
+iscas99-b14,zero,2,dsec,EQ,0.46,Networks are equivalent.  Time =     0.39 sec
+iscas99-b14,zero,2,pdr,EQ,36.194,Verification of invariant with 492 clauses was successful.  Time =     3.80 sec | Property proved.  Time =    36.12 sec
+iscas99-b14,zero,2,dprove,EQ,0.592,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.40 sec
+iscas99-b14,zero,4,dsec,EQ,0.484,Networks are equivalent.  Time =     0.41 sec
+iscas99-b14,zero,4,pdr,EQ,49.073,Verification of invariant with 1464 clauses was successful.  Time =     4.33 sec | Property proved.  Time =    49.00 sec
+iscas99-b14,zero,4,dprove,EQ,0.591,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.41 sec
+iscas99-b14,zero,6,dsec,EQ,0.484,Networks are equivalent.  Time =     0.41 sec
+iscas99-b14,zero,6,pdr,EQ,42.049,Verification of invariant with 1456 clauses was successful.  Time =     5.18 sec | Property proved.  Time =    41.98 sec
+iscas99-b14,zero,6,dprove,EQ,0.581,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.39 sec
+iscas99-b14,rand1,1,dsec,EQ,0.513,Networks are equivalent.  Time =     0.43 sec
+iscas99-b14,rand1,1,pdr,EQ,69.93,Verification of invariant with 1046 clauses was successful.  Time =     4.22 sec | Property proved.  Time =    69.86 sec
+iscas99-b14,rand1,1,dprove,EQ,0.602,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.48 sec
+iscas99-b14,rand1,2,dsec,EQ,0.421,Networks are equivalent.  Time =     0.35 sec
+iscas99-b14,rand1,2,pdr,EQ,91.462,Verification of invariant with 972 clauses was successful.  Time =     2.48 sec | Property proved.  Time =    91.38 sec
+iscas99-b14,rand1,2,dprove,EQ,0.363,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.28 sec
+iscas99-b14,rand1,4,dsec,EQ,0.501,Networks are equivalent.  Time =     0.43 sec
+iscas99-b14,rand1,4,pdr,EQ,100.572,Verification of invariant with 1625 clauses was successful.  Time =     3.49 sec | Property proved.  Time =   100.50 sec
+iscas99-b14,rand1,4,dprove,EQ,0.561,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.43 sec
+iscas99-b14,rand1,6,dsec,EQ,0.504,Networks are equivalent.  Time =     0.43 sec
+iscas99-b14,rand1,6,pdr,EQ,118.294,Verification of invariant with 1751 clauses was successful.  Time =     4.67 sec | Property proved.  Time =   118.22 sec
+iscas99-b14,rand1,6,dprove,EQ,0.548,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.42 sec
+iscas99-b15_1,zero,1,dsec,EQ,8.841,Networks are equivalent.  Time =     8.75 sec
+iscas99-b15_1,zero,1,pdr,UNDECIDED,600.186,Reached timeout (600 seconds) in frame 18. | Property UNDECIDED.  Time =   600.09 sec
+iscas99-b15_1,zero,1,dprove,EQ,8.965,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.46 sec
+iscas99-b15_1,zero,2,dsec,EQ,8.805,Networks are equivalent.  Time =     8.72 sec
+iscas99-b15_1,zero,2,pdr,UNDECIDED,600.157,Reached timeout (600 seconds) in frame 18. | Property UNDECIDED.  Time =   600.07 sec
+iscas99-b15_1,zero,2,dprove,EQ,9.427,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.52 sec
+iscas99-b15_1,zero,4,dsec,EQ,9.425,Networks are equivalent.  Time =     9.32 sec
+iscas99-b15_1,zero,4,pdr,UNDECIDED,600.153,Reached timeout (600 seconds) in frame 17. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b15_1,zero,4,dprove,EQ,9.277,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.43 sec
+iscas99-b15_1,zero,6,dsec,EQ,8.778,Networks are equivalent.  Time =     8.69 sec
+iscas99-b15_1,zero,6,pdr,UNDECIDED,600.155,Reached timeout (600 seconds) in frame 17. | Property UNDECIDED.  Time =   600.07 sec
+iscas99-b15_1,zero,6,dprove,EQ,9.573,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.48 sec
+iscas99-b15_1,rand1,1,dsec,EQ,7.439,Networks are equivalent.  Time =     7.36 sec
+iscas99-b15_1,rand1,1,pdr,EQ,198.545,Verification of invariant with 2849 clauses was successful.  Time =     0.36 sec | Property proved.  Time =   198.44 sec
+iscas99-b15_1,rand1,1,dprove,EQ,10.514,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.81 sec
+iscas99-b15_1,rand1,2,dsec,EQ,7.558,Networks are equivalent.  Time =     7.48 sec
+iscas99-b15_1,rand1,2,pdr,EQ,202.671,Verification of invariant with 2324 clauses was successful.  Time =     0.29 sec | Property proved.  Time =   202.56 sec
+iscas99-b15_1,rand1,2,dprove,EQ,10.516,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.61 sec
+iscas99-b15_1,rand1,4,dsec,EQ,8.631,Networks are equivalent.  Time =     8.55 sec
+iscas99-b15_1,rand1,4,pdr,EQ,217.039,Verification of invariant with 2298 clauses was successful.  Time =     0.27 sec | Property proved.  Time =   216.94 sec
+iscas99-b15_1,rand1,4,dprove,EQ,9.972,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.33 sec
+iscas99-b15_1,rand1,6,dsec,EQ,8.71,Networks are equivalent.  Time =     8.63 sec
+iscas99-b15_1,rand1,6,pdr,EQ,191.428,Verification of invariant with 2283 clauses was successful.  Time =     0.27 sec | Property proved.  Time =   191.33 sec
+iscas99-b15_1,rand1,6,dprove,EQ,10.096,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.37 sec
+iscas99-b17,zero,1,dsec,EQ,11.258,Networks are equivalent.  Time =    11.11 sec
+iscas99-b17,zero,1,pdr,UNDECIDED,600.276,Reached timeout (600 seconds) in frame 14. | Property UNDECIDED.  Time =   600.13 sec
+iscas99-b17,zero,1,dprove,EQ,13.319,Reached local conflict limit (2000). | Networks are equivalent.  Time =    11.95 sec
+iscas99-b17,zero,2,dsec,EQ,14.88,Networks are equivalent.  Time =    14.73 sec
+iscas99-b17,zero,2,pdr,UNDECIDED,600.24,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.10 sec
+iscas99-b17,zero,2,dprove,EQ,16.121,Reached local conflict limit (2000). | Networks are equivalent.  Time =    14.81 sec
+iscas99-b17,zero,4,dsec,EQ,14.253,Networks are equivalent.  Time =    14.10 sec
+iscas99-b17,zero,4,pdr,UNDECIDED,600.246,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.11 sec
+iscas99-b17,zero,4,dprove,EQ,16.509,Reached local conflict limit (2000). | Networks are equivalent.  Time =    15.09 sec
+iscas99-b17,zero,6,dsec,EQ,15.756,Networks are equivalent.  Time =    15.62 sec
+iscas99-b17,zero,6,pdr,UNDECIDED,600.248,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.11 sec
+iscas99-b17,zero,6,dprove,EQ,16.082,Reached local conflict limit (2000). | Networks are equivalent.  Time =    14.81 sec
+iscas99-b17,rand1,1,dsec,EQ,51.378,Networks are equivalent.  Time =    51.22 sec
+iscas99-b17,rand1,1,pdr,EQ,204.511,Verification of invariant with 3999 clauses was successful.  Time =     0.54 sec | Property proved.  Time =   204.34 sec
+iscas99-b17,rand1,1,dprove,EQ,51.136,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    50.02 sec
+iscas99-b17,rand1,2,dsec,EQ,48.981,Networks are equivalent.  Time =    48.81 sec
+iscas99-b17,rand1,2,pdr,EQ,233.565,Verification of invariant with 4064 clauses was successful.  Time =     0.60 sec | Property proved.  Time =   233.39 sec
+iscas99-b17,rand1,2,dprove,EQ,49.655,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    48.15 sec
+iscas99-b17,rand1,4,dsec,EQ,44.614,Networks are equivalent.  Time =    44.45 sec
+iscas99-b17,rand1,4,pdr,EQ,201.055,Verification of invariant with 4057 clauses was successful.  Time =     0.48 sec | Property proved.  Time =   200.92 sec
+iscas99-b17,rand1,4,dprove,EQ,48.303,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    46.20 sec
+iscas99-b17,rand1,6,dsec,EQ,45.038,Networks are equivalent.  Time =    44.87 sec
+iscas99-b17,rand1,6,pdr,EQ,186.538,Verification of invariant with 3614 clauses was successful.  Time =     0.43 sec | Property proved.  Time =   186.40 sec
+iscas99-b17,rand1,6,dprove,EQ,46.435,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    45.00 sec
+iscas99-b20,zero,1,dsec,EQ,2.796,Networks are equivalent.  Time =     2.69 sec
+iscas99-b20,zero,1,pdr,UNDECIDED,600.16,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b20,zero,1,dprove,EQ,2.81,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.63 sec
+iscas99-b20,zero,2,dsec,EQ,2.547,Networks are equivalent.  Time =     2.46 sec
+iscas99-b20,zero,2,pdr,UNDECIDED,600.162,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b20,zero,2,dprove,EQ,1.864,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.74 sec
+iscas99-b20,zero,4,dsec,EQ,1.704,Networks are equivalent.  Time =     1.64 sec
+iscas99-b20,zero,4,pdr,UNDECIDED,600.16,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b20,zero,4,dprove,EQ,2.551,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.37 sec
+iscas99-b20,zero,6,dsec,EQ,1.811,Networks are equivalent.  Time =     1.75 sec
+iscas99-b20,zero,6,pdr,UNDECIDED,600.135,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b20,zero,6,dprove,EQ,2.757,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.57 sec
+iscas99-b20,rand1,1,dsec,EQ,2.135,Networks are equivalent.  Time =     2.04 sec
+iscas99-b20,rand1,1,pdr,UNDECIDED,600.162,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b20,rand1,1,dprove,EQ,2.134,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.97 sec
+iscas99-b20,rand1,2,dsec,EQ,2.216,Networks are equivalent.  Time =     2.13 sec
+iscas99-b20,rand1,2,pdr,UNDECIDED,600.163,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b20,rand1,2,dprove,EQ,2.244,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.08 sec
+iscas99-b20,rand1,4,dsec,EQ,2.158,Networks are equivalent.  Time =     2.06 sec
+iscas99-b20,rand1,4,pdr,UNDECIDED,600.16,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b20,rand1,4,dprove,EQ,1.681,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.51 sec
+iscas99-b20,rand1,6,dsec,EQ,2.303,Networks are equivalent.  Time =     2.20 sec
+iscas99-b20,rand1,6,pdr,UNDECIDED,600.135,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.04 sec
+iscas99-b20,rand1,6,dprove,EQ,1.562,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.45 sec
+iscas99-b21,zero,1,dsec,EQ,2.602,Networks are equivalent.  Time =     2.51 sec
+iscas99-b21,zero,1,pdr,UNDECIDED,600.17,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.07 sec
+iscas99-b21,zero,1,dprove,EQ,2.613,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.44 sec
+iscas99-b21,zero,2,dsec,EQ,3.069,Networks are equivalent.  Time =     2.98 sec
+iscas99-b21,zero,2,pdr,UNDECIDED,600.168,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.07 sec
+iscas99-b21,zero,2,dprove,EQ,2.811,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.64 sec
+iscas99-b21,zero,4,dsec,EQ,2.719,Networks are equivalent.  Time =     2.63 sec
+iscas99-b21,zero,4,pdr,UNDECIDED,600.166,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b21,zero,4,dprove,EQ,2.801,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.63 sec
+iscas99-b21,zero,6,dsec,EQ,2.056,Networks are equivalent.  Time =     1.99 sec
+iscas99-b21,zero,6,pdr,UNDECIDED,600.134,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b21,zero,6,dprove,EQ,3.501,Reached local conflict limit (2000). | Networks are equivalent.  Time =     3.31 sec
+iscas99-b21,rand1,1,dsec,EQ,2.461,Networks are equivalent.  Time =     2.37 sec
+iscas99-b21,rand1,1,pdr,UNDECIDED,600.164,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b21,rand1,1,dprove,EQ,2.696,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.53 sec
+iscas99-b21,rand1,2,dsec,EQ,2.439,Networks are equivalent.  Time =     2.34 sec
+iscas99-b21,rand1,2,pdr,UNDECIDED,600.128,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.04 sec
+iscas99-b21,rand1,2,dprove,EQ,2.389,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.23 sec
+iscas99-b21,rand1,4,dsec,EQ,2.457,Networks are equivalent.  Time =     2.37 sec
+iscas99-b21,rand1,4,pdr,UNDECIDED,600.141,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.05 sec
+iscas99-b21,rand1,4,dprove,EQ,2.579,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.42 sec
+iscas99-b21,rand1,6,dsec,EQ,2.444,Networks are equivalent.  Time =     2.35 sec
+iscas99-b21,rand1,6,pdr,UNDECIDED,600.142,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.05 sec
+iscas99-b21,rand1,6,dprove,EQ,2.731,Reached local conflict limit (2000). | Networks are equivalent.  Time =     2.56 sec
+iscas99-b22,zero,1,dsec,EQ,5.204,Networks are equivalent.  Time =     5.09 sec
+iscas99-b22,zero,1,pdr,UNDECIDED,600.187,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.07 sec
+iscas99-b22,zero,1,dprove,EQ,4.987,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.81 sec
+iscas99-b22,zero,2,dsec,EQ,4.572,Networks are equivalent.  Time =     4.47 sec
+iscas99-b22,zero,2,pdr,UNDECIDED,600.15,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.05 sec
+iscas99-b22,zero,2,dprove,EQ,4.659,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.48 sec
+iscas99-b22,zero,4,dsec,EQ,5.015,Networks are equivalent.  Time =     4.91 sec
+iscas99-b22,zero,4,pdr,UNDECIDED,600.177,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b22,zero,4,dprove,EQ,5.535,Reached local conflict limit (2000). | Networks are equivalent.  Time =     5.35 sec
+iscas99-b22,zero,6,dsec,EQ,5.214,Networks are equivalent.  Time =     5.11 sec
+iscas99-b22,zero,6,pdr,UNDECIDED,600.177,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.07 sec
+iscas99-b22,zero,6,dprove,EQ,5.669,Reached local conflict limit (2000). | Networks are equivalent.  Time =     5.48 sec
+iscas99-b22,rand1,1,dsec,EQ,4.672,Networks are equivalent.  Time =     4.57 sec
+iscas99-b22,rand1,1,pdr,UNDECIDED,600.204,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.08 sec
+iscas99-b22,rand1,1,dprove,EQ,4.948,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.74 sec
+iscas99-b22,rand1,2,dsec,EQ,4.735,Networks are equivalent.  Time =     4.63 sec
+iscas99-b22,rand1,2,pdr,UNDECIDED,600.177,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.07 sec
+iscas99-b22,rand1,2,dprove,EQ,4.872,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.68 sec
+iscas99-b22,rand1,4,dsec,EQ,4.83,Networks are equivalent.  Time =     4.72 sec
+iscas99-b22,rand1,4,pdr,UNDECIDED,600.177,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.07 sec
+iscas99-b22,rand1,4,dprove,EQ,4.724,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.52 sec
+iscas99-b22,rand1,6,dsec,EQ,4.754,Networks are equivalent.  Time =     4.65 sec
+iscas99-b22,rand1,6,pdr,UNDECIDED,600.176,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.06 sec
+iscas99-b22,rand1,6,dprove,EQ,4.874,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.68 sec
+iscas99-b18,zero,1,dsec,EQ,36.15,Networks are equivalent.  Time =    35.81 sec
+iscas99-b18,zero,1,pdr,UNDECIDED,600.579,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.24 sec
+iscas99-b18,zero,1,dprove,EQ,31.028,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    27.68 sec
+iscas99-b18,zero,2,dsec,EQ,40.14,Networks are equivalent.  Time =    39.79 sec
+iscas99-b18,zero,2,pdr,UNDECIDED,600.587,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.24 sec
+iscas99-b18,zero,2,dprove,EQ,44.842,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    41.76 sec
+iscas99-b18,zero,4,dsec,EQ,37.353,Networks are equivalent.  Time =    37.00 sec
+iscas99-b18,zero,4,pdr,UNDECIDED,600.572,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.21 sec
+iscas99-b18,zero,4,dprove,EQ,41.431,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    38.04 sec
+iscas99-b18,zero,6,dsec,EQ,40.848,Networks are equivalent.  Time =    40.49 sec
+iscas99-b18,zero,6,pdr,UNDECIDED,600.597,Reached timeout (600 seconds) in frame 11. | Property UNDECIDED.  Time =   600.23 sec
+iscas99-b18,zero,6,dprove,EQ,44.197,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    41.03 sec
+iscas99-b18,rand1,1,dsec,TIMEOUT,630.121,
+iscas99-b18,rand1,1,pdr,UNDECIDED,600.494,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.21 sec
+iscas99-b18,rand1,1,dprove,TIMEOUT,630.114,No output failed in 11 frames.  Time =     1.39 sec | Reached local conflict limit (2000).
+iscas99-b18,rand1,2,dsec,TIMEOUT,630.125,
+iscas99-b18,rand1,2,pdr,UNDECIDED,600.594,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.23 sec
+iscas99-b18,rand1,2,dprove,TIMEOUT,630.116,No output failed in 11 frames.  Time =     1.63 sec | Reached local conflict limit (2000).
+iscas99-b18,rand1,4,dsec,TIMEOUT,630.124,
+iscas99-b18,rand1,4,pdr,UNDECIDED,600.529,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.19 sec
+iscas99-b18,rand1,4,dprove,TIMEOUT,630.118,No output failed in 11 frames.  Time =     1.64 sec | Reached local conflict limit (2000).
+iscas99-b18,rand1,6,dsec,TIMEOUT,630.114,
+iscas99-b18,rand1,6,pdr,UNDECIDED,600.526,Reached timeout (600 seconds) in frame 12. | Property UNDECIDED.  Time =   600.17 sec
+iscas99-b18,rand1,6,dprove,TIMEOUT,630.127,No output failed in 11 frames.  Time =     1.34 sec | Reached local conflict limit (2000).
+iwls05-sasc,zero,1,dsec,EQ,0.137,Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,zero,1,pdr,EQ,2.236,Verification of invariant with 418 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.18 sec
+iwls05-sasc,zero,1,dprove,EQ,0.279,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,zero,2,dsec,EQ,0.14,Networks are equivalent.  Time =     0.08 sec
+iwls05-sasc,zero,2,pdr,EQ,2.488,Verification of invariant with 468 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.42 sec
+iwls05-sasc,zero,2,dprove,EQ,0.288,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,zero,4,dsec,EQ,0.16,Networks are equivalent.  Time =     0.08 sec
+iwls05-sasc,zero,4,pdr,EQ,2.192,Verification of invariant with 407 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.13 sec
+iwls05-sasc,zero,4,dprove,EQ,0.298,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,zero,6,dsec,EQ,0.137,Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,zero,6,pdr,EQ,3.029,Verification of invariant with 439 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.96 sec
+iwls05-sasc,zero,6,dprove,EQ,0.288,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,rand1,1,dsec,EQ,0.141,Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,rand1,1,pdr,EQ,1.813,Verification of invariant with 319 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     1.74 sec
+iwls05-sasc,rand1,1,dprove,EQ,0.261,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.06 sec
+iwls05-sasc,rand1,2,dsec,EQ,0.137,Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,rand1,2,pdr,EQ,1.962,Verification of invariant with 365 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     1.89 sec
+iwls05-sasc,rand1,2,dprove,EQ,0.26,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.06 sec
+iwls05-sasc,rand1,4,dsec,EQ,0.155,Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,rand1,4,pdr,EQ,3.263,Verification of invariant with 429 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     3.18 sec
+iwls05-sasc,rand1,4,dprove,EQ,0.276,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iwls05-sasc,rand1,6,dsec,EQ,0.136,Networks are equivalent.  Time =     0.06 sec
+iwls05-sasc,rand1,6,pdr,EQ,2.953,Verification of invariant with 430 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.89 sec
+iwls05-sasc,rand1,6,dprove,EQ,0.265,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.06 sec
+iwls05-ss_pcm,zero,1,dsec,EQ,0.127,Networks are equivalent.  Time =     0.07 sec
+iwls05-ss_pcm,zero,1,pdr,EQ,1.733,Verification of invariant with 236 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     1.67 sec
+iwls05-ss_pcm,zero,1,dprove,EQ,0.29,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.07 sec
+iwls05-ss_pcm,zero,2,dsec,EQ,0.124,Networks are equivalent.  Time =     0.06 sec
+iwls05-ss_pcm,zero,2,pdr,EQ,2.697,Verification of invariant with 347 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.63 sec
+iwls05-ss_pcm,zero,2,dprove,EQ,0.191,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.05 sec
+iwls05-ss_pcm,zero,4,dsec,EQ,0.124,Networks are equivalent.  Time =     0.06 sec
+iwls05-ss_pcm,zero,4,pdr,EQ,2.155,Verification of invariant with 325 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     2.09 sec
+iwls05-ss_pcm,zero,4,dprove,EQ,0.193,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-ss_pcm,zero,6,dsec,EQ,0.122,Networks are equivalent.  Time =     0.06 sec
+iwls05-ss_pcm,zero,6,pdr,EQ,2.15,Verification of invariant with 325 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.09 sec
+iwls05-ss_pcm,zero,6,dprove,EQ,0.187,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-ss_pcm,rand1,1,dsec,EQ,0.104,Networks are equivalent.  Time =     0.04 sec
+iwls05-ss_pcm,rand1,1,pdr,EQ,3.014,Verification of invariant with 437 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.96 sec
+iwls05-ss_pcm,rand1,1,dprove,EQ,0.298,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iwls05-ss_pcm,rand1,2,dsec,EQ,0.101,Networks are equivalent.  Time =     0.04 sec
+iwls05-ss_pcm,rand1,2,pdr,EQ,2.689,Verification of invariant with 370 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.63 sec
+iwls05-ss_pcm,rand1,2,dprove,EQ,0.443,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iwls05-ss_pcm,rand1,4,dsec,EQ,0.101,Networks are equivalent.  Time =     0.04 sec
+iwls05-ss_pcm,rand1,4,pdr,EQ,2.298,Verification of invariant with 364 clauses was successful.  Time =     0.01 sec | Property proved.  Time =     2.23 sec
+iwls05-ss_pcm,rand1,4,dprove,EQ,0.441,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iwls05-ss_pcm,rand1,6,dsec,EQ,0.104,Networks are equivalent.  Time =     0.04 sec
+iwls05-ss_pcm,rand1,6,pdr,EQ,2.171,Verification of invariant with 364 clauses was successful.  Time =     0.00 sec | Property proved.  Time =     2.11 sec
+iwls05-ss_pcm,rand1,6,dprove,EQ,0.439,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.04 sec
+iwls05-usb_phy,zero,1,dsec,EQ,0.124,Networks are equivalent.  Time =     0.07 sec
+iwls05-usb_phy,zero,1,pdr,EQ,12.663,Verification of invariant with 918 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    12.60 sec
+iwls05-usb_phy,zero,1,dprove,EQ,0.617,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,zero,2,dsec,EQ,0.121,Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,zero,2,pdr,EQ,20.727,Verification of invariant with 1412 clauses was successful.  Time =     0.02 sec | Property proved.  Time =    20.66 sec
+iwls05-usb_phy,zero,2,dprove,EQ,0.573,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,zero,4,dsec,EQ,0.117,Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,zero,4,pdr,EQ,16.978,Verification of invariant with 1402 clauses was successful.  Time =     0.02 sec | Property proved.  Time =    16.91 sec
+iwls05-usb_phy,zero,4,dprove,EQ,0.558,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.07 sec
+iwls05-usb_phy,zero,6,dsec,EQ,0.125,Networks are equivalent.  Time =     0.07 sec
+iwls05-usb_phy,zero,6,pdr,EQ,55.566,Verification of invariant with 4228 clauses was successful.  Time =     0.16 sec | Property proved.  Time =    55.49 sec
+iwls05-usb_phy,zero,6,dprove,EQ,0.594,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,rand1,1,dsec,EQ,0.121,Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,rand1,1,pdr,EQ,52.843,Verification of invariant with 2137 clauses was successful.  Time =     0.05 sec | Property proved.  Time =    52.77 sec
+iwls05-usb_phy,rand1,1,dprove,EQ,0.648,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,rand1,2,dsec,EQ,0.082,Networks are equivalent.  Time =     0.04 sec
+iwls05-usb_phy,rand1,2,pdr,EQ,45.742,Verification of invariant with 2044 clauses was successful.  Time =     0.04 sec | Property proved.  Time =    45.67 sec
+iwls05-usb_phy,rand1,2,dprove,EQ,0.71,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,rand1,4,dsec,EQ,0.083,Networks are equivalent.  Time =     0.04 sec
+iwls05-usb_phy,rand1,4,pdr,EQ,49.282,Verification of invariant with 1898 clauses was successful.  Time =     0.03 sec | Property proved.  Time =    49.23 sec
+iwls05-usb_phy,rand1,4,dprove,EQ,0.798,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,rand1,6,dsec,EQ,0.122,Networks are equivalent.  Time =     0.06 sec
+iwls05-usb_phy,rand1,6,pdr,EQ,66.843,Verification of invariant with 2403 clauses was successful.  Time =     0.05 sec | Property proved.  Time =    66.79 sec
+iwls05-usb_phy,rand1,6,dprove,EQ,0.818,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =     0.06 sec
+iwls05-simple_spi,zero,1,dsec,EQ,0.203,Networks are equivalent.  Time =     0.14 sec
+iwls05-simple_spi,zero,1,pdr,EQ,50.005,Verification of invariant with 599 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    49.92 sec
+iwls05-simple_spi,zero,1,dprove,EQ,0.406,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.15 sec
+iwls05-simple_spi,zero,2,dsec,EQ,0.325,Networks are equivalent.  Time =     0.24 sec
+iwls05-simple_spi,zero,2,pdr,EQ,35.672,Verification of invariant with 647 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    35.59 sec
+iwls05-simple_spi,zero,2,dprove,EQ,0.508,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.26 sec
+iwls05-simple_spi,zero,4,dsec,EQ,0.233,Networks are equivalent.  Time =     0.16 sec
+iwls05-simple_spi,zero,4,pdr,EQ,44.84,Verification of invariant with 628 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    44.76 sec
+iwls05-simple_spi,zero,4,dprove,EQ,0.386,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.15 sec
+iwls05-simple_spi,zero,6,dsec,EQ,0.205,Networks are equivalent.  Time =     0.15 sec
+iwls05-simple_spi,zero,6,pdr,EQ,47.832,Verification of invariant with 594 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    47.75 sec
+iwls05-simple_spi,zero,6,dprove,EQ,0.379,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.15 sec
+iwls05-simple_spi,rand1,1,dsec,EQ,0.219,Networks are equivalent.  Time =     0.15 sec
+iwls05-simple_spi,rand1,1,pdr,EQ,44.528,Verification of invariant with 592 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    44.45 sec
+iwls05-simple_spi,rand1,1,dprove,EQ,0.412,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.15 sec
+iwls05-simple_spi,rand1,2,dsec,EQ,0.319,Networks are equivalent.  Time =     0.24 sec
+iwls05-simple_spi,rand1,2,pdr,EQ,42.236,Verification of invariant with 651 clauses was successful.  Time =     0.01 sec | Property proved.  Time =    42.14 sec
+iwls05-simple_spi,rand1,2,dprove,EQ,0.486,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.23 sec
+iwls05-simple_spi,rand1,4,dsec,EQ,0.24,Networks are equivalent.  Time =     0.18 sec
+iwls05-simple_spi,rand1,4,pdr,EQ,270.944,Verification of invariant with 1570 clauses was successful.  Time =     0.03 sec | Property proved.  Time =   270.80 sec
+iwls05-simple_spi,rand1,4,dprove,EQ,0.479,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.25 sec
+iwls05-simple_spi,rand1,6,dsec,EQ,0.323,Networks are equivalent.  Time =     0.25 sec
+iwls05-simple_spi,rand1,6,pdr,EQ,237.226,Verification of invariant with 1802 clauses was successful.  Time =     0.03 sec | Property proved.  Time =   237.08 sec
+iwls05-simple_spi,rand1,6,dprove,EQ,0.497,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.25 sec
+iwls05-i2c,zero,1,dsec,EQ,0.252,Networks are equivalent.  Time =     0.18 sec
+iwls05-i2c,zero,1,pdr,EQ,5.809,Verification of invariant with 597 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     5.73 sec
+iwls05-i2c,zero,1,dprove,EQ,0.3,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.16 sec
+iwls05-i2c,zero,2,dsec,EQ,0.238,Networks are equivalent.  Time =     0.18 sec
+iwls05-i2c,zero,2,pdr,EQ,8.399,Verification of invariant with 614 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     8.33 sec
+iwls05-i2c,zero,2,dprove,EQ,0.32,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.12 sec
+iwls05-i2c,zero,4,dsec,EQ,0.255,Networks are equivalent.  Time =     0.18 sec
+iwls05-i2c,zero,4,pdr,UNDECIDED,600.379,Reached timeout (600 seconds) in frame 302. | Property UNDECIDED.  Time =   600.26 sec
+iwls05-i2c,zero,4,dprove,EQ,0.303,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.13 sec
+iwls05-i2c,zero,6,dsec,EQ,0.257,Networks are equivalent.  Time =     0.19 sec
+iwls05-i2c,zero,6,pdr,EQ,6.439,Verification of invariant with 590 clauses was successful.  Time =     0.02 sec | Property proved.  Time =     6.36 sec
+iwls05-i2c,zero,6,dprove,EQ,0.402,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.19 sec
+iwls05-i2c,rand1,1,dsec,EQ,0.25,Networks are equivalent.  Time =     0.17 sec
+iwls05-i2c,rand1,1,pdr,UNDECIDED,600.311,Reached timeout (600 seconds) in frame 61. | Property UNDECIDED.  Time =   600.22 sec
+iwls05-i2c,rand1,1,dprove,EQ,0.389,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.18 sec
+iwls05-i2c,rand1,2,dsec,EQ,0.207,Networks are equivalent.  Time =     0.15 sec
+iwls05-i2c,rand1,2,pdr,UNDECIDED,600.194,Reached timeout (600 seconds) in frame 74. | Property UNDECIDED.  Time =   600.10 sec
+iwls05-i2c,rand1,2,dprove,EQ,0.247,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.12 sec
+iwls05-i2c,rand1,4,dsec,EQ,0.236,Networks are equivalent.  Time =     0.17 sec
+iwls05-i2c,rand1,4,pdr,UNDECIDED,600.405,Reached timeout (600 seconds) in frame 83. | Property UNDECIDED.  Time =   600.33 sec
+iwls05-i2c,rand1,4,dprove,EQ,0.291,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.16 sec
+iwls05-i2c,rand1,6,dsec,EQ,0.244,Networks are equivalent.  Time =     0.17 sec
+iwls05-i2c,rand1,6,pdr,UNDECIDED,600.16,Reached timeout (600 seconds) in frame 49. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-i2c,rand1,6,dprove,EQ,0.341,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.18 sec
+iwls05-spi,zero,1,dsec,EQ,1.03,Networks are equivalent.  Time =     0.95 sec
+iwls05-spi,zero,1,pdr,EQ,4.209,Verification of invariant with 474 clauses was successful.  Time =     0.26 sec | Property proved.  Time =     4.15 sec
+iwls05-spi,zero,1,dprove,EQ,1.251,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.00 sec
+iwls05-spi,zero,2,dsec,EQ,1.177,Networks are equivalent.  Time =     1.10 sec
+iwls05-spi,zero,2,pdr,EQ,3.089,Verification of invariant with 473 clauses was successful.  Time =     0.19 sec | Property proved.  Time =     3.04 sec
+iwls05-spi,zero,2,dprove,EQ,1.373,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.12 sec
+iwls05-spi,zero,4,dsec,EQ,1.151,Networks are equivalent.  Time =     1.07 sec
+iwls05-spi,zero,4,pdr,EQ,3.467,Verification of invariant with 458 clauses was successful.  Time =     0.27 sec | Property proved.  Time =     3.40 sec
+iwls05-spi,zero,4,dprove,EQ,1.017,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.79 sec
+iwls05-spi,zero,6,dsec,EQ,1.196,Networks are equivalent.  Time =     1.12 sec
+iwls05-spi,zero,6,pdr,EQ,3.215,Verification of invariant with 459 clauses was successful.  Time =     0.24 sec | Property proved.  Time =     3.14 sec
+iwls05-spi,zero,6,dprove,EQ,1.331,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.11 sec
+iwls05-spi,rand1,1,dsec,EQ,1.081,Networks are equivalent.  Time =     1.01 sec
+iwls05-spi,rand1,1,pdr,EQ,3.198,Verification of invariant with 460 clauses was successful.  Time =     0.23 sec | Property proved.  Time =     3.14 sec
+iwls05-spi,rand1,1,dprove,EQ,1.323,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.06 sec
+iwls05-spi,rand1,2,dsec,EQ,1.046,Networks are equivalent.  Time =     0.97 sec
+iwls05-spi,rand1,2,pdr,EQ,6.549,Verification of invariant with 542 clauses was successful.  Time =     0.29 sec | Property proved.  Time =     6.48 sec
+iwls05-spi,rand1,2,dprove,EQ,1.266,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.01 sec
+iwls05-spi,rand1,4,dsec,EQ,1.145,Networks are equivalent.  Time =     1.07 sec
+iwls05-spi,rand1,4,pdr,EQ,10.533,Verification of invariant with 516 clauses was successful.  Time =     0.26 sec | Property proved.  Time =    10.46 sec
+iwls05-spi,rand1,4,dprove,EQ,1.281,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.03 sec
+iwls05-spi,rand1,6,dsec,EQ,0.759,Networks are equivalent.  Time =     0.72 sec
+iwls05-spi,rand1,6,pdr,EQ,4.403,Verification of invariant with 463 clauses was successful.  Time =     0.26 sec | Property proved.  Time =     4.33 sec
+iwls05-spi,rand1,6,dprove,EQ,1.201,Reached local conflict limit (2000). | Networks are equivalent.  Time =     0.95 sec
+iwls05-tv80,zero,1,dsec,EQ,8.464,Networks are equivalent.  Time =     8.38 sec
+iwls05-tv80,zero,1,pdr,UNDECIDED,600.146,Reached timeout (600 seconds) in frame 14. | Property UNDECIDED.  Time =   600.05 sec
+iwls05-tv80,zero,1,dprove,EQ,9.172,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.70 sec
+iwls05-tv80,zero,2,dsec,EQ,8.538,Networks are equivalent.  Time =     8.44 sec
+iwls05-tv80,zero,2,pdr,UNDECIDED,600.155,Reached timeout (600 seconds) in frame 15. | Property UNDECIDED.  Time =   600.09 sec
+iwls05-tv80,zero,2,dprove,EQ,9.083,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.42 sec
+iwls05-tv80,zero,4,dsec,EQ,8.464,Networks are equivalent.  Time =     8.38 sec
+iwls05-tv80,zero,4,pdr,UNDECIDED,600.133,Reached timeout (600 seconds) in frame 14. | Property UNDECIDED.  Time =   600.05 sec
+iwls05-tv80,zero,4,dprove,EQ,9.543,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.26 sec
+iwls05-tv80,zero,6,dsec,EQ,6.414,Networks are equivalent.  Time =     6.36 sec
+iwls05-tv80,zero,6,pdr,UNDECIDED,600.147,Reached timeout (600 seconds) in frame 14. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-tv80,zero,6,dprove,EQ,10.011,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.48 sec
+iwls05-tv80,rand1,1,dsec,EQ,8.037,Networks are equivalent.  Time =     7.94 sec
+iwls05-tv80,rand1,1,pdr,UNDECIDED,600.164,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-tv80,rand1,1,dprove,EQ,9.34,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.35 sec
+iwls05-tv80,rand1,2,dsec,EQ,7.991,Networks are equivalent.  Time =     7.90 sec
+iwls05-tv80,rand1,2,pdr,UNDECIDED,600.21,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.11 sec
+iwls05-tv80,rand1,2,dprove,EQ,9.616,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.00 sec
+iwls05-tv80,rand1,4,dsec,EQ,6.123,Networks are equivalent.  Time =     6.04 sec
+iwls05-tv80,rand1,4,pdr,UNDECIDED,600.192,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.10 sec
+iwls05-tv80,rand1,4,dprove,EQ,8.373,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.19 sec
+iwls05-tv80,rand1,6,dsec,EQ,7.275,Networks are equivalent.  Time =     7.19 sec
+iwls05-tv80,rand1,6,pdr,UNDECIDED,600.161,Reached timeout (600 seconds) in frame 13. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-tv80,rand1,6,dprove,EQ,8.625,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.17 sec
+iwls05-wb_dma,zero,1,dsec,EQ,1.351,Networks are equivalent.  Time =     1.28 sec
+iwls05-wb_dma,zero,1,pdr,EQ,227.748,Verification of invariant with 2289 clauses was successful.  Time =     0.07 sec | Property proved.  Time =   227.61 sec
+iwls05-wb_dma,zero,1,dprove,EQ,1.587,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.27 sec
+iwls05-wb_dma,zero,2,dsec,EQ,1.46,Networks are equivalent.  Time =     1.38 sec
+iwls05-wb_dma,zero,2,pdr,EQ,218.468,Verification of invariant with 2299 clauses was successful.  Time =     0.08 sec | Property proved.  Time =   218.34 sec
+iwls05-wb_dma,zero,2,dprove,EQ,1.537,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.35 sec
+iwls05-wb_dma,zero,4,dsec,EQ,1.416,Networks are equivalent.  Time =     1.34 sec
+iwls05-wb_dma,zero,4,pdr,EQ,186.343,Verification of invariant with 2280 clauses was successful.  Time =     0.08 sec | Property proved.  Time =   186.21 sec
+iwls05-wb_dma,zero,4,dprove,EQ,1.587,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.28 sec
+iwls05-wb_dma,zero,6,dsec,EQ,1.508,Networks are equivalent.  Time =     1.43 sec
+iwls05-wb_dma,zero,6,pdr,EQ,100.056,Verification of invariant with 2304 clauses was successful.  Time =     0.07 sec | Property proved.  Time =    99.96 sec
+iwls05-wb_dma,zero,6,dprove,EQ,1.277,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.09 sec
+iwls05-wb_dma,rand1,1,dsec,EQ,1.825,Networks are equivalent.  Time =     1.75 sec
+iwls05-wb_dma,rand1,1,pdr,EQ,145.191,Verification of invariant with 1908 clauses was successful.  Time =     0.07 sec | Property proved.  Time =   145.09 sec
+iwls05-wb_dma,rand1,1,dprove,EQ,1.979,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.74 sec
+iwls05-wb_dma,rand1,2,dsec,EQ,1.835,Networks are equivalent.  Time =     1.76 sec
+iwls05-wb_dma,rand1,2,pdr,EQ,184.112,Verification of invariant with 1858 clauses was successful.  Time =     0.07 sec | Property proved.  Time =   183.99 sec
+iwls05-wb_dma,rand1,2,dprove,EQ,1.911,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.71 sec
+iwls05-wb_dma,rand1,4,dsec,EQ,1.809,Networks are equivalent.  Time =     1.74 sec
+iwls05-wb_dma,rand1,4,pdr,EQ,148.774,Verification of invariant with 1968 clauses was successful.  Time =     0.07 sec | Property proved.  Time =   148.67 sec
+iwls05-wb_dma,rand1,4,dprove,EQ,2.094,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.72 sec
+iwls05-wb_dma,rand1,6,dsec,EQ,1.807,Networks are equivalent.  Time =     1.72 sec
+iwls05-wb_dma,rand1,6,pdr,EQ,214.254,Verification of invariant with 1926 clauses was successful.  Time =     0.07 sec | Property proved.  Time =   214.13 sec
+iwls05-wb_dma,rand1,6,dprove,EQ,1.264,Reached local conflict limit (2000). | Networks are equivalent.  Time =     1.11 sec
+iwls05-aes_core,zero,1,dsec,EQ,5.535,Networks are equivalent.  Time =     5.42 sec
+iwls05-aes_core,zero,1,pdr,UNDECIDED,600.18,Reached timeout (600 seconds) in frame 2. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-aes_core,zero,1,dprove,EQ,5.531,Reached local conflict limit (2000). | Networks are equivalent.  Time =     5.15 sec
+iwls05-aes_core,zero,2,dsec,EQ,5.347,Networks are equivalent.  Time =     5.23 sec
+iwls05-aes_core,zero,2,pdr,UNDECIDED,600.134,Reached timeout (600 seconds) in frame 2. | Property UNDECIDED.  Time =   600.04 sec
+iwls05-aes_core,zero,2,dprove,EQ,6.838,Reached local conflict limit (2000). | Networks are equivalent.  Time =     6.42 sec
+iwls05-aes_core,zero,4,dsec,EQ,5.766,Networks are equivalent.  Time =     5.65 sec
+iwls05-aes_core,zero,4,pdr,UNDECIDED,600.154,Reached timeout (600 seconds) in frame 2. | Property UNDECIDED.  Time =   600.04 sec
+iwls05-aes_core,zero,4,dprove,EQ,5.855,Reached local conflict limit (2000). | Networks are equivalent.  Time =     5.48 sec
+iwls05-aes_core,zero,6,dsec,EQ,5.625,Networks are equivalent.  Time =     5.50 sec
+iwls05-aes_core,zero,6,pdr,UNDECIDED,600.12,Reached timeout (600 seconds) in frame 2. | Property UNDECIDED.  Time =   600.03 sec
+iwls05-aes_core,zero,6,dprove,EQ,6.069,Reached local conflict limit (2000). | Networks are equivalent.  Time =     5.64 sec
+iwls05-aes_core,rand1,1,dsec,EQ,5.47,Networks are equivalent.  Time =     5.34 sec
+iwls05-aes_core,rand1,1,pdr,UNDECIDED,600.166,Reached timeout (600 seconds) in frame 2. | Property UNDECIDED.  Time =   600.05 sec
+iwls05-aes_core,rand1,1,dprove,EQ,5.284,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.88 sec
+iwls05-aes_core,rand1,2,dsec,EQ,5.111,Networks are equivalent.  Time =     5.00 sec
+iwls05-aes_core,rand1,2,pdr,UNDECIDED,600.105,Reached timeout (600 seconds) in frame 2. | Property UNDECIDED.  Time =   600.03 sec
+iwls05-aes_core,rand1,2,dprove,EQ,5.476,Reached local conflict limit (2000). | Networks are equivalent.  Time =     5.08 sec
+iwls05-aes_core,rand1,4,dsec,EQ,4.467,Networks are equivalent.  Time =     4.35 sec
+iwls05-aes_core,rand1,4,pdr,UNDECIDED,600.164,Reached timeout (600 seconds) in frame 2. | Property UNDECIDED.  Time =   600.05 sec
+iwls05-aes_core,rand1,4,dprove,EQ,4.615,Reached local conflict limit (2000). | Networks are equivalent.  Time =     4.24 sec
+iwls05-aes_core,rand1,6,dsec,EQ,5.319,Networks are equivalent.  Time =     5.20 sec
+iwls05-aes_core,rand1,6,pdr,UNDECIDED,600.164,Reached timeout (600 seconds) in frame 2. | Property UNDECIDED.  Time =   600.05 sec
+iwls05-aes_core,rand1,6,dprove,EQ,5.673,Reached local conflict limit (2000). | Networks are equivalent.  Time =     5.27 sec
+iwls05-mem_ctrl,zero,1,dsec,EQ,7.88,Networks are equivalent.  Time =     7.79 sec
+iwls05-mem_ctrl,zero,1,pdr,UNDECIDED,600.353,Reached timeout (600 seconds) in frame 206. | Property UNDECIDED.  Time =   600.23 sec
+iwls05-mem_ctrl,zero,1,dprove,EQ,8.01,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.78 sec
+iwls05-mem_ctrl,zero,2,dsec,EQ,8.435,Networks are equivalent.  Time =     8.34 sec
+iwls05-mem_ctrl,zero,2,pdr,UNDECIDED,600.347,Reached timeout (600 seconds) in frame 203. | Property UNDECIDED.  Time =   600.23 sec
+iwls05-mem_ctrl,zero,2,dprove,EQ,8.664,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.43 sec
+iwls05-mem_ctrl,zero,4,dsec,EQ,8.589,Networks are equivalent.  Time =     8.50 sec
+iwls05-mem_ctrl,zero,4,pdr,UNDECIDED,600.334,Reached timeout (600 seconds) in frame 139. | Property UNDECIDED.  Time =   600.20 sec
+iwls05-mem_ctrl,zero,4,dprove,EQ,8.416,Reached local conflict limit (2000). | Networks are equivalent.  Time =     8.19 sec
+iwls05-mem_ctrl,zero,6,dsec,EQ,8.775,Networks are equivalent.  Time =     8.68 sec
+iwls05-mem_ctrl,zero,6,pdr,UNDECIDED,600.41,Reached timeout (600 seconds) in frame 255. | Property UNDECIDED.  Time =   600.28 sec
+iwls05-mem_ctrl,zero,6,dprove,EQ,9.369,Reached local conflict limit (2000). | Networks are equivalent.  Time =     9.13 sec
+iwls05-mem_ctrl,rand1,1,dsec,EQ,7.992,Networks are equivalent.  Time =     7.90 sec
+iwls05-mem_ctrl,rand1,1,pdr,UNDECIDED,600.258,Reached timeout (600 seconds) in frame 132. | Property UNDECIDED.  Time =   600.17 sec
+iwls05-mem_ctrl,rand1,1,dprove,EQ,8.165,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.79 sec
+iwls05-mem_ctrl,rand1,2,dsec,EQ,7.862,Networks are equivalent.  Time =     7.77 sec
+iwls05-mem_ctrl,rand1,2,pdr,UNDECIDED,600.199,Reached timeout (600 seconds) in frame 46. | Property UNDECIDED.  Time =   600.09 sec
+iwls05-mem_ctrl,rand1,2,dprove,EQ,7.706,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.36 sec
+iwls05-mem_ctrl,rand1,4,dsec,EQ,7.206,Networks are equivalent.  Time =     7.11 sec
+iwls05-mem_ctrl,rand1,4,pdr,UNDECIDED,600.722,Reached timeout (600 seconds) in frame 197. | Property UNDECIDED.  Time =   600.61 sec
+iwls05-mem_ctrl,rand1,4,dprove,EQ,7.729,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.35 sec
+iwls05-mem_ctrl,rand1,6,dsec,EQ,7.36,Networks are equivalent.  Time =     7.26 sec
+iwls05-mem_ctrl,rand1,6,pdr,UNDECIDED,600.37,Reached timeout (600 seconds) in frame 221. | Property UNDECIDED.  Time =   600.26 sec
+iwls05-mem_ctrl,rand1,6,dprove,EQ,7.398,Reached local conflict limit (2000). | Networks are equivalent.  Time =     7.05 sec
+iwls05-ac97_ctrl,zero,1,dsec,EQ,78.954,Verification of invariant with 2050 clauses was successful.  Time =     0.04 sec | Networks are equivalent.  Time =    78.82 sec
+iwls05-ac97_ctrl,zero,1,pdr,UNDECIDED,600.244,Reached timeout (600 seconds) in frame 86. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-ac97_ctrl,zero,1,dprove,EQ,75.016,Verification of invariant with 2050 clauses was successful.  Time =     0.04 sec | Networks are equivalent.  Time =    74.74 sec
+iwls05-ac97_ctrl,zero,2,dsec,EQ,68.829,Verification of invariant with 1540 clauses was successful.  Time =     0.04 sec | Networks are equivalent.  Time =    68.69 sec
+iwls05-ac97_ctrl,zero,2,pdr,UNDECIDED,600.347,Reached timeout (600 seconds) in frame 68. | Property UNDECIDED.  Time =   600.22 sec
+iwls05-ac97_ctrl,zero,2,dprove,EQ,70.767,Verification of invariant with 1540 clauses was successful.  Time =     0.04 sec | Networks are equivalent.  Time =    70.35 sec
+iwls05-ac97_ctrl,zero,4,dsec,EQ,58.449,Verification of invariant with 1520 clauses was successful.  Time =     0.04 sec | Networks are equivalent.  Time =    58.32 sec
+iwls05-ac97_ctrl,zero,4,pdr,UNDECIDED,600.417,Reached timeout (600 seconds) in frame 74. | Property UNDECIDED.  Time =   600.29 sec
+iwls05-ac97_ctrl,zero,4,dprove,EQ,57.58,Verification of invariant with 1520 clauses was successful.  Time =     0.04 sec | Networks are equivalent.  Time =    57.20 sec
+iwls05-ac97_ctrl,zero,6,dsec,EQ,78.276,Verification of invariant with 1849 clauses was successful.  Time =     0.04 sec | Networks are equivalent.  Time =    78.14 sec
+iwls05-ac97_ctrl,zero,6,pdr,UNDECIDED,600.206,Reached timeout (600 seconds) in frame 71. | Property UNDECIDED.  Time =   600.09 sec
+iwls05-ac97_ctrl,zero,6,dprove,EQ,73.825,Verification of invariant with 1849 clauses was successful.  Time =     0.04 sec | Networks are equivalent.  Time =    73.47 sec
+iwls05-ac97_ctrl,rand1,1,dsec,EQ,24.978,Networks are equivalent.  Time =    24.84 sec
+iwls05-ac97_ctrl,rand1,1,pdr,UNDECIDED,600.215,Reached timeout (600 seconds) in frame 35. | Property UNDECIDED.  Time =   600.09 sec
+iwls05-ac97_ctrl,rand1,1,dprove,EQ,24.89,Reached local conflict limit (2000). | Networks are equivalent.  Time =    24.49 sec
+iwls05-ac97_ctrl,rand1,2,dsec,EQ,29.695,Networks are equivalent.  Time =    29.58 sec
+iwls05-ac97_ctrl,rand1,2,pdr,UNDECIDED,600.296,Reached timeout (600 seconds) in frame 37. | Property UNDECIDED.  Time =   600.17 sec
+iwls05-ac97_ctrl,rand1,2,dprove,EQ,28.71,Reached local conflict limit (2000). | Networks are equivalent.  Time =    28.33 sec
+iwls05-ac97_ctrl,rand1,4,dsec,EQ,24.541,Networks are equivalent.  Time =    24.42 sec
+iwls05-ac97_ctrl,rand1,4,pdr,UNDECIDED,600.284,Reached timeout (600 seconds) in frame 37. | Property UNDECIDED.  Time =   600.16 sec
+iwls05-ac97_ctrl,rand1,4,dprove,EQ,25.444,Reached local conflict limit (2000). | Networks are equivalent.  Time =    25.01 sec
+iwls05-ac97_ctrl,rand1,6,dsec,EQ,35.235,Networks are equivalent.  Time =    35.12 sec
+iwls05-ac97_ctrl,rand1,6,pdr,UNDECIDED,600.279,Reached timeout (600 seconds) in frame 37. | Property UNDECIDED.  Time =   600.15 sec
+iwls05-ac97_ctrl,rand1,6,dprove,EQ,32.656,Reached local conflict limit (2000). | Networks are equivalent.  Time =    32.27 sec
+iwls05-pci,zero,1,dsec,UNDECIDED,591.845,"Networks are UNDECIDED.   Time =   591.67 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,zero,1,pdr,UNDECIDED,600.241,Reached timeout (600 seconds) in frame 21. | Property UNDECIDED.  Time =   600.09 sec
+iwls05-pci,zero,1,dprove,TIMEOUT,630.129,No output failed in 8 frames.  Time =     0.18 sec | Reached local conflict limit (2000).
+iwls05-pci,zero,2,dsec,UNDECIDED,483.631,"Networks are UNDECIDED.   Time =   483.41 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,zero,2,pdr,UNDECIDED,600.286,Reached timeout (600 seconds) in frame 21. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-pci,zero,2,dprove,TIMEOUT,630.132,No output failed in 8 frames.  Time =     0.18 sec | Reached local conflict limit (2000).
+iwls05-pci,zero,4,dsec,UNDECIDED,497.506,"Networks are UNDECIDED.   Time =   497.29 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,zero,4,pdr,UNDECIDED,600.195,Reached timeout (600 seconds) in frame 21. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-pci,zero,4,dprove,TIMEOUT,630.128,No output failed in 0 frames.  Time =     0.04 sec | Reached local conflict limit (2000).
+iwls05-pci,zero,6,dsec,UNDECIDED,496.625,"Networks are UNDECIDED.   Time =   496.44 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,zero,6,pdr,UNDECIDED,600.203,Reached timeout (600 seconds) in frame 21. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-pci,zero,6,dprove,TIMEOUT,630.126,No output failed in 0 frames.  Time =     0.04 sec | Reached local conflict limit (2000).
+iwls05-pci,rand1,1,dsec,UNDECIDED,560.292,"Networks are UNDECIDED.   Time =   560.08 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,rand1,1,pdr,UNDECIDED,600.269,Reached timeout (600 seconds) in frame 18. | Property UNDECIDED.  Time =   600.11 sec
+iwls05-pci,rand1,1,dprove,TIMEOUT,630.143,No output failed in 6 frames.  Time =     0.91 sec | Reached local conflict limit (2000).
+iwls05-pci,rand1,2,dsec,UNDECIDED,544.298,"Networks are UNDECIDED.   Time =   544.09 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,rand1,2,pdr,UNDECIDED,600.238,Reached timeout (600 seconds) in frame 18. | Property UNDECIDED.  Time =   600.09 sec
+iwls05-pci,rand1,2,dprove,TIMEOUT,630.121,No output failed in 5 frames.  Time =     0.56 sec | Reached local conflict limit (2000).
+iwls05-pci,rand1,4,dsec,UNDECIDED,463.193,"Networks are UNDECIDED.   Time =   462.99 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,rand1,4,pdr,UNDECIDED,600.208,Reached timeout (600 seconds) in frame 18. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-pci,rand1,4,dprove,TIMEOUT,630.121,No output failed in 5 frames.  Time =     0.52 sec | Reached local conflict limit (2000).
+iwls05-pci,rand1,6,dsec,UNDECIDED,594.975,"Networks are UNDECIDED.   Time =   594.79 sec | The unsolved reduced miter is written into file ""sm01.aig""."
+iwls05-pci,rand1,6,pdr,UNDECIDED,600.202,Reached timeout (600 seconds) in frame 18. | Property UNDECIDED.  Time =   600.06 sec
+iwls05-pci,rand1,6,dprove,TIMEOUT,630.077,No output failed in 5 frames.  Time =     0.55 sec | Reached local conflict limit (2000).
+iwls05-wb_conmax,zero,1,dsec,EQ,56.804,Networks are equivalent.  Time =    56.59 sec
+iwls05-wb_conmax,zero,1,pdr,UNDECIDED,600.335,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-wb_conmax,zero,1,dprove,EQ,57.718,Reached local conflict limit (2000). | Networks are equivalent.  Time =    57.12 sec
+iwls05-wb_conmax,zero,2,dsec,EQ,59.111,Networks are equivalent.  Time =    58.90 sec
+iwls05-wb_conmax,zero,2,pdr,EQ,592.26,Verification of invariant with 2025 clauses was successful.  Time =     0.57 sec | Property proved.  Time =   592.04 sec
+iwls05-wb_conmax,zero,2,dprove,EQ,62.535,Reached local conflict limit (2000). | Networks are equivalent.  Time =    61.92 sec
+iwls05-wb_conmax,zero,4,dsec,EQ,58.945,Networks are equivalent.  Time =    58.72 sec
+iwls05-wb_conmax,zero,4,pdr,EQ,592.516,Verification of invariant with 2019 clauses was successful.  Time =     0.63 sec | Property proved.  Time =   592.30 sec
+iwls05-wb_conmax,zero,4,dprove,EQ,61.665,Reached local conflict limit (2000). | Networks are equivalent.  Time =    61.03 sec
+iwls05-wb_conmax,zero,6,dsec,EQ,60.73,Networks are equivalent.  Time =    60.50 sec
+iwls05-wb_conmax,zero,6,pdr,EQ,591.292,Verification of invariant with 2034 clauses was successful.  Time =     0.97 sec | Property proved.  Time =   591.07 sec
+iwls05-wb_conmax,zero,6,dprove,EQ,60.892,Reached local conflict limit (2000). | Networks are equivalent.  Time =    60.29 sec
+iwls05-wb_conmax,rand1,1,dsec,EQ,57.212,Networks are equivalent.  Time =    56.98 sec
+iwls05-wb_conmax,rand1,1,pdr,UNDECIDED,600.29,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.08 sec
+iwls05-wb_conmax,rand1,1,dprove,EQ,58.45,Reached local conflict limit (2000). | Networks are equivalent.  Time =    58.05 sec
+iwls05-wb_conmax,rand1,2,dsec,EQ,57.705,Networks are equivalent.  Time =    57.43 sec
+iwls05-wb_conmax,rand1,2,pdr,UNDECIDED,600.272,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.08 sec
+iwls05-wb_conmax,rand1,2,dprove,EQ,55.967,Reached local conflict limit (2000). | Networks are equivalent.  Time =    55.53 sec
+iwls05-wb_conmax,rand1,4,dsec,EQ,55.106,Networks are equivalent.  Time =    54.86 sec
+iwls05-wb_conmax,rand1,4,pdr,UNDECIDED,600.263,Reached timeout (600 seconds) in frame 3. | Property UNDECIDED.  Time =   600.07 sec
+iwls05-wb_conmax,rand1,4,dprove,EQ,61.233,Reached local conflict limit (2000). | Networks are equivalent.  Time =    60.83 sec
+iwls05-wb_conmax,rand1,6,dsec,EQ,60.307,Networks are equivalent.  Time =    60.08 sec
+iwls05-wb_conmax,rand1,6,pdr,UNDECIDED,600.272,Reached timeout (600 seconds) in frame 4. | Property UNDECIDED.  Time =   600.08 sec
+iwls05-wb_conmax,rand1,6,dprove,EQ,63.472,Reached local conflict limit (2000). | Networks are equivalent.  Time =    63.04 sec
+iwls05-ethernet,zero,1,dsec,EQ,541.028,Networks are equivalent.  Time =   540.49 sec
+iwls05-ethernet,zero,1,pdr,UNDECIDED,600.569,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.13 sec
+iwls05-ethernet,zero,1,dprove,EQ,543.341,Reached local conflict limit (2000). | Networks are equivalent.  Time =   542.31 sec
+iwls05-ethernet,zero,2,dsec,TIMEOUT,630.12,
+iwls05-ethernet,zero,2,pdr,UNDECIDED,600.545,Reached timeout (600 seconds) in frame 5. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-ethernet,zero,2,dprove,TIMEOUT,630.123,No output failed in 2 frames.  Time =     0.19 sec | Reached local conflict limit (2000).
+iwls05-ethernet,zero,4,dsec,TIMEOUT,630.124,
+iwls05-ethernet,zero,4,pdr,UNDECIDED,600.524,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-ethernet,zero,4,dprove,TIMEOUT,630.026,No output failed in 2 frames.  Time =     0.19 sec | Reached local conflict limit (2000).
+iwls05-ethernet,zero,6,dsec,TIMEOUT,630.121,
+iwls05-ethernet,zero,6,pdr,UNDECIDED,600.608,Reached timeout (600 seconds) in frame 6. | Property UNDECIDED.  Time =   600.14 sec
+iwls05-ethernet,zero,6,dprove,TIMEOUT,630.027,No output failed in 2 frames.  Time =     0.19 sec | Reached local conflict limit (2000).
+iwls05-ethernet,rand1,1,dsec,EQ,398.86,Networks are equivalent.  Time =   398.35 sec
+iwls05-ethernet,rand1,1,pdr,UNDECIDED,600.449,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-ethernet,rand1,1,dprove,EQ,404.159,Reached local conflict limit (2000). | Networks are equivalent.  Time =   403.04 sec
+iwls05-ethernet,rand1,2,dsec,EQ,499.345,Networks are equivalent.  Time =   498.77 sec
+iwls05-ethernet,rand1,2,pdr,UNDECIDED,600.58,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.13 sec
+iwls05-ethernet,rand1,2,dprove,EQ,487.171,Reached local conflict limit (2000). | Networks are equivalent.  Time =   486.00 sec
+iwls05-ethernet,rand1,4,dsec,EQ,440.586,Networks are equivalent.  Time =   440.01 sec
+iwls05-ethernet,rand1,4,pdr,UNDECIDED,600.544,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.12 sec
+iwls05-ethernet,rand1,4,dprove,EQ,421.299,Reached local conflict limit (2000). | Networks are equivalent.  Time =   420.08 sec
+iwls05-ethernet,rand1,6,dsec,TIMEOUT,630.122,
+iwls05-ethernet,rand1,6,pdr,UNDECIDED,600.628,Reached timeout (600 seconds) in frame 7. | Property UNDECIDED.  Time =   600.15 sec
+iwls05-ethernet,rand1,6,dprove,TIMEOUT,630.124,No output failed in 2 frames.  Time =     0.33 sec | Reached local conflict limit (2000).
+iscas99-b19,zero,1,dsec,EQ,100.1,Networks are equivalent.  Time =    99.41 sec
+iscas99-b19,zero,1,pdr,UNDECIDED,600.639,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.22 sec
+iscas99-b19,zero,1,dprove,EQ,93.819,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    89.41 sec
+iscas99-b19,zero,2,dsec,EQ,87.778,Networks are equivalent.  Time =    87.17 sec
+iscas99-b19,zero,2,pdr,UNDECIDED,600.698,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.24 sec
+iscas99-b19,zero,2,dprove,EQ,101.089,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    95.52 sec
+iscas99-b19,zero,4,dsec,EQ,106.642,Networks are equivalent.  Time =   106.08 sec
+iscas99-b19,zero,4,pdr,UNDECIDED,600.735,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.23 sec
+iscas99-b19,zero,4,dprove,EQ,105.724,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =   101.57 sec
+iscas99-b19,zero,6,dsec,EQ,81.579,Networks are equivalent.  Time =    80.97 sec
+iscas99-b19,zero,6,pdr,UNDECIDED,600.727,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.24 sec
+iscas99-b19,zero,6,dprove,EQ,91.906,Reached limit on the number of timeframes (20). | Networks are equivalent.  Time =    88.40 sec
+iscas99-b19,rand1,1,dsec,TIMEOUT,630.125,
+iscas99-b19,rand1,1,pdr,UNDECIDED,600.918,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.26 sec
+iscas99-b19,rand1,1,dprove,TIMEOUT,630.092,No output failed in 7 frames.  Time =     3.39 sec | Reached local conflict limit (2000).
+iscas99-b19,rand1,2,dsec,TIMEOUT,630.124,
+iscas99-b19,rand1,2,pdr,UNDECIDED,600.74,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.22 sec
+iscas99-b19,rand1,2,dprove,TIMEOUT,630.121,No output failed in 7 frames.  Time =     3.53 sec | Reached local conflict limit (2000).
+iscas99-b19,rand1,4,dsec,TIMEOUT,630.121,
+iscas99-b19,rand1,4,pdr,UNDECIDED,600.807,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.27 sec
+iscas99-b19,rand1,4,dprove,TIMEOUT,630.115,No output failed in 7 frames.  Time =     2.90 sec | Reached local conflict limit (2000).
+iscas99-b19,rand1,6,dsec,TIMEOUT,630.124,
+iscas99-b19,rand1,6,pdr,UNDECIDED,600.643,Reached timeout (600 seconds) in frame 8. | Property UNDECIDED.  Time =   600.22 sec
+iscas99-b19,rand1,6,dprove,TIMEOUT,630.12,No output failed in 7 frames.  Time =     2.80 sec | Reached local conflict limit (2000).

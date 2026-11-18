@@ -1,0 +1,310 @@
+second run started 2026-11-13T10:22:27 jobs=60
+config/big.json: iscas99-b17, iscas99-b18, iscas99-b19, iwls05-ac97_ctrl, iwls05-ethernet, iwls05-mem_ctrl, iwls05-pci, iwls05-tv80, iwls05-wb_conmax
+config/pabl.json: period ablation on 60 circuits
+== big: stage 0
+  prep iscas99-b17      zero  lat=1415 and=27567 ok
+  prep iscas99-b17      rand  lat=1415 and=27567 ok
+  prep iscas99-b18      zero  lat=3320 and=81710 ok
+  prep iscas99-b18      rand  lat=3320 and=81710 ok
+  prep iscas99-b19      zero  lat=6642 and=163520 ok
+  prep iscas99-b19      rand  lat=6642 and=163520 ok
+  prep iwls05-ac97_ctrl zero  lat=2211 and=12730 ok
+  prep iwls05-ac97_ctrl rand  lat=2211 and=12730 ok
+  prep iwls05-ethernet  zero  lat=10544 and=71977 ok
+  prep iwls05-ethernet  rand  lat=10544 and=71977 ok
+  prep iwls05-mem_ctrl  zero  lat=1083 and=11578 ok
+  prep iwls05-mem_ctrl  rand  lat=1083 and=11578 ok
+  prep iwls05-pci       zero  lat=3229 and=21777 ok
+  prep iwls05-pci       rand  lat=3229 and=21777 ok
+  prep iwls05-tv80      zero  lat=347 and=11701 ok
+  prep iwls05-tv80      rand  lat=347 and=11701 ok
+  prep iwls05-wb_conmax zero  lat=770 and=50261 ok
+  prep iwls05-wb_conmax rand  lat=770 and=50261 ok
+prepared 18/18 benchmark instances
+== big: stage 1
+stage1a: 144 flow runs on 18 instances, jobs=60
+  [stage1a] 7/144 done, 28s elapsed
+  [stage1a] 14/144 done, 34s elapsed
+  [stage1a] 21/144 done, 36s elapsed
+  [stage1a] 28/144 done, 41s elapsed
+  [stage1a] 35/144 done, 49s elapsed
+  [stage1a] 42/144 done, 57s elapsed
+  [stage1a] 49/144 done, 60s elapsed
+  [stage1a] 56/144 done, 69s elapsed
+  [stage1a] 63/144 done, 89s elapsed
+  [stage1a] 70/144 done, 108s elapsed
+  [stage1a] 77/144 done, 124s elapsed
+  [stage1a] 84/144 done, 212s elapsed
+  [stage1a] 91/144 done, 244s elapsed
+  [stage1a] 98/144 done, 277s elapsed
+  [stage1a] 105/144 done, 637s elapsed
+  [stage1a] 112/144 done, 1186s elapsed
+  [stage1a] 119/144 done, 1285s elapsed
+  [stage1a] 126/144 done, 1314s elapsed
+  [stage1a] 133/144 done, 1532s elapsed
+  [stage1a] 140/144 done, 1750s elapsed
+  [stage1a] 144/144 done, 1976s elapsed
+stage1b: building 90 retiming+resynthesis chains
+  [stage1b-chains] 4/90 done, 5s elapsed
+  [stage1b-chains] 8/90 done, 8s elapsed
+  [stage1b-chains] 12/90 done, 10s elapsed
+  [stage1b-chains] 16/90 done, 13s elapsed
+  [stage1b-chains] 20/90 done, 16s elapsed
+  [stage1b-chains] 24/90 done, 17s elapsed
+  [stage1b-chains] 28/90 done, 18s elapsed
+  [stage1b-chains] 32/90 done, 21s elapsed
+  [stage1b-chains] 36/90 done, 23s elapsed
+  [stage1b-chains] 40/90 done, 25s elapsed
+  [stage1b-chains] 44/90 done, 29s elapsed
+  [stage1b-chains] 48/90 done, 33s elapsed
+  [stage1b-chains] 52/90 done, 39s elapsed
+  [stage1b-chains] 56/90 done, 40s elapsed
+  [stage1b-chains] 60/90 done, 44s elapsed
+  [stage1b-chains] 64/90 done, 48s elapsed
+  [stage1b-chains] 68/90 done, 51s elapsed
+  [stage1b-chains] 72/90 done, 57s elapsed
+  [stage1b-chains] 76/90 done, 61s elapsed
+  [stage1b-chains] 80/90 done, 73s elapsed
+  [stage1b-chains] 84/90 done, 91s elapsed
+  [stage1b-chains] 88/90 done, 115s elapsed
+  [stage1b-chains] 90/90 done, 143s elapsed
+stage1b: 258 verification runs (timeout 600s each)
+  [stage1b-verify] 12/258 done, 18s elapsed
+  [stage1b-verify] 24/258 done, 24s elapsed
+  [stage1b-verify] 36/258 done, 87s elapsed
+  [stage1b-verify] 48/258 done, 210s elapsed
+  [stage1b-verify] 60/258 done, 600s elapsed
+  [stage1b-verify] 72/258 done, 614s elapsed
+  [stage1b-verify] 84/258 done, 630s elapsed
+  [stage1b-verify] 96/258 done, 652s elapsed
+  [stage1b-verify] 108/258 done, 664s elapsed
+  [stage1b-verify] 120/258 done, 681s elapsed
+  [stage1b-verify] 132/258 done, 869s elapsed
+  [stage1b-verify] 144/258 done, 1213s elapsed
+  [stage1b-verify] 156/258 done, 1218s elapsed
+  [stage1b-verify] 168/258 done, 1231s elapsed
+  [stage1b-verify] 180/258 done, 1244s elapsed
+  [stage1b-verify] 192/258 done, 1270s elapsed
+  [stage1b-verify] 204/258 done, 1302s elapsed
+  [stage1b-verify] 216/258 done, 1317s elapsed
+  [stage1b-verify] 228/258 done, 1344s elapsed
+  [stage1b-verify] 240/258 done, 1670s elapsed
+  [stage1b-verify] 252/258 done, 1826s elapsed
+  [stage1b-verify] 258/258 done, 1887s elapsed
+stage1 done
+== big: stage 2
+stage2: 217 e-graph runs, 7 at a time x 8 CP-SAT workers
+  [stage2] 10/217 done, 1703s elapsed
+  [stage2] 20/217 done, 2557s elapsed
+  [stage2] 30/217 done, 5366s elapsed
+  [stage2] 40/217 done, 7705s elapsed
+  [stage2] 50/217 done, 12185s elapsed
+  [stage2] 60/217 done, 33585s elapsed
+  [stage2] 70/217 done, 45005s elapsed
+  [stage2] 80/217 done, 47038s elapsed
+  [stage2] 90/217 done, 48532s elapsed
+  [stage2] 100/217 done, 50313s elapsed
+  [stage2] 110/217 done, 53527s elapsed
+  [stage2] 120/217 done, 55126s elapsed
+  [stage2] 130/217 done, 57501s elapsed
+  [stage2] 140/217 done, 59209s elapsed
+  [stage2] 150/217 done, 60697s elapsed
+  [stage2] 160/217 done, 64028s elapsed
+  [stage2] 170/217 done, 65822s elapsed
+  [stage2] 180/217 done, 66706s elapsed
+  [stage2] 190/217 done, 67656s elapsed
+  [stage2] 200/217 done, 84664s elapsed
+  [stage2] 210/217 done, 98150s elapsed
+  [stage2] 217/217 done, 110426s elapsed
+stage2 done
+== big: stage 3
+stage3a: preparing 9 instances (1 circuits x 9 reset states)
+  [stage3-prep] 1/9 done, 70s elapsed
+  [stage3-prep] 2/9 done, 70s elapsed
+  [stage3-prep] 3/9 done, 71s elapsed
+  [stage3-prep] 4/9 done, 71s elapsed
+  [stage3-prep] 5/9 done, 71s elapsed
+  [stage3-prep] 6/9 done, 71s elapsed
+  [stage3-prep] 7/9 done, 71s elapsed
+  [stage3-prep] 8/9 done, 71s elapsed
+  [stage3-prep] 9/9 done, 72s elapsed
+stage3a: 108 retiming runs
+  [stage3-hazard] 5/108 done, 115s elapsed
+  [stage3-hazard] 10/108 done, 124s elapsed
+  [stage3-hazard] 15/108 done, 131s elapsed
+  [stage3-hazard] 20/108 done, 137s elapsed
+  [stage3-hazard] 25/108 done, 140s elapsed
+  [stage3-hazard] 30/108 done, 186s elapsed
+  [stage3-hazard] 35/108 done, 236s elapsed
+  [stage3-hazard] 40/108 done, 253s elapsed
+  [stage3-hazard] 45/108 done, 267s elapsed
+  [stage3-hazard] 50/108 done, 295s elapsed
+  [stage3-hazard] 55/108 done, 376s elapsed
+  [stage3-hazard] 60/108 done, 411s elapsed
+  [stage3-hazard] 65/108 done, 737s elapsed
+  [stage3-hazard] 70/108 done, 757s elapsed
+  [stage3-hazard] 75/108 done, 768s elapsed
+  [stage3-hazard] 80/108 done, 814s elapsed
+  [stage3-hazard] 85/108 done, 865s elapsed
+  [stage3-hazard] 90/108 done, 890s elapsed
+  [stage3-hazard] 95/108 done, 930s elapsed
+  [stage3-hazard] 100/108 done, 985s elapsed
+  [stage3-hazard] 105/108 done, 1031s elapsed
+  [stage3-hazard] 108/108 done, 1130s elapsed
+stage3b: building 8 register-bounded chains
+  [stage3-bounded] 1/8 done, 87s elapsed
+  [stage3-bounded] 2/8 done, 89s elapsed
+  [stage3-bounded] 3/8 done, 96s elapsed
+  [stage3-bounded] 4/8 done, 98s elapsed
+  [stage3-bounded] 5/8 done, 122s elapsed
+  [stage3-bounded] 6/8 done, 132s elapsed
+  [stage3-bounded] 7/8 done, 149s elapsed
+  [stage3-bounded] 8/8 done, 171s elapsed
+stage3b: 24 verification runs
+  [stage3-bounded-verify] 1/24 done, 82s elapsed
+  [stage3-bounded-verify] 2/24 done, 88s elapsed
+  [stage3-bounded-verify] 3/24 done, 92s elapsed
+  [stage3-bounded-verify] 4/24 done, 94s elapsed
+  [stage3-bounded-verify] 5/24 done, 100s elapsed
+  [stage3-bounded-verify] 6/24 done, 101s elapsed
+  [stage3-bounded-verify] 7/24 done, 106s elapsed
+  [stage3-bounded-verify] 8/24 done, 107s elapsed
+  [stage3-bounded-verify] 9/24 done, 601s elapsed
+  [stage3-bounded-verify] 10/24 done, 601s elapsed
+  [stage3-bounded-verify] 11/24 done, 601s elapsed
+  [stage3-bounded-verify] 12/24 done, 601s elapsed
+  [stage3-bounded-verify] 13/24 done, 601s elapsed
+  [stage3-bounded-verify] 14/24 done, 601s elapsed
+  [stage3-bounded-verify] 15/24 done, 601s elapsed
+  [stage3-bounded-verify] 16/24 done, 601s elapsed
+  [stage3-bounded-verify] 17/24 done, 630s elapsed
+  [stage3-bounded-verify] 18/24 done, 630s elapsed
+  [stage3-bounded-verify] 19/24 done, 630s elapsed
+  [stage3-bounded-verify] 20/24 done, 630s elapsed
+  [stage3-bounded-verify] 21/24 done, 630s elapsed
+  [stage3-bounded-verify] 22/24 done, 630s elapsed
+  [stage3-bounded-verify] 23/24 done, 630s elapsed
+  [stage3-bounded-verify] 24/24 done, 630s elapsed
+stage3 done
+== merge into full
+merge benchmarks.csv: replaced 18 rows of 9 keys with 18 rows
+merge stage1_chains.csv: replaced 90 rows of 9 keys with 90 rows
+merge stage1_qor.csv: replaced 144 rows of 9 keys with 144 rows
+merge stage1_verif.csv: replaced 228 rows of 9 keys with 258 rows
+merge stage2_egraph.csv: replaced 217 rows of 114 keys with 217 rows
+merge stage3_bounded_chains.csv: replaced 8 rows of 1 keys with 8 rows
+merge stage3_bounded_verif.csv: replaced 0 rows of 1 keys with 24 rows
+merge stage3_hazard.csv: replaced 108 rows of 1 keys with 108 rows
+merge stage3_instances.csv: replaced 9 rows of 1 keys with 9 rows
+== pabl: period-constrained extraction without retiming rules (all circuits)
+stage2: 240 e-graph runs, 7 at a time x 8 CP-SAT workers
+  [stage2] 12/240 done, 166s elapsed
+  [stage2] 24/240 done, 353s elapsed
+  [stage2] 36/240 done, 789s elapsed
+  [stage2] 48/240 done, 1283s elapsed
+  [stage2] 60/240 done, 2204s elapsed
+  [stage2] 72/240 done, 3809s elapsed
+  [stage2] 84/240 done, 4039s elapsed
+  [stage2] 96/240 done, 4990s elapsed
+  [stage2] 108/240 done, 5995s elapsed
+  [stage2] 120/240 done, 6963s elapsed
+  [stage2] 132/240 done, 8629s elapsed
+  [stage2] 144/240 done, 9166s elapsed
+  [stage2] 156/240 done, 9892s elapsed
+  [stage2] 168/240 done, 11243s elapsed
+  [stage2] 180/240 done, 13687s elapsed
+  [stage2] 192/240 done, 14577s elapsed
+  [stage2] 204/240 done, 16614s elapsed
+  [stage2] 216/240 done, 17772s elapsed
+  [stage2] 228/240 done, 19940s elapsed
+  [stage2] 240/240 done, 36279s elapsed
+stage2 done
+merge benchmarks.csv: replaced 120 rows of 60 keys with 120 rows
+merge stage2_egraph.csv: replaced 0 rows of 120 keys with 240 rows
+== full: stage 3c (Yosys)
+stage3c: 1620 Yosys runs
+  [stage3-yosys] 81/1620 done, 1s elapsed
+  [stage3-yosys] 162/1620 done, 2s elapsed
+  [stage3-yosys] 243/1620 done, 2s elapsed
+  [stage3-yosys] 324/1620 done, 3s elapsed
+  [stage3-yosys] 405/1620 done, 3s elapsed
+  [stage3-yosys] 486/1620 done, 4s elapsed
+  [stage3-yosys] 567/1620 done, 7s elapsed
+  [stage3-yosys] 648/1620 done, 196s elapsed
+  [stage3-yosys] 729/1620 done, 205s elapsed
+  [stage3-yosys] 810/1620 done, 211s elapsed
+  [stage3-yosys] 891/1620 done, 217s elapsed
+  [stage3-yosys] 972/1620 done, 315s elapsed
+  [stage3-yosys] 1053/1620 done, 384s elapsed
+  [stage3-yosys] 1134/1620 done, 421s elapsed
+  [stage3-yosys] 1215/1620 done, 443s elapsed
+  [stage3-yosys] 1296/1620 done, 447s elapsed
+  [stage3-yosys] 1377/1620 done, 463s elapsed
+  [stage3-yosys] 1458/1620 done, 518s elapsed
+  [stage3-yosys] 1539/1620 done, 680s elapsed
+  [stage3-yosys] 1620/1620 done, 2158s elapsed
+stage3c done
+== full: re-check dc2 certificates
+recheck: 2781 combinational certificates
+  [recheck-comb] 139/2781 done, 1s elapsed
+  [recheck-comb] 278/2781 done, 1s elapsed
+  [recheck-comb] 417/2781 done, 2s elapsed
+  [recheck-comb] 556/2781 done, 8s elapsed
+  [recheck-comb] 695/2781 done, 10s elapsed
+  [recheck-comb] 834/2781 done, 11s elapsed
+  [recheck-comb] 973/2781 done, 11s elapsed
+  [recheck-comb] 1112/2781 done, 12s elapsed
+  [recheck-comb] 1251/2781 done, 12s elapsed
+  [recheck-comb] 1390/2781 done, 13s elapsed
+  [recheck-comb] 1529/2781 done, 13s elapsed
+  [recheck-comb] 1668/2781 done, 13s elapsed
+  [recheck-comb] 1807/2781 done, 14s elapsed
+  [recheck-comb] 1946/2781 done, 39s elapsed
+  [recheck-comb] 2085/2781 done, 232s elapsed
+  [recheck-comb] 2224/2781 done, 919s elapsed
+  [recheck-comb] 2363/2781 done, 2006s elapsed
+  [recheck-comb] 2502/2781 done, 2034s elapsed
+  [recheck-comb] 2641/2781 done, 2085s elapsed
+  [recheck-comb] 2780/2781 done, 3694s elapsed
+  [recheck-comb] 2781/2781 done, 3724s elapsed
+recheck done
+== full: stage 4b (DRAT)
+stage4b: 30 certificates checked with and without DRAT
+  [stage4-drat] 1/30 done, 0s elapsed
+  [stage4-drat] 2/30 done, 1s elapsed
+  [stage4-drat] 3/30 done, 1s elapsed
+  [stage4-drat] 4/30 done, 1s elapsed
+  [stage4-drat] 5/30 done, 1s elapsed
+  [stage4-drat] 6/30 done, 1s elapsed
+  [stage4-drat] 7/30 done, 1s elapsed
+  [stage4-drat] 8/30 done, 1s elapsed
+  [stage4-drat] 9/30 done, 1s elapsed
+  [stage4-drat] 10/30 done, 1s elapsed
+  [stage4-drat] 11/30 done, 1s elapsed
+  [stage4-drat] 12/30 done, 1s elapsed
+  [stage4-drat] 13/30 done, 1s elapsed
+  [stage4-drat] 14/30 done, 1s elapsed
+  [stage4-drat] 15/30 done, 1s elapsed
+  [stage4-drat] 16/30 done, 1s elapsed
+  [stage4-drat] 17/30 done, 2s elapsed
+  [stage4-drat] 18/30 done, 2s elapsed
+  [stage4-drat] 19/30 done, 2s elapsed
+  [stage4-drat] 20/30 done, 2s elapsed
+  [stage4-drat] 21/30 done, 2s elapsed
+  [stage4-drat] 22/30 done, 2s elapsed
+  [stage4-drat] 23/30 done, 3s elapsed
+  [stage4-drat] 24/30 done, 4s elapsed
+  [stage4-drat] 25/30 done, 4s elapsed
+  [stage4-drat] 26/30 done, 5s elapsed
+  [stage4-drat] 27/30 done, 6s elapsed
+  [stage4-drat] 28/30 done, 14s elapsed
+  [stage4-drat] 29/30 done, 56s elapsed
+  [stage4-drat] 30/30 done, 4270s elapsed
+stage4b done
+== summary
+wrote results/full/SUMMARY.md
+second run wall time: 163203 s
+NOTE  init-agnostic ablation: 56/60 e-graphs contain unsound unions (expected > 0; this is the point of the ablation)
+NOTE  init-agnostic ablation: 44/60 certificates rejected by the checker (unsound rules are not in its library)
+NOTE  RESET HAZARD: ABC fell back to don't-care initial values and the output is NOT equivalent from reset on 618 runs: iscas89-s526/rand/mindelay_ret, iwls05-wb_dma/rand/mindelay_ret, iwls05-ac97_ctrl/rand/mindelay_ret, iscas89-s382/rand/chain k=2, iscas89-s382/rand/chain k=3, iscas89-s382/rand/chain k=4, iscas89-s382/rand/chain k=6, iscas89-s1488/zero/chain k=3 (research finding, see SUMMARY.md)
+CHECK: PASS

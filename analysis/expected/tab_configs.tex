@@ -1,0 +1,20 @@
+\centering
+\caption{RQ3 configurations on 120 instances, without a clock-period bound. Area, registers, delay (generic library) and NanGate~45\,nm area are geometric means relative to the input; vs.\ ceiling and below: mapped area against the ABC ceiling on the instances with a verified ABC sequential result; cert.: runs with an accepted certificate; time: median wall time of a run. The last row starts from the result of the flow 3 $\times$ (scorr, dretime) on the 112 instances where it is verified.}
+\label{tab:configs}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+configuration & runs & cert. & area & reg. & delay & NanGate & vs.\ ceiling & below & time (s) \\
+\midrule
+\sysname{} (three rounds, all rules, inductive merges, \texttt{dc2}) & 120 & 120 & $-$36.3\% & $-$22.4\% & $-$19.5\% & $-$24.2\% & $+$0.2\% & 42/114 & 762 \\
+one round & 120 & 120 & $-$33.9\% & $-$20.7\% & $-$17.3\% & $-$22.3\% & $+$3.0\% & 18/114 & 206 \\
+no \texttt{dc2} between rounds & 120 & 120 & $-$34.7\% & $-$21.2\% & $-$18.0\% & $-$23.1\% & $+$1.6\% & 26/114 & 751 \\
+no retiming rules & 120 & 120 & $-$36.4\% & $-$21.6\% & $-$19.7\% & $-$24.0\% & $+$0.0\% & 41/114 & 280 \\
+no saturation (inductive merges and \texttt{dc2} only) & 120 & 120 & $-$36.0\% & $-$21.5\% & $-$18.1\% & $-$23.6\% & $+$0.7\% & 36/114 & 3.92 \\
+no inductive merges, combinational rules, one round & 120 & 120 & $-$17.3\% & $-$5.0\% & $-$8.0\% & $-$5.6\% & $+$28.4\% & 5/114 & 55.8 \\
+no inductive merges, all rules, one round & 120 & 120 & $-$16.7\% & $-$4.9\% & $-$7.4\% & $-$5.2\% & $+$29.4\% & 5/114 & 309 \\
+\quad the same without history recording & 120 & n/a & $-$19.2\% & $-$7.8\% & $-$8.1\% & $-$8.1\% & $+$27.0\% & 5/114 & 308 \\
+\quad the same, started from the result of 3 $\times$ (scorr, dretime) & 112 & 112 & $-$35.6\% & $-$22.1\% & $-$16.8\% & $-$23.9\% & $+$0.6\% & 44/112 & 308 \\
+\bottomrule
+\end{tabular}

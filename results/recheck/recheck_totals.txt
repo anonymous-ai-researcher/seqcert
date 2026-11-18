@@ -1,0 +1,3 @@
+chains 33 441
+bounded 29 360
+outputs 42 1295

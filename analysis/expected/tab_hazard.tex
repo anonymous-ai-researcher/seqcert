@@ -1,0 +1,27 @@
+\centering
+\caption{RQ1 per command on 540 instances. Res.: circuits written and checked by \texttt{dsec} (300\,s); EQ: proved equivalent from reset; NEQ and circ.: corrupted results and the circuits they occur on; und.: undecided; fb.: results after ABC's don't-care fallback; w/o: corrupted results without the fallback. Chains run $K$ rounds of \texttt{retime -M 4; dc2; dretime; dc2; retime -M 1; dc2}. The last three rows are Yosys passes that call ABC.}
+\label{tab:hazard}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+command & res. & EQ & NEQ & circ. & und. & fb. & w/o \\
+\midrule
+\texttt{retime} & 540 & 407 & 132 & 18 & 1 & 133 & 0 \\
+\texttt{retime -M 2} & 540 & 263 & 269 & 42 & 8 & 271 & 0 \\
+\texttt{retime -M 3} & 540 & 409 & 131 & 17 & 0 & 132 & 0 \\
+\texttt{retime -M 4} & 540 & 537 & 2 & 2 & 1 & 2 & 0 \\
+\texttt{retime -M 6} & 540 & 540 & 0 & 0 & 0 & 0 & 0 \\
+\texttt{dretime} & 540 & 540 & 0 & 0 & 0 & 0 & 0 \\
+\texttt{dretime -b} & 540 & 540 & 0 & 0 & 0 & 0 & 0 \\
+\texttt{dretime -m} & 540 & 534 & 0 & 0 & 6 & 0 & 0 \\
+chain, $K=1$ & 540 & 481 & 2 & 2 & 57 & 2 & 0 \\
+chain, $K=2$ & 503 & 447 & 9 & 4 & 47 & 9 & 0 \\
+chain, $K=4$ & 495 & 425 & 25 & 10 & 45 & 25 & 0 \\
+chain, $K=6$ & 495 & 426 & 29 & 12 & 40 & 29 & 0 \\
+\midrule
+\texttt{yosys abc -dff} & 531 & 491 & 0 & 0 & 40 & 0 & 0 \\
+\texttt{yosys abc -dff -D 1} & 531 & 491 & 0 & 0 & 40 & 0 & 0 \\
+\texttt{yosys abc9 -dff} & 531 & 473 & 0 & 0 & 58 & 0 & 0 \\
+\bottomrule
+\end{tabular}

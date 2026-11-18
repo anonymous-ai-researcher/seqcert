@@ -1,0 +1,16 @@
+\centering
+\caption{Register cost $w_{\mathrm{reg}}$: 4.25 and 5.67 are the NanGate~45\,nm area ratios of a flip-flop to an AND2 and to a NAND2 gate. Columns as in \cref{tab:configs}; the last column is the $0.7\times$ result on the 34 paired instances that meet the bound for every cost, where ABC's min-delay retiming reaches $-$28.7\% / $-$32.0\%. The first four rows are a separate run of all costs on one server.}
+\label{tab:wreg}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{lrrrrrrrc}
+\toprule
+$w_{\mathrm{reg}}$ & cert. & area & reg. & delay & vs.\ ceiling & below & $0.7\times$ met & $0.7\times$: delay / area \\
+\midrule
+1 & 120 & $-$36.5\% & $-$22.3\% & $-$19.9\% & $+$0.3\% & 39 & 45 & $-$29.3\% / $-$35.9\% \\
+3 & 120 & $-$36.7\% & $-$22.8\% & $-$19.2\% & $-$0.0\% & 44 & 48 & $-$31.5\% / $-$36.3\% \\
+4.25 & 120 & $-$36.5\% & $-$22.6\% & $-$19.8\% & $+$0.3\% & 38 & 43 & $-$30.2\% / $-$34.3\% \\
+5.67 & 120 & $-$36.6\% & $-$22.9\% & $-$19.1\% & $+$0.3\% & 41 & 43 & $-$30.2\% / $-$36.1\% \\
+3 (paper run) & 120 & $-$36.3\% & $-$22.4\% & $-$19.5\% & $+$0.2\% & 42 & 44 & $-$30.1\% / $-$35.5\% \\
+\bottomrule
+\end{tabular}

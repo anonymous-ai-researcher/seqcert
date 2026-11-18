@@ -1,0 +1,23 @@
+\centering
+\caption{RQ2 per number of rounds $K$ on 120 instances: chains that ABC completes, chains proved equivalent, proved inequivalent or decided by no engine within 600\,s, chains decided by each engine, and registers relative to the input (geometric mean). Interleaved round: \texttt{retime -M 4; dc2; dretime; dc2; retime -M 1; dc2}; register-bounded round: \texttt{dretime -m; dc2; dretime; dc2}. The paper reports $K\ge 2$.}
+\label{tab:chains}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+chain & $K$ & chains & EQ & NEQ & undec. & \texttt{dsec} & \texttt{dprove} & \texttt{pdr} & reg. \\
+\midrule
+interleaved & 1 & 120 & 109 & 0 & 11 & 109 & 109 & 71 & 4.01$\times$ \\
+interleaved & 2 & 112 & 101 & 1 & 10 & 101 & 102 & 72 & 3.75$\times$ \\
+interleaved & 3 & 110 & 98 & 4 & 8 & 102 & 102 & 75 & 3.80$\times$ \\
+interleaved & 4 & 110 & 97 & 5 & 8 & 102 & 102 & 72 & 3.80$\times$ \\
+interleaved & 6 & 109 & 96 & 6 & 7 & 102 & 101 & 75 & 3.80$\times$ \\
+interleaved & $\ge 2$ & 441 & 392 & 16 & 33 & 407 & 407 & 294 & 3.79$\times$ \\
+\midrule
+register-bounded & 1 & 120 & 112 & 0 & 8 & 112 & 112 & 78 & 1.02$\times$ \\
+register-bounded & 2 & 120 & 112 & 0 & 8 & 112 & 112 & 79 & 1.02$\times$ \\
+register-bounded & 4 & 120 & 111 & 0 & 9 & 111 & 111 & 77 & 1.03$\times$ \\
+register-bounded & 6 & 120 & 108 & 0 & 12 & 108 & 108 & 78 & 1.03$\times$ \\
+register-bounded & $\ge 2$ & 360 & 331 & 0 & 29 & 331 & 331 & 234 & 1.02$\times$ \\
+\bottomrule
+\end{tabular}

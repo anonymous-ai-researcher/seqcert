@@ -1,0 +1,1621 @@
+circuit,init,flow,time,init_fallback,verify,lat_out,status
+iscas89-s27,zero,yosys abc -dff,0.813,0,EQ,3,OK
+iscas89-s27,zero,yosys abc -dff -D 1,0.828,0,EQ,3,OK
+iscas89-s27,zero,yosys abc9 -dff,1.216,0,EQ,3,OK
+iscas89-s27,rand1,yosys abc -dff,0.81,0,EQ,3,OK
+iscas89-s27,rand1,yosys abc -dff -D 1,0.829,0,EQ,3,OK
+iscas89-s27,rand1,yosys abc9 -dff,1.187,0,EQ,3,OK
+iscas89-s27,rand2,yosys abc -dff,0.807,0,EQ,3,OK
+iscas89-s27,rand2,yosys abc -dff -D 1,0.806,0,EQ,3,OK
+iscas89-s27,rand2,yosys abc9 -dff,1.194,0,EQ,3,OK
+iscas89-s27,rand3,yosys abc -dff,0.808,0,EQ,3,OK
+iscas89-s27,rand3,yosys abc -dff -D 1,0.811,0,EQ,3,OK
+iscas89-s27,rand3,yosys abc9 -dff,1.178,0,EQ,3,OK
+iscas89-s27,rand4,yosys abc -dff,0.81,0,EQ,3,OK
+iscas89-s27,rand4,yosys abc -dff -D 1,0.82,0,EQ,3,OK
+iscas89-s27,rand4,yosys abc9 -dff,1.18,0,EQ,3,OK
+iscas89-s27,rand5,yosys abc -dff,0.817,0,EQ,3,OK
+iscas89-s27,rand5,yosys abc -dff -D 1,0.806,0,EQ,3,OK
+iscas89-s27,rand5,yosys abc9 -dff,1.179,0,EQ,3,OK
+iscas89-s27,rand6,yosys abc -dff,0.802,0,EQ,3,OK
+iscas89-s27,rand6,yosys abc -dff -D 1,0.81,0,EQ,3,OK
+iscas89-s27,rand6,yosys abc9 -dff,1.185,0,EQ,3,OK
+iscas89-s27,rand7,yosys abc -dff,0.811,0,EQ,3,OK
+iscas89-s27,rand7,yosys abc -dff -D 1,0.814,0,EQ,3,OK
+iscas89-s27,rand7,yosys abc9 -dff,1.178,0,EQ,3,OK
+iscas89-s27,rand8,yosys abc -dff,0.804,0,EQ,3,OK
+iscas89-s27,rand8,yosys abc -dff -D 1,0.801,0,EQ,3,OK
+iscas89-s27,rand8,yosys abc9 -dff,1.171,0,EQ,3,OK
+iscas89-s208,zero,yosys abc -dff,0.834,0,EQ,8,OK
+iscas89-s208,zero,yosys abc -dff -D 1,0.816,0,EQ,8,OK
+iscas89-s208,zero,yosys abc9 -dff,1.202,0,EQ,8,OK
+iscas89-s208,rand1,yosys abc -dff,0.813,0,EQ,8,OK
+iscas89-s208,rand1,yosys abc -dff -D 1,0.82,0,EQ,8,OK
+iscas89-s208,rand1,yosys abc9 -dff,1.205,0,EQ,8,OK
+iscas89-s208,rand2,yosys abc -dff,0.805,0,EQ,8,OK
+iscas89-s208,rand2,yosys abc -dff -D 1,0.818,0,EQ,8,OK
+iscas89-s208,rand2,yosys abc9 -dff,1.209,0,EQ,8,OK
+iscas89-s208,rand3,yosys abc -dff,0.819,0,EQ,8,OK
+iscas89-s208,rand3,yosys abc -dff -D 1,0.798,0,EQ,8,OK
+iscas89-s208,rand3,yosys abc9 -dff,1.179,0,EQ,8,OK
+iscas89-s208,rand4,yosys abc -dff,0.804,0,EQ,8,OK
+iscas89-s208,rand4,yosys abc -dff -D 1,0.812,0,EQ,8,OK
+iscas89-s208,rand4,yosys abc9 -dff,1.188,0,EQ,8,OK
+iscas89-s208,rand5,yosys abc -dff,0.804,0,EQ,8,OK
+iscas89-s208,rand5,yosys abc -dff -D 1,0.808,0,EQ,8,OK
+iscas89-s208,rand5,yosys abc9 -dff,1.179,0,EQ,8,OK
+iscas89-s208,rand6,yosys abc -dff,0.801,0,EQ,8,OK
+iscas89-s208,rand6,yosys abc -dff -D 1,0.808,0,EQ,8,OK
+iscas89-s208,rand6,yosys abc9 -dff,1.191,0,EQ,8,OK
+iscas89-s208,rand7,yosys abc -dff,0.831,0,EQ,8,OK
+iscas89-s208,rand7,yosys abc -dff -D 1,0.809,0,EQ,8,OK
+iscas89-s208,rand7,yosys abc9 -dff,1.19,0,EQ,8,OK
+iscas89-s208,rand8,yosys abc -dff,0.799,0,EQ,8,OK
+iscas89-s208,rand8,yosys abc -dff -D 1,0.818,0,EQ,8,OK
+iscas89-s208,rand8,yosys abc9 -dff,1.182,0,EQ,8,OK
+iscas89-s298,zero,yosys abc -dff,0.816,0,EQ,14,OK
+iscas89-s298,zero,yosys abc -dff -D 1,0.797,0,EQ,14,OK
+iscas89-s298,zero,yosys abc9 -dff,1.186,0,EQ,14,OK
+iscas89-s298,rand1,yosys abc -dff,0.806,0,EQ,14,OK
+iscas89-s298,rand1,yosys abc -dff -D 1,0.815,0,EQ,14,OK
+iscas89-s298,rand1,yosys abc9 -dff,1.191,0,EQ,14,OK
+iscas89-s298,rand2,yosys abc -dff,0.097,0,EQ,14,OK
+iscas89-s298,rand2,yosys abc -dff -D 1,0.097,0,EQ,14,OK
+iscas89-s298,rand2,yosys abc9 -dff,0.312,0,EQ,14,OK
+iscas89-s298,rand3,yosys abc -dff,0.089,0,EQ,14,OK
+iscas89-s298,rand3,yosys abc -dff -D 1,0.089,0,EQ,14,OK
+iscas89-s298,rand3,yosys abc9 -dff,0.296,0,EQ,14,OK
+iscas89-s298,rand4,yosys abc -dff,0.099,0,EQ,14,OK
+iscas89-s298,rand4,yosys abc -dff -D 1,0.097,0,EQ,14,OK
+iscas89-s298,rand4,yosys abc9 -dff,0.304,0,EQ,14,OK
+iscas89-s298,rand5,yosys abc -dff,0.088,0,EQ,14,OK
+iscas89-s298,rand5,yosys abc -dff -D 1,0.089,0,EQ,14,OK
+iscas89-s298,rand5,yosys abc9 -dff,0.293,0,EQ,14,OK
+iscas89-s298,rand6,yosys abc -dff,0.083,0,EQ,14,OK
+iscas89-s298,rand6,yosys abc -dff -D 1,0.079,0,EQ,14,OK
+iscas89-s298,rand6,yosys abc9 -dff,0.271,0,EQ,14,OK
+iscas89-s298,rand7,yosys abc -dff,0.099,0,EQ,14,OK
+iscas89-s298,rand7,yosys abc -dff -D 1,0.096,0,EQ,14,OK
+iscas89-s298,rand7,yosys abc9 -dff,0.28,0,EQ,14,OK
+iscas89-s298,rand8,yosys abc -dff,0.082,0,EQ,14,OK
+iscas89-s298,rand8,yosys abc -dff -D 1,0.092,0,EQ,14,OK
+iscas89-s298,rand8,yosys abc9 -dff,0.269,0,EQ,14,OK
+iscas89-s344,zero,yosys abc -dff,0.104,0,EQ,15,OK
+iscas89-s344,zero,yosys abc -dff -D 1,0.1,0,EQ,15,OK
+iscas89-s344,zero,yosys abc9 -dff,0.238,0,EQ,15,OK
+iscas89-s344,rand1,yosys abc -dff,0.103,0,EQ,15,OK
+iscas89-s344,rand1,yosys abc -dff -D 1,0.089,0,EQ,15,OK
+iscas89-s344,rand1,yosys abc9 -dff,0.246,0,EQ,15,OK
+iscas89-s344,rand2,yosys abc -dff,0.094,0,EQ,15,OK
+iscas89-s344,rand2,yosys abc -dff -D 1,0.089,0,EQ,15,OK
+iscas89-s344,rand2,yosys abc9 -dff,0.248,0,EQ,15,OK
+iscas89-s344,rand3,yosys abc -dff,0.097,0,EQ,15,OK
+iscas89-s344,rand3,yosys abc -dff -D 1,0.098,0,EQ,15,OK
+iscas89-s344,rand3,yosys abc9 -dff,0.235,0,EQ,15,OK
+iscas89-s344,rand4,yosys abc -dff,0.083,0,EQ,15,OK
+iscas89-s344,rand4,yosys abc -dff -D 1,0.084,0,EQ,15,OK
+iscas89-s344,rand4,yosys abc9 -dff,0.222,0,EQ,15,OK
+iscas89-s344,rand5,yosys abc -dff,0.081,0,EQ,15,OK
+iscas89-s344,rand5,yosys abc -dff -D 1,0.106,0,EQ,15,OK
+iscas89-s344,rand5,yosys abc9 -dff,0.225,0,EQ,15,OK
+iscas89-s344,rand6,yosys abc -dff,0.09,0,EQ,15,OK
+iscas89-s344,rand6,yosys abc -dff -D 1,0.109,0,EQ,15,OK
+iscas89-s344,rand6,yosys abc9 -dff,0.142,0,EQ,15,OK
+iscas89-s344,rand7,yosys abc -dff,0.106,0,EQ,15,OK
+iscas89-s344,rand7,yosys abc -dff -D 1,0.111,0,EQ,15,OK
+iscas89-s344,rand7,yosys abc9 -dff,0.151,0,EQ,15,OK
+iscas89-s344,rand8,yosys abc -dff,0.127,0,EQ,15,OK
+iscas89-s344,rand8,yosys abc -dff -D 1,0.126,0,EQ,15,OK
+iscas89-s344,rand8,yosys abc9 -dff,0.162,0,EQ,15,OK
+iscas89-s382,zero,yosys abc -dff,0.111,0,EQ,21,OK
+iscas89-s382,zero,yosys abc -dff -D 1,0.109,0,EQ,21,OK
+iscas89-s382,zero,yosys abc9 -dff,0.131,0,EQ,21,OK
+iscas89-s382,rand1,yosys abc -dff,0.129,0,EQ,21,OK
+iscas89-s382,rand1,yosys abc -dff -D 1,0.128,0,EQ,21,OK
+iscas89-s382,rand1,yosys abc9 -dff,0.17,0,EQ,21,OK
+iscas89-s382,rand2,yosys abc -dff,0.131,0,EQ,21,OK
+iscas89-s382,rand2,yosys abc -dff -D 1,0.129,0,EQ,21,OK
+iscas89-s382,rand2,yosys abc9 -dff,0.16,0,EQ,21,OK
+iscas89-s382,rand3,yosys abc -dff,0.128,0,EQ,21,OK
+iscas89-s382,rand3,yosys abc -dff -D 1,0.121,0,EQ,21,OK
+iscas89-s382,rand3,yosys abc9 -dff,0.159,0,EQ,21,OK
+iscas89-s382,rand4,yosys abc -dff,0.106,0,EQ,21,OK
+iscas89-s382,rand4,yosys abc -dff -D 1,0.11,0,EQ,21,OK
+iscas89-s382,rand4,yosys abc9 -dff,0.144,0,EQ,21,OK
+iscas89-s382,rand5,yosys abc -dff,0.118,0,EQ,21,OK
+iscas89-s382,rand5,yosys abc -dff -D 1,0.107,0,EQ,21,OK
+iscas89-s382,rand5,yosys abc9 -dff,0.161,0,EQ,21,OK
+iscas89-s382,rand6,yosys abc -dff,0.11,0,EQ,21,OK
+iscas89-s382,rand6,yosys abc -dff -D 1,0.101,0,EQ,21,OK
+iscas89-s382,rand6,yosys abc9 -dff,0.13,0,EQ,21,OK
+iscas89-s382,rand7,yosys abc -dff,0.093,0,EQ,21,OK
+iscas89-s382,rand7,yosys abc -dff -D 1,0.09,0,EQ,21,OK
+iscas89-s382,rand7,yosys abc9 -dff,0.134,0,EQ,21,OK
+iscas89-s382,rand8,yosys abc -dff,0.103,0,EQ,21,OK
+iscas89-s382,rand8,yosys abc -dff -D 1,0.107,0,EQ,21,OK
+iscas89-s382,rand8,yosys abc9 -dff,0.141,0,EQ,21,OK
+iscas89-s386,zero,yosys abc -dff,0.092,0,EQ,6,OK
+iscas89-s386,zero,yosys abc -dff -D 1,0.109,0,EQ,6,OK
+iscas89-s386,zero,yosys abc9 -dff,0.153,0,EQ,6,OK
+iscas89-s386,rand1,yosys abc -dff,0.089,0,EQ,6,OK
+iscas89-s386,rand1,yosys abc -dff -D 1,0.104,0,EQ,6,OK
+iscas89-s386,rand1,yosys abc9 -dff,0.154,0,EQ,6,OK
+iscas89-s386,rand2,yosys abc -dff,0.104,0,EQ,6,OK
+iscas89-s386,rand2,yosys abc -dff -D 1,0.108,0,EQ,6,OK
+iscas89-s386,rand2,yosys abc9 -dff,0.161,0,EQ,6,OK
+iscas89-s386,rand3,yosys abc -dff,0.107,0,EQ,6,OK
+iscas89-s386,rand3,yosys abc -dff -D 1,0.096,0,EQ,6,OK
+iscas89-s386,rand3,yosys abc9 -dff,0.165,0,EQ,6,OK
+iscas89-s386,rand4,yosys abc -dff,0.092,0,EQ,6,OK
+iscas89-s386,rand4,yosys abc -dff -D 1,0.097,0,EQ,6,OK
+iscas89-s386,rand4,yosys abc9 -dff,0.158,0,EQ,6,OK
+iscas89-s386,rand5,yosys abc -dff,0.114,0,EQ,6,OK
+iscas89-s386,rand5,yosys abc -dff -D 1,0.101,0,EQ,6,OK
+iscas89-s386,rand5,yosys abc9 -dff,0.154,0,EQ,6,OK
+iscas89-s386,rand6,yosys abc -dff,0.096,0,EQ,6,OK
+iscas89-s386,rand6,yosys abc -dff -D 1,0.109,0,EQ,6,OK
+iscas89-s386,rand6,yosys abc9 -dff,0.162,0,EQ,6,OK
+iscas89-s386,rand7,yosys abc -dff,0.107,0,EQ,6,OK
+iscas89-s386,rand7,yosys abc -dff -D 1,0.117,0,EQ,6,OK
+iscas89-s386,rand7,yosys abc9 -dff,0.148,0,EQ,6,OK
+iscas89-s386,rand8,yosys abc -dff,0.101,0,EQ,6,OK
+iscas89-s386,rand8,yosys abc -dff -D 1,0.102,0,EQ,6,OK
+iscas89-s386,rand8,yosys abc9 -dff,0.147,0,EQ,6,OK
+iscas89-s400,zero,yosys abc -dff,0.118,0,EQ,21,OK
+iscas89-s400,zero,yosys abc -dff -D 1,0.103,0,EQ,21,OK
+iscas89-s400,zero,yosys abc9 -dff,0.151,0,EQ,21,OK
+iscas89-s400,rand1,yosys abc -dff,0.117,0,EQ,21,OK
+iscas89-s400,rand1,yosys abc -dff -D 1,0.118,0,EQ,21,OK
+iscas89-s400,rand1,yosys abc9 -dff,0.147,0,EQ,21,OK
+iscas89-s400,rand2,yosys abc -dff,0.116,0,EQ,21,OK
+iscas89-s400,rand2,yosys abc -dff -D 1,0.118,0,EQ,21,OK
+iscas89-s400,rand2,yosys abc9 -dff,0.149,0,EQ,21,OK
+iscas89-s400,rand3,yosys abc -dff,0.107,0,EQ,21,OK
+iscas89-s400,rand3,yosys abc -dff -D 1,0.103,0,EQ,21,OK
+iscas89-s400,rand3,yosys abc9 -dff,0.133,0,EQ,21,OK
+iscas89-s400,rand4,yosys abc -dff,0.14,0,EQ,21,OK
+iscas89-s400,rand4,yosys abc -dff -D 1,0.136,0,EQ,21,OK
+iscas89-s400,rand4,yosys abc9 -dff,0.158,0,EQ,21,OK
+iscas89-s400,rand5,yosys abc -dff,0.115,0,EQ,21,OK
+iscas89-s400,rand5,yosys abc -dff -D 1,0.105,0,EQ,21,OK
+iscas89-s400,rand5,yosys abc9 -dff,0.167,0,EQ,21,OK
+iscas89-s400,rand6,yosys abc -dff,0.112,0,EQ,21,OK
+iscas89-s400,rand6,yosys abc -dff -D 1,0.128,0,EQ,21,OK
+iscas89-s400,rand6,yosys abc9 -dff,0.146,0,EQ,21,OK
+iscas89-s400,rand7,yosys abc -dff,0.113,0,EQ,21,OK
+iscas89-s400,rand7,yosys abc -dff -D 1,0.115,0,EQ,21,OK
+iscas89-s400,rand7,yosys abc9 -dff,0.14,0,EQ,21,OK
+iscas89-s400,rand8,yosys abc -dff,0.108,0,EQ,21,OK
+iscas89-s400,rand8,yosys abc -dff -D 1,0.115,0,EQ,21,OK
+iscas89-s400,rand8,yosys abc9 -dff,0.144,0,EQ,21,OK
+iscas89-s420,zero,yosys abc -dff,0.112,0,EQ,16,OK
+iscas89-s420,zero,yosys abc -dff -D 1,0.1,0,EQ,16,OK
+iscas89-s420,zero,yosys abc9 -dff,0.133,0,EQ,16,OK
+iscas89-s420,rand1,yosys abc -dff,0.098,0,EQ,16,OK
+iscas89-s420,rand1,yosys abc -dff -D 1,0.112,0,EQ,16,OK
+iscas89-s420,rand1,yosys abc9 -dff,0.138,0,EQ,16,OK
+iscas89-s420,rand2,yosys abc -dff,0.105,0,EQ,16,OK
+iscas89-s420,rand2,yosys abc -dff -D 1,0.099,0,EQ,16,OK
+iscas89-s420,rand2,yosys abc9 -dff,0.135,0,EQ,16,OK
+iscas89-s420,rand3,yosys abc -dff,0.127,0,EQ,16,OK
+iscas89-s420,rand3,yosys abc -dff -D 1,0.11,0,EQ,16,OK
+iscas89-s420,rand3,yosys abc9 -dff,0.148,0,EQ,16,OK
+iscas89-s420,rand4,yosys abc -dff,0.101,0,EQ,16,OK
+iscas89-s420,rand4,yosys abc -dff -D 1,0.11,0,EQ,16,OK
+iscas89-s420,rand4,yosys abc9 -dff,0.136,0,EQ,16,OK
+iscas89-s420,rand5,yosys abc -dff,0.11,0,EQ,16,OK
+iscas89-s420,rand5,yosys abc -dff -D 1,0.097,0,EQ,16,OK
+iscas89-s420,rand5,yosys abc9 -dff,0.152,0,EQ,16,OK
+iscas89-s420,rand6,yosys abc -dff,0.12,0,EQ,16,OK
+iscas89-s420,rand6,yosys abc -dff -D 1,0.129,0,EQ,16,OK
+iscas89-s420,rand6,yosys abc9 -dff,0.168,0,EQ,16,OK
+iscas89-s420,rand7,yosys abc -dff,0.103,0,EQ,16,OK
+iscas89-s420,rand7,yosys abc -dff -D 1,0.107,0,EQ,16,OK
+iscas89-s420,rand7,yosys abc9 -dff,0.138,0,EQ,16,OK
+iscas89-s420,rand8,yosys abc -dff,0.105,0,EQ,16,OK
+iscas89-s420,rand8,yosys abc -dff -D 1,0.096,0,EQ,16,OK
+iscas89-s420,rand8,yosys abc9 -dff,0.143,0,EQ,16,OK
+iscas89-s444,zero,yosys abc -dff,0.114,0,EQ,21,OK
+iscas89-s444,zero,yosys abc -dff -D 1,0.145,0,EQ,21,OK
+iscas89-s444,zero,yosys abc9 -dff,0.133,0,EQ,21,OK
+iscas89-s444,rand1,yosys abc -dff,0.125,0,EQ,21,OK
+iscas89-s444,rand1,yosys abc -dff -D 1,0.123,0,EQ,21,OK
+iscas89-s444,rand1,yosys abc9 -dff,0.149,0,EQ,21,OK
+iscas89-s444,rand2,yosys abc -dff,0.121,0,EQ,21,OK
+iscas89-s444,rand2,yosys abc -dff -D 1,0.116,0,EQ,21,OK
+iscas89-s444,rand2,yosys abc9 -dff,0.137,0,EQ,21,OK
+iscas89-s444,rand3,yosys abc -dff,0.115,0,EQ,21,OK
+iscas89-s444,rand3,yosys abc -dff -D 1,0.101,0,EQ,21,OK
+iscas89-s444,rand3,yosys abc9 -dff,0.146,0,EQ,21,OK
+iscas89-s444,rand4,yosys abc -dff,0.113,0,EQ,21,OK
+iscas89-s444,rand4,yosys abc -dff -D 1,0.12,0,EQ,21,OK
+iscas89-s444,rand4,yosys abc9 -dff,0.14,0,EQ,21,OK
+iscas89-s444,rand5,yosys abc -dff,0.103,0,EQ,21,OK
+iscas89-s444,rand5,yosys abc -dff -D 1,0.109,0,EQ,21,OK
+iscas89-s444,rand5,yosys abc9 -dff,0.143,0,EQ,21,OK
+iscas89-s444,rand6,yosys abc -dff,0.138,0,EQ,21,OK
+iscas89-s444,rand6,yosys abc -dff -D 1,0.128,0,EQ,21,OK
+iscas89-s444,rand6,yosys abc9 -dff,0.139,0,EQ,21,OK
+iscas89-s444,rand7,yosys abc -dff,0.118,0,EQ,21,OK
+iscas89-s444,rand7,yosys abc -dff -D 1,0.104,0,EQ,21,OK
+iscas89-s444,rand7,yosys abc9 -dff,0.135,0,EQ,21,OK
+iscas89-s444,rand8,yosys abc -dff,0.104,0,EQ,21,OK
+iscas89-s444,rand8,yosys abc -dff -D 1,0.106,0,EQ,21,OK
+iscas89-s444,rand8,yosys abc9 -dff,0.142,0,EQ,21,OK
+iscas89-s510,zero,yosys abc -dff,0.124,0,EQ,6,OK
+iscas89-s510,zero,yosys abc -dff -D 1,0.104,0,EQ,6,OK
+iscas89-s510,zero,yosys abc9 -dff,0.186,0,EQ,6,OK
+iscas89-s510,rand1,yosys abc -dff,0.115,0,EQ,6,OK
+iscas89-s510,rand1,yosys abc -dff -D 1,0.113,0,EQ,6,OK
+iscas89-s510,rand1,yosys abc9 -dff,0.175,0,EQ,6,OK
+iscas89-s510,rand2,yosys abc -dff,0.107,0,EQ,6,OK
+iscas89-s510,rand2,yosys abc -dff -D 1,0.109,0,EQ,6,OK
+iscas89-s510,rand2,yosys abc9 -dff,0.178,0,EQ,6,OK
+iscas89-s510,rand3,yosys abc -dff,0.116,0,EQ,6,OK
+iscas89-s510,rand3,yosys abc -dff -D 1,0.134,0,EQ,6,OK
+iscas89-s510,rand3,yosys abc9 -dff,0.175,0,EQ,6,OK
+iscas89-s510,rand4,yosys abc -dff,0.097,0,EQ,6,OK
+iscas89-s510,rand4,yosys abc -dff -D 1,0.107,0,EQ,6,OK
+iscas89-s510,rand4,yosys abc9 -dff,0.196,0,EQ,6,OK
+iscas89-s510,rand5,yosys abc -dff,0.116,0,EQ,6,OK
+iscas89-s510,rand5,yosys abc -dff -D 1,0.103,0,EQ,6,OK
+iscas89-s510,rand5,yosys abc9 -dff,0.184,0,EQ,6,OK
+iscas89-s510,rand6,yosys abc -dff,0.112,0,EQ,6,OK
+iscas89-s510,rand6,yosys abc -dff -D 1,0.113,0,EQ,6,OK
+iscas89-s510,rand6,yosys abc9 -dff,0.207,0,EQ,6,OK
+iscas89-s510,rand7,yosys abc -dff,0.114,0,EQ,6,OK
+iscas89-s510,rand7,yosys abc -dff -D 1,0.109,0,EQ,6,OK
+iscas89-s510,rand7,yosys abc9 -dff,0.17,0,EQ,6,OK
+iscas89-s510,rand8,yosys abc -dff,0.114,0,EQ,6,OK
+iscas89-s510,rand8,yosys abc -dff -D 1,0.122,0,EQ,6,OK
+iscas89-s510,rand8,yosys abc9 -dff,0.205,0,EQ,6,OK
+iscas89-s526,zero,yosys abc -dff,0.122,0,EQ,21,OK
+iscas89-s526,zero,yosys abc -dff -D 1,0.1,0,EQ,21,OK
+iscas89-s526,zero,yosys abc9 -dff,0.174,0,EQ,21,OK
+iscas89-s526,rand1,yosys abc -dff,0.12,0,EQ,21,OK
+iscas89-s526,rand1,yosys abc -dff -D 1,0.117,0,EQ,21,OK
+iscas89-s526,rand1,yosys abc9 -dff,0.149,0,EQ,21,OK
+iscas89-s526,rand2,yosys abc -dff,0.11,0,EQ,21,OK
+iscas89-s526,rand2,yosys abc -dff -D 1,0.111,0,EQ,21,OK
+iscas89-s526,rand2,yosys abc9 -dff,0.137,0,EQ,21,OK
+iscas89-s526,rand3,yosys abc -dff,0.106,0,EQ,21,OK
+iscas89-s526,rand3,yosys abc -dff -D 1,0.122,0,EQ,21,OK
+iscas89-s526,rand3,yosys abc9 -dff,0.149,0,EQ,21,OK
+iscas89-s526,rand4,yosys abc -dff,0.112,0,EQ,21,OK
+iscas89-s526,rand4,yosys abc -dff -D 1,0.101,0,EQ,21,OK
+iscas89-s526,rand4,yosys abc9 -dff,0.155,0,EQ,21,OK
+iscas89-s526,rand5,yosys abc -dff,0.109,0,EQ,21,OK
+iscas89-s526,rand5,yosys abc -dff -D 1,0.104,0,EQ,21,OK
+iscas89-s526,rand5,yosys abc9 -dff,0.137,0,EQ,21,OK
+iscas89-s526,rand6,yosys abc -dff,0.11,0,EQ,21,OK
+iscas89-s526,rand6,yosys abc -dff -D 1,0.11,0,EQ,21,OK
+iscas89-s526,rand6,yosys abc9 -dff,0.145,0,EQ,21,OK
+iscas89-s526,rand7,yosys abc -dff,0.111,0,EQ,21,OK
+iscas89-s526,rand7,yosys abc -dff -D 1,0.115,0,EQ,21,OK
+iscas89-s526,rand7,yosys abc9 -dff,0.145,0,EQ,21,OK
+iscas89-s526,rand8,yosys abc -dff,0.115,0,EQ,21,OK
+iscas89-s526,rand8,yosys abc -dff -D 1,0.127,0,EQ,21,OK
+iscas89-s526,rand8,yosys abc9 -dff,0.134,0,EQ,21,OK
+iscas89-s641,zero,yosys abc -dff,0.114,0,EQ,19,OK
+iscas89-s641,zero,yosys abc -dff -D 1,0.108,0,EQ,19,OK
+iscas89-s641,zero,yosys abc9 -dff,0.147,0,EQ,19,OK
+iscas89-s641,rand1,yosys abc -dff,0.118,0,EQ,19,OK
+iscas89-s641,rand1,yosys abc -dff -D 1,0.111,0,EQ,19,OK
+iscas89-s641,rand1,yosys abc9 -dff,0.15,0,EQ,19,OK
+iscas89-s641,rand2,yosys abc -dff,0.12,0,EQ,19,OK
+iscas89-s641,rand2,yosys abc -dff -D 1,0.111,0,EQ,19,OK
+iscas89-s641,rand2,yosys abc9 -dff,0.138,0,EQ,19,OK
+iscas89-s641,rand3,yosys abc -dff,0.105,0,EQ,19,OK
+iscas89-s641,rand3,yosys abc -dff -D 1,0.102,0,EQ,19,OK
+iscas89-s641,rand3,yosys abc9 -dff,0.147,0,EQ,19,OK
+iscas89-s641,rand4,yosys abc -dff,0.102,0,EQ,19,OK
+iscas89-s641,rand4,yosys abc -dff -D 1,0.102,0,EQ,19,OK
+iscas89-s641,rand4,yosys abc9 -dff,0.152,0,EQ,19,OK
+iscas89-s641,rand5,yosys abc -dff,0.091,0,EQ,19,OK
+iscas89-s641,rand5,yosys abc -dff -D 1,0.107,0,EQ,19,OK
+iscas89-s641,rand5,yosys abc9 -dff,0.14,0,EQ,19,OK
+iscas89-s641,rand6,yosys abc -dff,0.122,0,EQ,19,OK
+iscas89-s641,rand6,yosys abc -dff -D 1,0.1,0,EQ,19,OK
+iscas89-s641,rand6,yosys abc9 -dff,0.151,0,EQ,19,OK
+iscas89-s641,rand7,yosys abc -dff,0.097,0,EQ,19,OK
+iscas89-s641,rand7,yosys abc -dff -D 1,0.105,0,EQ,19,OK
+iscas89-s641,rand7,yosys abc9 -dff,0.152,0,EQ,19,OK
+iscas89-s641,rand8,yosys abc -dff,0.099,0,EQ,19,OK
+iscas89-s641,rand8,yosys abc -dff -D 1,0.097,0,EQ,19,OK
+iscas89-s641,rand8,yosys abc9 -dff,0.147,0,EQ,19,OK
+iscas89-s713,zero,yosys abc -dff,0.127,0,EQ,19,OK
+iscas89-s713,zero,yosys abc -dff -D 1,0.127,0,EQ,19,OK
+iscas89-s713,zero,yosys abc9 -dff,0.17,0,EQ,19,OK
+iscas89-s713,rand1,yosys abc -dff,0.142,0,EQ,19,OK
+iscas89-s713,rand1,yosys abc -dff -D 1,0.129,0,EQ,19,OK
+iscas89-s713,rand1,yosys abc9 -dff,0.146,0,EQ,19,OK
+iscas89-s713,rand2,yosys abc -dff,0.119,0,EQ,19,OK
+iscas89-s713,rand2,yosys abc -dff -D 1,0.118,0,EQ,19,OK
+iscas89-s713,rand2,yosys abc9 -dff,0.133,0,EQ,19,OK
+iscas89-s713,rand3,yosys abc -dff,0.123,0,EQ,19,OK
+iscas89-s713,rand3,yosys abc -dff -D 1,0.123,0,EQ,19,OK
+iscas89-s713,rand3,yosys abc9 -dff,0.145,0,EQ,19,OK
+iscas89-s713,rand4,yosys abc -dff,0.128,0,EQ,19,OK
+iscas89-s713,rand4,yosys abc -dff -D 1,0.119,0,EQ,19,OK
+iscas89-s713,rand4,yosys abc9 -dff,0.134,0,EQ,19,OK
+iscas89-s713,rand5,yosys abc -dff,0.136,0,EQ,19,OK
+iscas89-s713,rand5,yosys abc -dff -D 1,0.124,0,EQ,19,OK
+iscas89-s713,rand5,yosys abc9 -dff,0.148,0,EQ,19,OK
+iscas89-s713,rand6,yosys abc -dff,0.117,0,EQ,19,OK
+iscas89-s713,rand6,yosys abc -dff -D 1,0.114,0,EQ,19,OK
+iscas89-s713,rand6,yosys abc9 -dff,0.157,0,EQ,19,OK
+iscas89-s713,rand7,yosys abc -dff,0.134,0,EQ,19,OK
+iscas89-s713,rand7,yosys abc -dff -D 1,0.11,0,EQ,19,OK
+iscas89-s713,rand7,yosys abc9 -dff,0.148,0,EQ,19,OK
+iscas89-s713,rand8,yosys abc -dff,0.12,0,EQ,19,OK
+iscas89-s713,rand8,yosys abc -dff -D 1,0.124,0,EQ,19,OK
+iscas89-s713,rand8,yosys abc9 -dff,0.139,0,EQ,19,OK
+iscas89-s820,zero,yosys abc -dff,0.134,0,EQ,5,OK
+iscas89-s820,zero,yosys abc -dff -D 1,0.126,0,EQ,5,OK
+iscas89-s820,zero,yosys abc9 -dff,0.212,0,EQ,5,OK
+iscas89-s820,rand1,yosys abc -dff,0.123,0,EQ,5,OK
+iscas89-s820,rand1,yosys abc -dff -D 1,0.142,0,EQ,5,OK
+iscas89-s820,rand1,yosys abc9 -dff,0.195,0,EQ,5,OK
+iscas89-s820,rand2,yosys abc -dff,0.138,0,EQ,5,OK
+iscas89-s820,rand2,yosys abc -dff -D 1,0.142,0,EQ,5,OK
+iscas89-s820,rand2,yosys abc9 -dff,0.183,0,EQ,5,OK
+iscas89-s820,rand3,yosys abc -dff,0.136,0,EQ,5,OK
+iscas89-s820,rand3,yosys abc -dff -D 1,0.125,0,EQ,5,OK
+iscas89-s820,rand3,yosys abc9 -dff,0.186,0,EQ,5,OK
+iscas89-s820,rand4,yosys abc -dff,0.125,0,EQ,5,OK
+iscas89-s820,rand4,yosys abc -dff -D 1,0.12,0,EQ,5,OK
+iscas89-s820,rand4,yosys abc9 -dff,0.196,0,EQ,5,OK
+iscas89-s820,rand5,yosys abc -dff,0.122,0,EQ,5,OK
+iscas89-s820,rand5,yosys abc -dff -D 1,0.131,0,EQ,5,OK
+iscas89-s820,rand5,yosys abc9 -dff,0.188,0,EQ,5,OK
+iscas89-s820,rand6,yosys abc -dff,0.132,0,EQ,5,OK
+iscas89-s820,rand6,yosys abc -dff -D 1,0.131,0,EQ,5,OK
+iscas89-s820,rand6,yosys abc9 -dff,0.202,0,EQ,5,OK
+iscas89-s820,rand7,yosys abc -dff,0.135,0,EQ,5,OK
+iscas89-s820,rand7,yosys abc -dff -D 1,0.123,0,EQ,5,OK
+iscas89-s820,rand7,yosys abc9 -dff,0.198,0,EQ,5,OK
+iscas89-s820,rand8,yosys abc -dff,0.124,0,EQ,5,OK
+iscas89-s820,rand8,yosys abc -dff -D 1,0.13,0,EQ,5,OK
+iscas89-s820,rand8,yosys abc9 -dff,0.189,0,EQ,5,OK
+iscas89-s838,zero,yosys abc -dff,0.147,0,EQ,32,OK
+iscas89-s838,zero,yosys abc -dff -D 1,0.141,0,EQ,32,OK
+iscas89-s838,zero,yosys abc9 -dff,0.159,0,EQ,32,OK
+iscas89-s838,rand1,yosys abc -dff,0.137,0,EQ,32,OK
+iscas89-s838,rand1,yosys abc -dff -D 1,0.129,0,EQ,32,OK
+iscas89-s838,rand1,yosys abc9 -dff,0.179,0,EQ,32,OK
+iscas89-s838,rand2,yosys abc -dff,0.145,0,EQ,32,OK
+iscas89-s838,rand2,yosys abc -dff -D 1,0.125,0,EQ,32,OK
+iscas89-s838,rand2,yosys abc9 -dff,0.189,0,EQ,32,OK
+iscas89-s838,rand3,yosys abc -dff,0.135,0,EQ,32,OK
+iscas89-s838,rand3,yosys abc -dff -D 1,0.145,0,EQ,32,OK
+iscas89-s838,rand3,yosys abc9 -dff,0.176,0,EQ,32,OK
+iscas89-s838,rand4,yosys abc -dff,0.132,0,EQ,32,OK
+iscas89-s838,rand4,yosys abc -dff -D 1,0.145,0,EQ,32,OK
+iscas89-s838,rand4,yosys abc9 -dff,0.182,0,EQ,32,OK
+iscas89-s838,rand5,yosys abc -dff,0.121,0,EQ,32,OK
+iscas89-s838,rand5,yosys abc -dff -D 1,0.145,0,EQ,32,OK
+iscas89-s838,rand5,yosys abc9 -dff,0.19,0,EQ,32,OK
+iscas89-s838,rand6,yosys abc -dff,0.142,0,EQ,32,OK
+iscas89-s838,rand6,yosys abc -dff -D 1,0.137,0,EQ,32,OK
+iscas89-s838,rand6,yosys abc9 -dff,0.175,0,EQ,32,OK
+iscas89-s838,rand7,yosys abc -dff,0.142,0,EQ,32,OK
+iscas89-s838,rand7,yosys abc -dff -D 1,0.133,0,EQ,32,OK
+iscas89-s838,rand7,yosys abc9 -dff,0.181,0,EQ,32,OK
+iscas89-s838,rand8,yosys abc -dff,0.135,0,EQ,32,OK
+iscas89-s838,rand8,yosys abc -dff -D 1,0.133,0,EQ,32,OK
+iscas89-s838,rand8,yosys abc9 -dff,0.175,0,EQ,32,OK
+iscas89-s953,zero,yosys abc -dff,0.165,0,EQ,29,OK
+iscas89-s953,zero,yosys abc -dff -D 1,0.155,0,EQ,29,OK
+iscas89-s953,zero,yosys abc9 -dff,0.242,0,EQ,29,OK
+iscas89-s953,rand1,yosys abc -dff,0.151,0,EQ,29,OK
+iscas89-s953,rand1,yosys abc -dff -D 1,0.16,0,EQ,29,OK
+iscas89-s953,rand1,yosys abc9 -dff,0.261,0,EQ,29,OK
+iscas89-s953,rand2,yosys abc -dff,0.152,0,EQ,29,OK
+iscas89-s953,rand2,yosys abc -dff -D 1,0.156,0,EQ,29,OK
+iscas89-s953,rand2,yosys abc9 -dff,0.242,0,EQ,29,OK
+iscas89-s953,rand3,yosys abc -dff,0.162,0,EQ,29,OK
+iscas89-s953,rand3,yosys abc -dff -D 1,0.157,0,EQ,29,OK
+iscas89-s953,rand3,yosys abc9 -dff,0.241,0,EQ,29,OK
+iscas89-s953,rand4,yosys abc -dff,0.168,0,EQ,29,OK
+iscas89-s953,rand4,yosys abc -dff -D 1,0.152,0,EQ,29,OK
+iscas89-s953,rand4,yosys abc9 -dff,0.276,0,EQ,29,OK
+iscas89-s953,rand5,yosys abc -dff,0.152,0,EQ,29,OK
+iscas89-s953,rand5,yosys abc -dff -D 1,0.168,0,EQ,29,OK
+iscas89-s953,rand5,yosys abc9 -dff,0.27,0,EQ,29,OK
+iscas89-s953,rand6,yosys abc -dff,0.156,0,EQ,29,OK
+iscas89-s953,rand6,yosys abc -dff -D 1,0.161,0,EQ,29,OK
+iscas89-s953,rand6,yosys abc9 -dff,0.271,0,EQ,29,OK
+iscas89-s953,rand7,yosys abc -dff,0.164,0,EQ,29,OK
+iscas89-s953,rand7,yosys abc -dff -D 1,0.161,0,EQ,29,OK
+iscas89-s953,rand7,yosys abc9 -dff,0.232,0,EQ,29,OK
+iscas89-s953,rand8,yosys abc -dff,0.155,0,EQ,29,OK
+iscas89-s953,rand8,yosys abc -dff -D 1,0.157,0,EQ,29,OK
+iscas89-s953,rand8,yosys abc9 -dff,0.243,0,EQ,29,OK
+iscas89-s1196,zero,yosys abc -dff,0.184,0,EQ,18,OK
+iscas89-s1196,zero,yosys abc -dff -D 1,0.186,0,EQ,18,OK
+iscas89-s1196,zero,yosys abc9 -dff,0.239,0,EQ,18,OK
+iscas89-s1196,rand1,yosys abc -dff,0.19,0,EQ,18,OK
+iscas89-s1196,rand1,yosys abc -dff -D 1,0.211,0,EQ,18,OK
+iscas89-s1196,rand1,yosys abc9 -dff,0.258,0,EQ,18,OK
+iscas89-s1196,rand2,yosys abc -dff,0.191,0,EQ,18,OK
+iscas89-s1196,rand2,yosys abc -dff -D 1,0.195,0,EQ,18,OK
+iscas89-s1196,rand2,yosys abc9 -dff,0.253,0,EQ,18,OK
+iscas89-s1196,rand3,yosys abc -dff,0.177,0,EQ,18,OK
+iscas89-s1196,rand3,yosys abc -dff -D 1,0.193,0,EQ,18,OK
+iscas89-s1196,rand3,yosys abc9 -dff,0.258,0,EQ,18,OK
+iscas89-s1196,rand4,yosys abc -dff,0.183,0,EQ,18,OK
+iscas89-s1196,rand4,yosys abc -dff -D 1,0.188,0,EQ,18,OK
+iscas89-s1196,rand4,yosys abc9 -dff,0.291,0,EQ,18,OK
+iscas89-s1196,rand5,yosys abc -dff,0.187,0,EQ,18,OK
+iscas89-s1196,rand5,yosys abc -dff -D 1,0.186,0,EQ,18,OK
+iscas89-s1196,rand5,yosys abc9 -dff,0.278,0,EQ,18,OK
+iscas89-s1196,rand6,yosys abc -dff,0.19,0,EQ,18,OK
+iscas89-s1196,rand6,yosys abc -dff -D 1,0.196,0,EQ,18,OK
+iscas89-s1196,rand6,yosys abc9 -dff,0.261,0,EQ,18,OK
+iscas89-s1196,rand7,yosys abc -dff,0.189,0,EQ,18,OK
+iscas89-s1196,rand7,yosys abc -dff -D 1,0.178,0,EQ,18,OK
+iscas89-s1196,rand7,yosys abc9 -dff,0.237,0,EQ,18,OK
+iscas89-s1196,rand8,yosys abc -dff,0.192,0,EQ,18,OK
+iscas89-s1196,rand8,yosys abc -dff -D 1,0.195,0,EQ,18,OK
+iscas89-s1196,rand8,yosys abc9 -dff,0.254,0,EQ,18,OK
+iscas89-s1423,zero,yosys abc -dff,0.197,0,EQ,74,OK
+iscas89-s1423,zero,yosys abc -dff -D 1,0.168,0,EQ,74,OK
+iscas89-s1423,zero,yosys abc9 -dff,0.241,0,EQ,74,OK
+iscas89-s1423,rand1,yosys abc -dff,0.161,0,EQ,74,OK
+iscas89-s1423,rand1,yosys abc -dff -D 1,0.164,0,EQ,74,OK
+iscas89-s1423,rand1,yosys abc9 -dff,0.254,0,EQ,74,OK
+iscas89-s1423,rand2,yosys abc -dff,0.2,0,EQ,74,OK
+iscas89-s1423,rand2,yosys abc -dff -D 1,0.175,0,EQ,74,OK
+iscas89-s1423,rand2,yosys abc9 -dff,0.269,0,EQ,74,OK
+iscas89-s1423,rand3,yosys abc -dff,0.185,0,EQ,74,OK
+iscas89-s1423,rand3,yosys abc -dff -D 1,0.203,0,EQ,74,OK
+iscas89-s1423,rand3,yosys abc9 -dff,0.255,0,EQ,74,OK
+iscas89-s1423,rand4,yosys abc -dff,0.178,0,EQ,74,OK
+iscas89-s1423,rand4,yosys abc -dff -D 1,0.192,0,EQ,74,OK
+iscas89-s1423,rand4,yosys abc9 -dff,0.257,0,EQ,74,OK
+iscas89-s1423,rand5,yosys abc -dff,0.171,0,EQ,74,OK
+iscas89-s1423,rand5,yosys abc -dff -D 1,0.176,0,EQ,74,OK
+iscas89-s1423,rand5,yosys abc9 -dff,0.263,0,EQ,74,OK
+iscas89-s1423,rand6,yosys abc -dff,0.171,0,EQ,74,OK
+iscas89-s1423,rand6,yosys abc -dff -D 1,0.177,0,EQ,74,OK
+iscas89-s1423,rand6,yosys abc9 -dff,0.27,0,EQ,74,OK
+iscas89-s1423,rand7,yosys abc -dff,0.166,0,EQ,74,OK
+iscas89-s1423,rand7,yosys abc -dff -D 1,0.17,0,EQ,74,OK
+iscas89-s1423,rand7,yosys abc9 -dff,0.247,0,EQ,74,OK
+iscas89-s1423,rand8,yosys abc -dff,0.171,0,EQ,74,OK
+iscas89-s1423,rand8,yosys abc -dff -D 1,0.166,0,EQ,74,OK
+iscas89-s1423,rand8,yosys abc9 -dff,0.259,0,EQ,74,OK
+iscas89-s1488,zero,yosys abc -dff,0.184,0,EQ,6,OK
+iscas89-s1488,zero,yosys abc -dff -D 1,0.196,0,EQ,6,OK
+iscas89-s1488,zero,yosys abc9 -dff,0.337,0,EQ,6,OK
+iscas89-s1488,rand1,yosys abc -dff,0.169,0,EQ,6,OK
+iscas89-s1488,rand1,yosys abc -dff -D 1,0.166,0,EQ,6,OK
+iscas89-s1488,rand1,yosys abc9 -dff,0.323,0,EQ,6,OK
+iscas89-s1488,rand2,yosys abc -dff,0.185,0,EQ,6,OK
+iscas89-s1488,rand2,yosys abc -dff -D 1,0.191,0,EQ,6,OK
+iscas89-s1488,rand2,yosys abc9 -dff,0.342,0,EQ,6,OK
+iscas89-s1488,rand3,yosys abc -dff,0.172,0,EQ,6,OK
+iscas89-s1488,rand3,yosys abc -dff -D 1,0.175,0,EQ,6,OK
+iscas89-s1488,rand3,yosys abc9 -dff,0.377,0,EQ,6,OK
+iscas89-s1488,rand4,yosys abc -dff,0.169,0,EQ,6,OK
+iscas89-s1488,rand4,yosys abc -dff -D 1,0.167,0,EQ,6,OK
+iscas89-s1488,rand4,yosys abc9 -dff,0.329,0,EQ,6,OK
+iscas89-s1488,rand5,yosys abc -dff,0.172,0,EQ,6,OK
+iscas89-s1488,rand5,yosys abc -dff -D 1,0.169,0,EQ,6,OK
+iscas89-s1488,rand5,yosys abc9 -dff,0.324,0,EQ,6,OK
+iscas89-s1488,rand6,yosys abc -dff,0.168,0,EQ,6,OK
+iscas89-s1488,rand6,yosys abc -dff -D 1,0.18,0,EQ,6,OK
+iscas89-s1488,rand6,yosys abc9 -dff,0.347,0,EQ,6,OK
+iscas89-s1488,rand7,yosys abc -dff,0.175,0,EQ,6,OK
+iscas89-s1488,rand7,yosys abc -dff -D 1,0.165,0,EQ,6,OK
+iscas89-s1488,rand7,yosys abc9 -dff,0.337,0,EQ,6,OK
+iscas89-s1488,rand8,yosys abc -dff,0.177,0,EQ,6,OK
+iscas89-s1488,rand8,yosys abc -dff -D 1,0.161,0,EQ,6,OK
+iscas89-s1488,rand8,yosys abc9 -dff,0.338,0,EQ,6,OK
+iscas89-s5378,zero,yosys abc -dff,0.298,0,EQ,179,OK
+iscas89-s5378,zero,yosys abc -dff -D 1,0.293,0,EQ,179,OK
+iscas89-s5378,zero,yosys abc9 -dff,0.523,0,EQ,179,OK
+iscas89-s5378,rand1,yosys abc -dff,0.29,0,EQ,179,OK
+iscas89-s5378,rand1,yosys abc -dff -D 1,0.288,0,EQ,179,OK
+iscas89-s5378,rand1,yosys abc9 -dff,0.568,0,EQ,179,OK
+iscas89-s5378,rand2,yosys abc -dff,0.285,0,EQ,179,OK
+iscas89-s5378,rand2,yosys abc -dff -D 1,0.28,0,EQ,179,OK
+iscas89-s5378,rand2,yosys abc9 -dff,0.528,0,EQ,179,OK
+iscas89-s5378,rand3,yosys abc -dff,0.269,0,EQ,179,OK
+iscas89-s5378,rand3,yosys abc -dff -D 1,0.265,0,EQ,179,OK
+iscas89-s5378,rand3,yosys abc9 -dff,0.554,0,EQ,179,OK
+iscas89-s5378,rand4,yosys abc -dff,0.288,0,EQ,179,OK
+iscas89-s5378,rand4,yosys abc -dff -D 1,0.273,0,EQ,179,OK
+iscas89-s5378,rand4,yosys abc9 -dff,0.568,0,EQ,179,OK
+iscas89-s5378,rand5,yosys abc -dff,0.265,0,EQ,179,OK
+iscas89-s5378,rand5,yosys abc -dff -D 1,0.275,0,EQ,179,OK
+iscas89-s5378,rand5,yosys abc9 -dff,0.551,0,EQ,179,OK
+iscas89-s5378,rand6,yosys abc -dff,0.278,0,EQ,179,OK
+iscas89-s5378,rand6,yosys abc -dff -D 1,0.315,0,EQ,179,OK
+iscas89-s5378,rand6,yosys abc9 -dff,0.507,0,EQ,179,OK
+iscas89-s5378,rand7,yosys abc -dff,0.295,0,EQ,179,OK
+iscas89-s5378,rand7,yosys abc -dff -D 1,0.28,0,EQ,179,OK
+iscas89-s5378,rand7,yosys abc9 -dff,0.52,0,EQ,179,OK
+iscas89-s5378,rand8,yosys abc -dff,0.295,0,EQ,179,OK
+iscas89-s5378,rand8,yosys abc -dff -D 1,0.329,0,EQ,179,OK
+iscas89-s5378,rand8,yosys abc9 -dff,0.53,0,EQ,179,OK
+iscas89-s9234,zero,yosys abc -dff,0.31,0,EQ,145,OK
+iscas89-s9234,zero,yosys abc -dff -D 1,0.265,0,EQ,145,OK
+iscas89-s9234,zero,yosys abc9 -dff,0.506,0,EQ,145,OK
+iscas89-s9234,rand1,yosys abc -dff,0.297,0,EQ,145,OK
+iscas89-s9234,rand1,yosys abc -dff -D 1,0.289,0,EQ,145,OK
+iscas89-s9234,rand1,yosys abc9 -dff,0.545,0,EQ,145,OK
+iscas89-s9234,rand2,yosys abc -dff,0.294,0,EQ,145,OK
+iscas89-s9234,rand2,yosys abc -dff -D 1,0.268,0,EQ,145,OK
+iscas89-s9234,rand2,yosys abc9 -dff,0.478,0,EQ,145,OK
+iscas89-s9234,rand3,yosys abc -dff,0.284,0,EQ,145,OK
+iscas89-s9234,rand3,yosys abc -dff -D 1,0.302,0,EQ,145,OK
+iscas89-s9234,rand3,yosys abc9 -dff,0.519,0,EQ,145,OK
+iscas89-s9234,rand4,yosys abc -dff,0.279,0,EQ,145,OK
+iscas89-s9234,rand4,yosys abc -dff -D 1,0.268,0,EQ,145,OK
+iscas89-s9234,rand4,yosys abc9 -dff,0.547,0,EQ,145,OK
+iscas89-s9234,rand5,yosys abc -dff,0.304,0,EQ,145,OK
+iscas89-s9234,rand5,yosys abc -dff -D 1,0.308,0,EQ,145,OK
+iscas89-s9234,rand5,yosys abc9 -dff,0.506,0,EQ,145,OK
+iscas89-s9234,rand6,yosys abc -dff,0.282,0,EQ,145,OK
+iscas89-s9234,rand6,yosys abc -dff -D 1,0.293,0,EQ,145,OK
+iscas89-s9234,rand6,yosys abc9 -dff,0.506,0,EQ,145,OK
+iscas89-s9234,rand7,yosys abc -dff,0.303,0,EQ,145,OK
+iscas89-s9234,rand7,yosys abc -dff -D 1,0.295,0,EQ,145,OK
+iscas89-s9234,rand7,yosys abc9 -dff,0.533,0,EQ,145,OK
+iscas89-s9234,rand8,yosys abc -dff,0.295,0,EQ,145,OK
+iscas89-s9234,rand8,yosys abc -dff -D 1,0.289,0,EQ,145,OK
+iscas89-s9234,rand8,yosys abc9 -dff,0.492,0,UNDECIDED,145,OK
+iscas89-s13207,zero,yosys abc -dff,0.617,0,EQ,626,OK
+iscas89-s13207,zero,yosys abc -dff -D 1,0.635,0,EQ,626,OK
+iscas89-s13207,zero,yosys abc9 -dff,1.244,0,EQ,626,OK
+iscas89-s13207,rand1,yosys abc -dff,0.684,0,UNDECIDED,626,OK
+iscas89-s13207,rand1,yosys abc -dff -D 1,0.67,0,UNDECIDED,626,OK
+iscas89-s13207,rand1,yosys abc9 -dff,1.258,0,EQ,626,OK
+iscas89-s13207,rand2,yosys abc -dff,0.628,0,UNDECIDED,626,OK
+iscas89-s13207,rand2,yosys abc -dff -D 1,0.67,0,UNDECIDED,626,OK
+iscas89-s13207,rand2,yosys abc9 -dff,1.19,0,UNDECIDED,626,OK
+iscas89-s13207,rand3,yosys abc -dff,0.7,0,UNDECIDED,626,OK
+iscas89-s13207,rand3,yosys abc -dff -D 1,0.644,0,UNDECIDED,626,OK
+iscas89-s13207,rand3,yosys abc9 -dff,1.176,0,TIMEOUT,626,OK
+iscas89-s13207,rand4,yosys abc -dff,0.613,0,UNDECIDED,626,OK
+iscas89-s13207,rand4,yosys abc -dff -D 1,0.623,0,UNDECIDED,626,OK
+iscas89-s13207,rand4,yosys abc9 -dff,1.256,0,EQ,626,OK
+iscas89-s13207,rand5,yosys abc -dff,0.641,0,UNDECIDED,626,OK
+iscas89-s13207,rand5,yosys abc -dff -D 1,0.684,0,UNDECIDED,626,OK
+iscas89-s13207,rand5,yosys abc9 -dff,1.344,0,UNDECIDED,626,OK
+iscas89-s13207,rand6,yosys abc -dff,0.62,0,EQ,626,OK
+iscas89-s13207,rand6,yosys abc -dff -D 1,0.648,0,EQ,626,OK
+iscas89-s13207,rand6,yosys abc9 -dff,1.297,0,EQ,626,OK
+iscas89-s13207,rand7,yosys abc -dff,0.623,0,UNDECIDED,626,OK
+iscas89-s13207,rand7,yosys abc -dff -D 1,0.708,0,UNDECIDED,626,OK
+iscas89-s13207,rand7,yosys abc9 -dff,1.302,0,EQ,626,OK
+iscas89-s13207,rand8,yosys abc -dff,0.746,0,UNDECIDED,626,OK
+iscas89-s13207,rand8,yosys abc -dff -D 1,0.676,0,UNDECIDED,626,OK
+iscas89-s13207,rand8,yosys abc9 -dff,1.285,0,UNDECIDED,626,OK
+iscas89-s15850,zero,yosys abc -dff,0.723,0,EQ,516,OK
+iscas89-s15850,zero,yosys abc -dff -D 1,0.705,0,EQ,516,OK
+iscas89-s15850,zero,yosys abc9 -dff,1.502,0,UNDECIDED,516,OK
+iscas89-s15850,rand1,yosys abc -dff,0.812,0,EQ,516,OK
+iscas89-s15850,rand1,yosys abc -dff -D 1,0.738,0,EQ,516,OK
+iscas89-s15850,rand1,yosys abc9 -dff,1.331,0,UNDECIDED,516,OK
+iscas89-s15850,rand2,yosys abc -dff,0.819,0,UNDECIDED,516,OK
+iscas89-s15850,rand2,yosys abc -dff -D 1,0.822,0,UNDECIDED,516,OK
+iscas89-s15850,rand2,yosys abc9 -dff,1.643,0,UNDECIDED,516,OK
+iscas89-s15850,rand3,yosys abc -dff,0.819,0,EQ,516,OK
+iscas89-s15850,rand3,yosys abc -dff -D 1,0.723,0,EQ,516,OK
+iscas89-s15850,rand3,yosys abc9 -dff,1.455,0,EQ,516,OK
+iscas89-s15850,rand4,yosys abc -dff,0.794,0,UNDECIDED,516,OK
+iscas89-s15850,rand4,yosys abc -dff -D 1,0.801,0,UNDECIDED,516,OK
+iscas89-s15850,rand4,yosys abc9 -dff,1.447,0,UNDECIDED,516,OK
+iscas89-s15850,rand5,yosys abc -dff,0.786,0,UNDECIDED,516,OK
+iscas89-s15850,rand5,yosys abc -dff -D 1,0.676,0,UNDECIDED,516,OK
+iscas89-s15850,rand5,yosys abc9 -dff,1.515,0,UNDECIDED,516,OK
+iscas89-s15850,rand6,yosys abc -dff,0.772,0,EQ,516,OK
+iscas89-s15850,rand6,yosys abc -dff -D 1,0.767,0,EQ,516,OK
+iscas89-s15850,rand6,yosys abc9 -dff,1.529,0,EQ,516,OK
+iscas89-s15850,rand7,yosys abc -dff,0.744,0,UNDECIDED,516,OK
+iscas89-s15850,rand7,yosys abc -dff -D 1,0.737,0,UNDECIDED,516,OK
+iscas89-s15850,rand7,yosys abc9 -dff,1.66,0,UNDECIDED,516,OK
+iscas89-s15850,rand8,yosys abc -dff,0.766,0,UNDECIDED,516,OK
+iscas89-s15850,rand8,yosys abc -dff -D 1,0.727,0,UNDECIDED,516,OK
+iscas89-s15850,rand8,yosys abc9 -dff,1.552,0,UNDECIDED,516,OK
+iscas89-s35932,zero,yosys abc -dff,1.615,0,EQ,1728,OK
+iscas89-s35932,zero,yosys abc -dff -D 1,1.462,0,EQ,1728,OK
+iscas89-s35932,zero,yosys abc9 -dff,3.457,0,EQ,1728,OK
+iscas89-s35932,rand1,yosys abc -dff,1.729,0,EQ,1728,OK
+iscas89-s35932,rand1,yosys abc -dff -D 1,1.9,0,EQ,1728,OK
+iscas89-s35932,rand1,yosys abc9 -dff,4.11,0,EQ,1728,OK
+iscas89-s35932,rand2,yosys abc -dff,1.584,0,EQ,1728,OK
+iscas89-s35932,rand2,yosys abc -dff -D 1,1.785,0,EQ,1728,OK
+iscas89-s35932,rand2,yosys abc9 -dff,4.002,0,EQ,1728,OK
+iscas89-s35932,rand3,yosys abc -dff,1.733,0,EQ,1728,OK
+iscas89-s35932,rand3,yosys abc -dff -D 1,1.751,0,EQ,1728,OK
+iscas89-s35932,rand3,yosys abc9 -dff,3.386,0,EQ,1728,OK
+iscas89-s35932,rand4,yosys abc -dff,1.862,0,EQ,1728,OK
+iscas89-s35932,rand4,yosys abc -dff -D 1,1.714,0,EQ,1728,OK
+iscas89-s35932,rand4,yosys abc9 -dff,3.393,0,EQ,1728,OK
+iscas89-s35932,rand5,yosys abc -dff,1.878,0,EQ,1728,OK
+iscas89-s35932,rand5,yosys abc -dff -D 1,1.897,0,EQ,1728,OK
+iscas89-s35932,rand5,yosys abc9 -dff,3.732,0,EQ,1728,OK
+iscas89-s35932,rand6,yosys abc -dff,2.045,0,EQ,1728,OK
+iscas89-s35932,rand6,yosys abc -dff -D 1,1.9,0,EQ,1728,OK
+iscas89-s35932,rand6,yosys abc9 -dff,3.55,0,EQ,1728,OK
+iscas89-s35932,rand7,yosys abc -dff,1.569,0,EQ,1728,OK
+iscas89-s35932,rand7,yosys abc -dff -D 1,1.57,0,EQ,1728,OK
+iscas89-s35932,rand7,yosys abc9 -dff,3.301,0,EQ,1728,OK
+iscas89-s35932,rand8,yosys abc -dff,1.623,0,EQ,1728,OK
+iscas89-s35932,rand8,yosys abc -dff -D 1,1.644,0,EQ,1728,OK
+iscas89-s35932,rand8,yosys abc9 -dff,3.662,0,EQ,1728,OK
+iscas89-s38417,zero,yosys abc -dff,1.778,0,TIMEOUT,1564,OK
+iscas89-s38417,zero,yosys abc -dff -D 1,1.972,0,TIMEOUT,1564,OK
+iscas89-s38417,zero,yosys abc9 -dff,4.59,0,TIMEOUT,1564,OK
+iscas89-s38417,rand1,yosys abc -dff,1.745,0,TIMEOUT,1564,OK
+iscas89-s38417,rand1,yosys abc -dff -D 1,2.07,0,TIMEOUT,1564,OK
+iscas89-s38417,rand1,yosys abc9 -dff,4.365,0,TIMEOUT,1564,OK
+iscas89-s38417,rand2,yosys abc -dff,1.971,0,TIMEOUT,1564,OK
+iscas89-s38417,rand2,yosys abc -dff -D 1,1.958,0,TIMEOUT,1564,OK
+iscas89-s38417,rand2,yosys abc9 -dff,4.833,0,TIMEOUT,1564,OK
+iscas89-s38417,rand3,yosys abc -dff,2.242,0,TIMEOUT,1564,OK
+iscas89-s38417,rand3,yosys abc -dff -D 1,1.872,0,TIMEOUT,1564,OK
+iscas89-s38417,rand3,yosys abc9 -dff,4.76,0,TIMEOUT,1564,OK
+iscas89-s38417,rand4,yosys abc -dff,2.168,0,UNDECIDED,1564,OK
+iscas89-s38417,rand4,yosys abc -dff -D 1,2.624,0,UNDECIDED,1564,OK
+iscas89-s38417,rand4,yosys abc9 -dff,4.403,0,TIMEOUT,1564,OK
+iscas89-s38417,rand5,yosys abc -dff,2.609,0,UNDECIDED,1564,OK
+iscas89-s38417,rand5,yosys abc -dff -D 1,2.323,0,UNDECIDED,1564,OK
+iscas89-s38417,rand5,yosys abc9 -dff,4.493,0,TIMEOUT,1564,OK
+iscas89-s38417,rand6,yosys abc -dff,1.878,0,TIMEOUT,1564,OK
+iscas89-s38417,rand6,yosys abc -dff -D 1,1.919,0,TIMEOUT,1564,OK
+iscas89-s38417,rand6,yosys abc9 -dff,4.441,0,UNDECIDED,1564,OK
+iscas89-s38417,rand7,yosys abc -dff,2.198,0,TIMEOUT,1564,OK
+iscas89-s38417,rand7,yosys abc -dff -D 1,2.141,0,TIMEOUT,1564,OK
+iscas89-s38417,rand7,yosys abc9 -dff,4.719,0,TIMEOUT,1564,OK
+iscas89-s38417,rand8,yosys abc -dff,2.034,0,TIMEOUT,1564,OK
+iscas89-s38417,rand8,yosys abc -dff -D 1,2.239,0,TIMEOUT,1564,OK
+iscas89-s38417,rand8,yosys abc9 -dff,5.42,0,TIMEOUT,1564,OK
+iscas89-s38584,zero,yosys abc -dff,2.409,0,EQ,1276,OK
+iscas89-s38584,zero,yosys abc -dff -D 1,2.647,0,EQ,1276,OK
+iscas89-s38584,zero,yosys abc9 -dff,5.243,0,UNDECIDED,1276,OK
+iscas89-s38584,rand1,yosys abc -dff,2.462,0,EQ,1276,OK
+iscas89-s38584,rand1,yosys abc -dff -D 1,2.915,0,EQ,1276,OK
+iscas89-s38584,rand1,yosys abc9 -dff,5.051,0,EQ,1276,OK
+iscas89-s38584,rand2,yosys abc -dff,3.002,0,EQ,1276,OK
+iscas89-s38584,rand2,yosys abc -dff -D 1,2.86,0,EQ,1276,OK
+iscas89-s38584,rand2,yosys abc9 -dff,5.11,0,EQ,1276,OK
+iscas89-s38584,rand3,yosys abc -dff,2.337,0,EQ,1276,OK
+iscas89-s38584,rand3,yosys abc -dff -D 1,2.972,0,EQ,1276,OK
+iscas89-s38584,rand3,yosys abc9 -dff,5.407,0,UNDECIDED,1276,OK
+iscas89-s38584,rand4,yosys abc -dff,2.603,0,EQ,1276,OK
+iscas89-s38584,rand4,yosys abc -dff -D 1,2.234,0,EQ,1276,OK
+iscas89-s38584,rand4,yosys abc9 -dff,4.733,0,EQ,1276,OK
+iscas89-s38584,rand5,yosys abc -dff,2.825,0,EQ,1276,OK
+iscas89-s38584,rand5,yosys abc -dff -D 1,2.379,0,EQ,1276,OK
+iscas89-s38584,rand5,yosys abc9 -dff,5.104,0,EQ,1276,OK
+iscas89-s38584,rand6,yosys abc -dff,2.725,0,EQ,1276,OK
+iscas89-s38584,rand6,yosys abc -dff -D 1,3.022,0,EQ,1276,OK
+iscas89-s38584,rand6,yosys abc9 -dff,5.263,0,EQ,1276,OK
+iscas89-s38584,rand7,yosys abc -dff,3.23,0,EQ,1276,OK
+iscas89-s38584,rand7,yosys abc -dff -D 1,2.828,0,EQ,1276,OK
+iscas89-s38584,rand7,yosys abc9 -dff,5.531,0,EQ,1276,OK
+iscas89-s38584,rand8,yosys abc -dff,3.425,0,EQ,1276,OK
+iscas89-s38584,rand8,yosys abc -dff -D 1,2.515,0,EQ,1276,OK
+iscas89-s38584,rand8,yosys abc9 -dff,6.118,0,UNDECIDED,1276,OK
+iscas99-b01,zero,yosys abc -dff,0.125,0,EQ,5,OK
+iscas99-b01,zero,yosys abc -dff -D 1,0.147,0,EQ,5,OK
+iscas99-b01,zero,yosys abc9 -dff,0.164,0,EQ,5,OK
+iscas99-b01,rand1,yosys abc -dff,0.128,0,EQ,5,OK
+iscas99-b01,rand1,yosys abc -dff -D 1,0.117,0,EQ,5,OK
+iscas99-b01,rand1,yosys abc9 -dff,0.215,0,EQ,5,OK
+iscas99-b01,rand2,yosys abc -dff,0.183,0,EQ,5,OK
+iscas99-b01,rand2,yosys abc -dff -D 1,0.17,0,EQ,5,OK
+iscas99-b01,rand2,yosys abc9 -dff,0.252,0,EQ,5,OK
+iscas99-b01,rand3,yosys abc -dff,0.193,0,EQ,5,OK
+iscas99-b01,rand3,yosys abc -dff -D 1,0.184,0,EQ,5,OK
+iscas99-b01,rand3,yosys abc9 -dff,0.241,0,EQ,5,OK
+iscas99-b01,rand4,yosys abc -dff,0.144,0,EQ,5,OK
+iscas99-b01,rand4,yosys abc -dff -D 1,0.092,0,EQ,5,OK
+iscas99-b01,rand4,yosys abc9 -dff,0.251,0,EQ,5,OK
+iscas99-b01,rand5,yosys abc -dff,0.131,0,EQ,5,OK
+iscas99-b01,rand5,yosys abc -dff -D 1,0.21,0,EQ,5,OK
+iscas99-b01,rand5,yosys abc9 -dff,0.286,0,EQ,5,OK
+iscas99-b01,rand6,yosys abc -dff,0.175,0,EQ,5,OK
+iscas99-b01,rand6,yosys abc -dff -D 1,0.115,0,EQ,5,OK
+iscas99-b01,rand6,yosys abc9 -dff,0.172,0,EQ,5,OK
+iscas99-b01,rand7,yosys abc -dff,0.184,0,EQ,5,OK
+iscas99-b01,rand7,yosys abc -dff -D 1,0.174,0,EQ,5,OK
+iscas99-b01,rand7,yosys abc9 -dff,0.192,0,EQ,5,OK
+iscas99-b01,rand8,yosys abc -dff,0.207,0,EQ,5,OK
+iscas99-b01,rand8,yosys abc -dff -D 1,0.148,0,EQ,5,OK
+iscas99-b01,rand8,yosys abc9 -dff,0.169,0,EQ,5,OK
+iscas99-b02,zero,yosys abc -dff,0.174,0,EQ,4,OK
+iscas99-b02,zero,yosys abc -dff -D 1,0.132,0,EQ,4,OK
+iscas99-b02,zero,yosys abc9 -dff,0.2,0,EQ,4,OK
+iscas99-b02,rand1,yosys abc -dff,0.16,0,EQ,4,OK
+iscas99-b02,rand1,yosys abc -dff -D 1,0.145,0,EQ,4,OK
+iscas99-b02,rand1,yosys abc9 -dff,0.22,0,EQ,4,OK
+iscas99-b02,rand2,yosys abc -dff,0.186,0,EQ,4,OK
+iscas99-b02,rand2,yosys abc -dff -D 1,0.18,0,EQ,4,OK
+iscas99-b02,rand2,yosys abc9 -dff,0.176,0,EQ,4,OK
+iscas99-b02,rand3,yosys abc -dff,0.114,0,EQ,4,OK
+iscas99-b02,rand3,yosys abc -dff -D 1,0.157,0,EQ,4,OK
+iscas99-b02,rand3,yosys abc9 -dff,0.214,0,EQ,4,OK
+iscas99-b02,rand4,yosys abc -dff,0.208,0,EQ,4,OK
+iscas99-b02,rand4,yosys abc -dff -D 1,0.118,0,EQ,4,OK
+iscas99-b02,rand4,yosys abc9 -dff,0.195,0,EQ,4,OK
+iscas99-b02,rand5,yosys abc -dff,0.188,0,EQ,4,OK
+iscas99-b02,rand5,yosys abc -dff -D 1,0.15,0,EQ,4,OK
+iscas99-b02,rand5,yosys abc9 -dff,0.209,0,EQ,4,OK
+iscas99-b02,rand6,yosys abc -dff,0.109,0,EQ,4,OK
+iscas99-b02,rand6,yosys abc -dff -D 1,0.122,0,EQ,4,OK
+iscas99-b02,rand6,yosys abc9 -dff,0.162,0,EQ,4,OK
+iscas99-b02,rand7,yosys abc -dff,0.092,0,EQ,4,OK
+iscas99-b02,rand7,yosys abc -dff -D 1,0.114,0,EQ,4,OK
+iscas99-b02,rand7,yosys abc9 -dff,0.165,0,EQ,4,OK
+iscas99-b02,rand8,yosys abc -dff,0.148,0,EQ,4,OK
+iscas99-b02,rand8,yosys abc -dff -D 1,0.171,0,EQ,4,OK
+iscas99-b02,rand8,yosys abc9 -dff,0.202,0,EQ,4,OK
+iscas99-b03,zero,yosys abc -dff,0.116,0,EQ,30,OK
+iscas99-b03,zero,yosys abc -dff -D 1,0.109,0,EQ,30,OK
+iscas99-b03,zero,yosys abc9 -dff,0.201,0,EQ,30,OK
+iscas99-b03,rand1,yosys abc -dff,0.115,0,EQ,30,OK
+iscas99-b03,rand1,yosys abc -dff -D 1,0.135,0,EQ,30,OK
+iscas99-b03,rand1,yosys abc9 -dff,0.164,0,EQ,30,OK
+iscas99-b03,rand2,yosys abc -dff,0.158,0,EQ,30,OK
+iscas99-b03,rand2,yosys abc -dff -D 1,0.145,0,EQ,30,OK
+iscas99-b03,rand2,yosys abc9 -dff,0.137,0,EQ,30,OK
+iscas99-b03,rand3,yosys abc -dff,0.147,0,EQ,30,OK
+iscas99-b03,rand3,yosys abc -dff -D 1,0.122,0,EQ,30,OK
+iscas99-b03,rand3,yosys abc9 -dff,0.213,0,EQ,30,OK
+iscas99-b03,rand4,yosys abc -dff,0.167,0,EQ,30,OK
+iscas99-b03,rand4,yosys abc -dff -D 1,0.137,0,EQ,30,OK
+iscas99-b03,rand4,yosys abc9 -dff,0.213,0,EQ,30,OK
+iscas99-b03,rand5,yosys abc -dff,0.2,0,EQ,30,OK
+iscas99-b03,rand5,yosys abc -dff -D 1,0.138,0,EQ,30,OK
+iscas99-b03,rand5,yosys abc9 -dff,0.196,0,EQ,30,OK
+iscas99-b03,rand6,yosys abc -dff,0.126,0,EQ,30,OK
+iscas99-b03,rand6,yosys abc -dff -D 1,0.127,0,EQ,30,OK
+iscas99-b03,rand6,yosys abc9 -dff,0.212,0,EQ,30,OK
+iscas99-b03,rand7,yosys abc -dff,0.118,0,EQ,30,OK
+iscas99-b03,rand7,yosys abc -dff -D 1,0.132,0,EQ,30,OK
+iscas99-b03,rand7,yosys abc9 -dff,0.201,0,EQ,30,OK
+iscas99-b03,rand8,yosys abc -dff,0.109,0,EQ,30,OK
+iscas99-b03,rand8,yosys abc -dff -D 1,0.174,0,EQ,30,OK
+iscas99-b03,rand8,yosys abc9 -dff,0.195,0,EQ,30,OK
+iscas99-b04,zero,yosys abc -dff,0.219,0,EQ,66,OK
+iscas99-b04,zero,yosys abc -dff -D 1,0.295,0,EQ,66,OK
+iscas99-b04,zero,yosys abc9 -dff,0.452,0,EQ,66,OK
+iscas99-b04,rand1,yosys abc -dff,0.25,0,EQ,66,OK
+iscas99-b04,rand1,yosys abc -dff -D 1,0.225,0,EQ,66,OK
+iscas99-b04,rand1,yosys abc9 -dff,0.381,0,EQ,66,OK
+iscas99-b04,rand2,yosys abc -dff,0.262,0,EQ,66,OK
+iscas99-b04,rand2,yosys abc -dff -D 1,0.232,0,EQ,66,OK
+iscas99-b04,rand2,yosys abc9 -dff,0.358,0,EQ,66,OK
+iscas99-b04,rand3,yosys abc -dff,0.242,0,EQ,66,OK
+iscas99-b04,rand3,yosys abc -dff -D 1,0.259,0,EQ,66,OK
+iscas99-b04,rand3,yosys abc9 -dff,0.316,0,EQ,66,OK
+iscas99-b04,rand4,yosys abc -dff,0.265,0,EQ,66,OK
+iscas99-b04,rand4,yosys abc -dff -D 1,0.293,0,EQ,66,OK
+iscas99-b04,rand4,yosys abc9 -dff,0.344,0,EQ,66,OK
+iscas99-b04,rand5,yosys abc -dff,0.331,0,EQ,66,OK
+iscas99-b04,rand5,yosys abc -dff -D 1,0.265,0,EQ,66,OK
+iscas99-b04,rand5,yosys abc9 -dff,0.352,0,EQ,66,OK
+iscas99-b04,rand6,yosys abc -dff,0.291,0,EQ,66,OK
+iscas99-b04,rand6,yosys abc -dff -D 1,0.318,0,EQ,66,OK
+iscas99-b04,rand6,yosys abc9 -dff,0.332,0,EQ,66,OK
+iscas99-b04,rand7,yosys abc -dff,0.265,0,EQ,66,OK
+iscas99-b04,rand7,yosys abc -dff -D 1,0.245,0,EQ,66,OK
+iscas99-b04,rand7,yosys abc9 -dff,0.374,0,EQ,66,OK
+iscas99-b04,rand8,yosys abc -dff,0.276,0,EQ,66,OK
+iscas99-b04,rand8,yosys abc -dff -D 1,0.243,0,EQ,66,OK
+iscas99-b04,rand8,yosys abc9 -dff,0.306,0,EQ,66,OK
+iscas99-b06,zero,yosys abc -dff,0.136,0,EQ,9,OK
+iscas99-b06,zero,yosys abc -dff -D 1,0.131,0,EQ,9,OK
+iscas99-b06,zero,yosys abc9 -dff,0.181,0,EQ,9,OK
+iscas99-b06,rand1,yosys abc -dff,0.157,0,EQ,9,OK
+iscas99-b06,rand1,yosys abc -dff -D 1,0.112,0,EQ,9,OK
+iscas99-b06,rand1,yosys abc9 -dff,0.207,0,EQ,9,OK
+iscas99-b06,rand2,yosys abc -dff,0.106,0,EQ,9,OK
+iscas99-b06,rand2,yosys abc -dff -D 1,0.111,0,EQ,9,OK
+iscas99-b06,rand2,yosys abc9 -dff,0.184,0,EQ,9,OK
+iscas99-b06,rand3,yosys abc -dff,0.121,0,EQ,9,OK
+iscas99-b06,rand3,yosys abc -dff -D 1,0.144,0,EQ,9,OK
+iscas99-b06,rand3,yosys abc9 -dff,0.163,0,EQ,9,OK
+iscas99-b06,rand4,yosys abc -dff,0.176,0,EQ,9,OK
+iscas99-b06,rand4,yosys abc -dff -D 1,0.124,0,EQ,9,OK
+iscas99-b06,rand4,yosys abc9 -dff,0.195,0,EQ,9,OK
+iscas99-b06,rand5,yosys abc -dff,0.195,0,EQ,9,OK
+iscas99-b06,rand5,yosys abc -dff -D 1,0.109,0,EQ,9,OK
+iscas99-b06,rand5,yosys abc9 -dff,0.184,0,EQ,9,OK
+iscas99-b06,rand6,yosys abc -dff,0.12,0,EQ,9,OK
+iscas99-b06,rand6,yosys abc -dff -D 1,0.12,0,EQ,9,OK
+iscas99-b06,rand6,yosys abc9 -dff,0.154,0,EQ,9,OK
+iscas99-b06,rand7,yosys abc -dff,0.154,0,EQ,9,OK
+iscas99-b06,rand7,yosys abc -dff -D 1,0.116,0,EQ,9,OK
+iscas99-b06,rand7,yosys abc9 -dff,0.201,0,EQ,9,OK
+iscas99-b06,rand8,yosys abc -dff,0.123,0,EQ,9,OK
+iscas99-b06,rand8,yosys abc -dff -D 1,0.153,0,EQ,9,OK
+iscas99-b06,rand8,yosys abc9 -dff,0.189,0,EQ,9,OK
+iscas99-b07,zero,yosys abc -dff,0.313,0,EQ,49,OK
+iscas99-b07,zero,yosys abc -dff -D 1,0.217,0,EQ,49,OK
+iscas99-b07,zero,yosys abc9 -dff,0.294,0,EQ,49,OK
+iscas99-b07,rand1,yosys abc -dff,0.197,0,EQ,49,OK
+iscas99-b07,rand1,yosys abc -dff -D 1,0.191,0,EQ,49,OK
+iscas99-b07,rand1,yosys abc9 -dff,0.354,0,EQ,49,OK
+iscas99-b07,rand2,yosys abc -dff,0.235,0,EQ,49,OK
+iscas99-b07,rand2,yosys abc -dff -D 1,0.182,0,EQ,49,OK
+iscas99-b07,rand2,yosys abc9 -dff,0.286,0,EQ,49,OK
+iscas99-b07,rand3,yosys abc -dff,0.206,0,EQ,49,OK
+iscas99-b07,rand3,yosys abc -dff -D 1,0.211,0,EQ,49,OK
+iscas99-b07,rand3,yosys abc9 -dff,0.327,0,EQ,49,OK
+iscas99-b07,rand4,yosys abc -dff,0.178,0,EQ,49,OK
+iscas99-b07,rand4,yosys abc -dff -D 1,0.205,0,EQ,49,OK
+iscas99-b07,rand4,yosys abc9 -dff,0.316,0,EQ,49,OK
+iscas99-b07,rand5,yosys abc -dff,0.216,0,EQ,49,OK
+iscas99-b07,rand5,yosys abc -dff -D 1,0.21,0,EQ,49,OK
+iscas99-b07,rand5,yosys abc9 -dff,0.277,0,EQ,49,OK
+iscas99-b07,rand6,yosys abc -dff,0.153,0,EQ,49,OK
+iscas99-b07,rand6,yosys abc -dff -D 1,0.161,0,EQ,49,OK
+iscas99-b07,rand6,yosys abc9 -dff,0.295,0,EQ,49,OK
+iscas99-b07,rand7,yosys abc -dff,0.194,0,EQ,49,OK
+iscas99-b07,rand7,yosys abc -dff -D 1,0.192,0,EQ,49,OK
+iscas99-b07,rand7,yosys abc9 -dff,0.255,0,EQ,49,OK
+iscas99-b07,rand8,yosys abc -dff,0.155,0,EQ,49,OK
+iscas99-b07,rand8,yosys abc -dff -D 1,0.165,0,EQ,49,OK
+iscas99-b07,rand8,yosys abc9 -dff,0.325,0,EQ,49,OK
+iscas99-b08,zero,yosys abc -dff,0.15,0,EQ,21,OK
+iscas99-b08,zero,yosys abc -dff -D 1,0.134,0,EQ,21,OK
+iscas99-b08,zero,yosys abc9 -dff,0.185,0,EQ,21,OK
+iscas99-b08,rand1,yosys abc -dff,0.127,0,EQ,21,OK
+iscas99-b08,rand1,yosys abc -dff -D 1,0.187,0,EQ,21,OK
+iscas99-b08,rand1,yosys abc9 -dff,0.2,0,EQ,21,OK
+iscas99-b08,rand2,yosys abc -dff,0.171,0,EQ,21,OK
+iscas99-b08,rand2,yosys abc -dff -D 1,0.124,0,EQ,21,OK
+iscas99-b08,rand2,yosys abc9 -dff,0.183,0,EQ,21,OK
+iscas99-b08,rand3,yosys abc -dff,0.149,0,EQ,21,OK
+iscas99-b08,rand3,yosys abc -dff -D 1,0.156,0,EQ,21,OK
+iscas99-b08,rand3,yosys abc9 -dff,0.191,0,EQ,21,OK
+iscas99-b08,rand4,yosys abc -dff,0.148,0,EQ,21,OK
+iscas99-b08,rand4,yosys abc -dff -D 1,0.142,0,EQ,21,OK
+iscas99-b08,rand4,yosys abc9 -dff,0.15,0,EQ,21,OK
+iscas99-b08,rand5,yosys abc -dff,0.176,0,EQ,21,OK
+iscas99-b08,rand5,yosys abc -dff -D 1,0.148,0,EQ,21,OK
+iscas99-b08,rand5,yosys abc9 -dff,0.172,0,EQ,21,OK
+iscas99-b08,rand6,yosys abc -dff,0.152,0,EQ,21,OK
+iscas99-b08,rand6,yosys abc -dff -D 1,0.142,0,EQ,21,OK
+iscas99-b08,rand6,yosys abc9 -dff,0.244,0,EQ,21,OK
+iscas99-b08,rand7,yosys abc -dff,0.193,0,EQ,21,OK
+iscas99-b08,rand7,yosys abc -dff -D 1,0.162,0,EQ,21,OK
+iscas99-b08,rand7,yosys abc9 -dff,0.168,0,EQ,21,OK
+iscas99-b08,rand8,yosys abc -dff,0.147,0,EQ,21,OK
+iscas99-b08,rand8,yosys abc -dff -D 1,0.174,0,EQ,21,OK
+iscas99-b08,rand8,yosys abc9 -dff,0.148,0,EQ,21,OK
+iscas99-b09,zero,yosys abc -dff,0.164,0,EQ,28,OK
+iscas99-b09,zero,yosys abc -dff -D 1,0.172,0,EQ,28,OK
+iscas99-b09,zero,yosys abc9 -dff,0.196,0,EQ,28,OK
+iscas99-b09,rand1,yosys abc -dff,0.175,0,EQ,28,OK
+iscas99-b09,rand1,yosys abc -dff -D 1,0.165,0,EQ,28,OK
+iscas99-b09,rand1,yosys abc9 -dff,0.203,0,EQ,28,OK
+iscas99-b09,rand2,yosys abc -dff,0.184,0,EQ,28,OK
+iscas99-b09,rand2,yosys abc -dff -D 1,0.176,0,EQ,28,OK
+iscas99-b09,rand2,yosys abc9 -dff,0.23,0,EQ,28,OK
+iscas99-b09,rand3,yosys abc -dff,0.182,0,EQ,28,OK
+iscas99-b09,rand3,yosys abc -dff -D 1,0.162,0,EQ,28,OK
+iscas99-b09,rand3,yosys abc9 -dff,0.203,0,EQ,28,OK
+iscas99-b09,rand4,yosys abc -dff,0.168,0,EQ,28,OK
+iscas99-b09,rand4,yosys abc -dff -D 1,0.164,0,EQ,28,OK
+iscas99-b09,rand4,yosys abc9 -dff,0.196,0,EQ,28,OK
+iscas99-b09,rand5,yosys abc -dff,0.167,0,EQ,28,OK
+iscas99-b09,rand5,yosys abc -dff -D 1,0.296,0,EQ,28,OK
+iscas99-b09,rand5,yosys abc9 -dff,0.224,0,EQ,28,OK
+iscas99-b09,rand6,yosys abc -dff,0.157,0,TIMEOUT,28,OK
+iscas99-b09,rand6,yosys abc -dff -D 1,0.132,0,TIMEOUT,28,OK
+iscas99-b09,rand6,yosys abc9 -dff,0.22,0,EQ,28,OK
+iscas99-b09,rand7,yosys abc -dff,0.137,0,EQ,28,OK
+iscas99-b09,rand7,yosys abc -dff -D 1,0.231,0,EQ,28,OK
+iscas99-b09,rand7,yosys abc9 -dff,0.282,0,EQ,28,OK
+iscas99-b09,rand8,yosys abc -dff,0.239,0,EQ,28,OK
+iscas99-b09,rand8,yosys abc -dff -D 1,0.222,0,EQ,28,OK
+iscas99-b09,rand8,yosys abc9 -dff,0.197,0,EQ,28,OK
+iscas99-b10,zero,yosys abc -dff,0.161,0,EQ,17,OK
+iscas99-b10,zero,yosys abc -dff -D 1,0.251,0,EQ,17,OK
+iscas99-b10,zero,yosys abc9 -dff,0.365,0,EQ,17,OK
+iscas99-b10,rand1,yosys abc -dff,0.239,0,EQ,17,OK
+iscas99-b10,rand1,yosys abc -dff -D 1,0.27,0,EQ,17,OK
+iscas99-b10,rand1,yosys abc9 -dff,0.308,0,EQ,17,OK
+iscas99-b10,rand2,yosys abc -dff,0.239,0,EQ,17,OK
+iscas99-b10,rand2,yosys abc -dff -D 1,0.158,0,EQ,17,OK
+iscas99-b10,rand2,yosys abc9 -dff,0.21,0,EQ,17,OK
+iscas99-b10,rand3,yosys abc -dff,0.132,0,EQ,17,OK
+iscas99-b10,rand3,yosys abc -dff -D 1,0.164,0,EQ,17,OK
+iscas99-b10,rand3,yosys abc9 -dff,0.24,0,EQ,17,OK
+iscas99-b10,rand4,yosys abc -dff,0.246,0,EQ,17,OK
+iscas99-b10,rand4,yosys abc -dff -D 1,0.158,0,EQ,17,OK
+iscas99-b10,rand4,yosys abc9 -dff,0.299,0,EQ,17,OK
+iscas99-b10,rand5,yosys abc -dff,0.191,0,EQ,17,OK
+iscas99-b10,rand5,yosys abc -dff -D 1,0.144,0,EQ,17,OK
+iscas99-b10,rand5,yosys abc9 -dff,0.257,0,EQ,17,OK
+iscas99-b10,rand6,yosys abc -dff,0.145,0,EQ,17,OK
+iscas99-b10,rand6,yosys abc -dff -D 1,0.144,0,EQ,17,OK
+iscas99-b10,rand6,yosys abc9 -dff,0.198,0,EQ,17,OK
+iscas99-b10,rand7,yosys abc -dff,0.19,0,EQ,17,OK
+iscas99-b10,rand7,yosys abc -dff -D 1,0.193,0,EQ,17,OK
+iscas99-b10,rand7,yosys abc9 -dff,0.215,0,EQ,17,OK
+iscas99-b10,rand8,yosys abc -dff,0.223,0,EQ,17,OK
+iscas99-b10,rand8,yosys abc -dff -D 1,0.193,0,EQ,17,OK
+iscas99-b10,rand8,yosys abc9 -dff,0.189,0,EQ,17,OK
+iscas99-b11,zero,yosys abc -dff,0.274,0,EQ,31,OK
+iscas99-b11,zero,yosys abc -dff -D 1,0.228,0,EQ,31,OK
+iscas99-b11,zero,yosys abc9 -dff,0.509,0,EQ,31,OK
+iscas99-b11,rand1,yosys abc -dff,0.215,0,EQ,31,OK
+iscas99-b11,rand1,yosys abc -dff -D 1,0.271,0,EQ,31,OK
+iscas99-b11,rand1,yosys abc9 -dff,0.497,0,EQ,31,OK
+iscas99-b11,rand2,yosys abc -dff,0.229,0,EQ,31,OK
+iscas99-b11,rand2,yosys abc -dff -D 1,0.273,0,EQ,31,OK
+iscas99-b11,rand2,yosys abc9 -dff,0.508,0,EQ,31,OK
+iscas99-b11,rand3,yosys abc -dff,0.223,0,EQ,31,OK
+iscas99-b11,rand3,yosys abc -dff -D 1,0.288,0,EQ,31,OK
+iscas99-b11,rand3,yosys abc9 -dff,0.436,0,EQ,31,OK
+iscas99-b11,rand4,yosys abc -dff,0.297,0,EQ,31,OK
+iscas99-b11,rand4,yosys abc -dff -D 1,0.294,0,EQ,31,OK
+iscas99-b11,rand4,yosys abc9 -dff,0.454,0,EQ,31,OK
+iscas99-b11,rand5,yosys abc -dff,0.225,0,EQ,31,OK
+iscas99-b11,rand5,yosys abc -dff -D 1,0.228,0,EQ,31,OK
+iscas99-b11,rand5,yosys abc9 -dff,0.451,0,EQ,31,OK
+iscas99-b11,rand6,yosys abc -dff,0.232,0,EQ,31,OK
+iscas99-b11,rand6,yosys abc -dff -D 1,0.197,0,EQ,31,OK
+iscas99-b11,rand6,yosys abc9 -dff,0.35,0,EQ,31,OK
+iscas99-b11,rand7,yosys abc -dff,0.223,0,EQ,31,OK
+iscas99-b11,rand7,yosys abc -dff -D 1,0.276,0,EQ,31,OK
+iscas99-b11,rand7,yosys abc9 -dff,0.507,0,EQ,31,OK
+iscas99-b11,rand8,yosys abc -dff,0.22,0,EQ,31,OK
+iscas99-b11,rand8,yosys abc -dff -D 1,0.257,0,EQ,31,OK
+iscas99-b11,rand8,yosys abc9 -dff,0.405,0,EQ,31,OK
+iscas99-b13,zero,yosys abc -dff,0.16,0,EQ,53,OK
+iscas99-b13,zero,yosys abc -dff -D 1,0.136,0,EQ,53,OK
+iscas99-b13,zero,yosys abc9 -dff,0.264,0,UNDECIDED,53,OK
+iscas99-b13,rand1,yosys abc -dff,0.196,0,EQ,53,OK
+iscas99-b13,rand1,yosys abc -dff -D 1,0.216,0,EQ,53,OK
+iscas99-b13,rand1,yosys abc9 -dff,0.27,0,EQ,53,OK
+iscas99-b13,rand2,yosys abc -dff,0.193,0,EQ,53,OK
+iscas99-b13,rand2,yosys abc -dff -D 1,0.24,0,EQ,53,OK
+iscas99-b13,rand2,yosys abc9 -dff,0.28,0,TIMEOUT,53,OK
+iscas99-b13,rand3,yosys abc -dff,0.178,0,EQ,53,OK
+iscas99-b13,rand3,yosys abc -dff -D 1,0.19,0,EQ,53,OK
+iscas99-b13,rand3,yosys abc9 -dff,0.303,0,EQ,53,OK
+iscas99-b13,rand4,yosys abc -dff,0.19,0,EQ,53,OK
+iscas99-b13,rand4,yosys abc -dff -D 1,0.219,0,EQ,53,OK
+iscas99-b13,rand4,yosys abc9 -dff,0.362,0,EQ,53,OK
+iscas99-b13,rand5,yosys abc -dff,0.276,0,EQ,53,OK
+iscas99-b13,rand5,yosys abc -dff -D 1,0.209,0,EQ,53,OK
+iscas99-b13,rand5,yosys abc9 -dff,0.391,0,EQ,53,OK
+iscas99-b13,rand6,yosys abc -dff,0.233,0,EQ,53,OK
+iscas99-b13,rand6,yosys abc -dff -D 1,0.247,0,EQ,53,OK
+iscas99-b13,rand6,yosys abc9 -dff,0.24,0,TIMEOUT,53,OK
+iscas99-b13,rand7,yosys abc -dff,0.222,0,EQ,53,OK
+iscas99-b13,rand7,yosys abc -dff -D 1,0.22,0,EQ,53,OK
+iscas99-b13,rand7,yosys abc9 -dff,0.349,0,EQ,53,OK
+iscas99-b13,rand8,yosys abc -dff,0.18,0,EQ,53,OK
+iscas99-b13,rand8,yosys abc -dff -D 1,0.167,0,EQ,53,OK
+iscas99-b13,rand8,yosys abc9 -dff,0.261,0,UNDECIDED,53,OK
+iscas99-b12,zero,yosys abc -dff,0.36,0,EQ,121,OK
+iscas99-b12,zero,yosys abc -dff -D 1,0.481,0,EQ,121,OK
+iscas99-b12,zero,yosys abc9 -dff,0.928,0,EQ,121,OK
+iscas99-b12,rand1,yosys abc -dff,0.277,0,EQ,121,OK
+iscas99-b12,rand1,yosys abc -dff -D 1,0.402,0,EQ,121,OK
+iscas99-b12,rand1,yosys abc9 -dff,0.822,0,EQ,121,OK
+iscas99-b12,rand2,yosys abc -dff,0.293,0,EQ,121,OK
+iscas99-b12,rand2,yosys abc -dff -D 1,0.304,0,EQ,121,OK
+iscas99-b12,rand2,yosys abc9 -dff,0.649,0,EQ,121,OK
+iscas99-b12,rand3,yosys abc -dff,0.323,0,EQ,121,OK
+iscas99-b12,rand3,yosys abc -dff -D 1,0.238,0,EQ,121,OK
+iscas99-b12,rand3,yosys abc9 -dff,0.861,0,EQ,121,OK
+iscas99-b12,rand4,yosys abc -dff,0.323,0,EQ,121,OK
+iscas99-b12,rand4,yosys abc -dff -D 1,0.38,0,EQ,121,OK
+iscas99-b12,rand4,yosys abc9 -dff,0.846,0,EQ,121,OK
+iscas99-b12,rand5,yosys abc -dff,0.349,0,EQ,121,OK
+iscas99-b12,rand5,yosys abc -dff -D 1,0.456,0,EQ,121,OK
+iscas99-b12,rand5,yosys abc9 -dff,0.763,0,EQ,121,OK
+iscas99-b12,rand6,yosys abc -dff,0.377,0,EQ,121,OK
+iscas99-b12,rand6,yosys abc -dff -D 1,0.525,0,EQ,121,OK
+iscas99-b12,rand6,yosys abc9 -dff,0.771,0,EQ,121,OK
+iscas99-b12,rand7,yosys abc -dff,0.376,0,EQ,121,OK
+iscas99-b12,rand7,yosys abc -dff -D 1,0.409,0,EQ,121,OK
+iscas99-b12,rand7,yosys abc9 -dff,0.936,0,EQ,121,OK
+iscas99-b12,rand8,yosys abc -dff,0.474,0,EQ,121,OK
+iscas99-b12,rand8,yosys abc -dff -D 1,0.332,0,EQ,121,OK
+iscas99-b12,rand8,yosys abc9 -dff,0.686,0,EQ,121,OK
+iscas99-b14,zero,yosys abc -dff,1.764,0,EQ,245,OK
+iscas99-b14,zero,yosys abc -dff -D 1,2.05,0,EQ,245,OK
+iscas99-b14,zero,yosys abc9 -dff,3.735,0,EQ,245,OK
+iscas99-b14,rand1,yosys abc -dff,1.618,0,EQ,245,OK
+iscas99-b14,rand1,yosys abc -dff -D 1,1.565,0,EQ,245,OK
+iscas99-b14,rand1,yosys abc9 -dff,3.261,0,EQ,245,OK
+iscas99-b14,rand2,yosys abc -dff,1.908,0,EQ,245,OK
+iscas99-b14,rand2,yosys abc -dff -D 1,1.728,0,EQ,245,OK
+iscas99-b14,rand2,yosys abc9 -dff,3.142,0,EQ,245,OK
+iscas99-b14,rand3,yosys abc -dff,1.637,0,EQ,245,OK
+iscas99-b14,rand3,yosys abc -dff -D 1,1.445,0,EQ,245,OK
+iscas99-b14,rand3,yosys abc9 -dff,2.802,0,EQ,245,OK
+iscas99-b14,rand4,yosys abc -dff,1.569,0,EQ,245,OK
+iscas99-b14,rand4,yosys abc -dff -D 1,1.642,0,EQ,245,OK
+iscas99-b14,rand4,yosys abc9 -dff,3.116,0,EQ,245,OK
+iscas99-b14,rand5,yosys abc -dff,1.834,0,EQ,245,OK
+iscas99-b14,rand5,yosys abc -dff -D 1,1.703,0,EQ,245,OK
+iscas99-b14,rand5,yosys abc9 -dff,2.876,0,EQ,245,OK
+iscas99-b14,rand6,yosys abc -dff,1.759,0,EQ,245,OK
+iscas99-b14,rand6,yosys abc -dff -D 1,1.613,0,EQ,245,OK
+iscas99-b14,rand6,yosys abc9 -dff,3.287,0,EQ,245,OK
+iscas99-b14,rand7,yosys abc -dff,1.753,0,EQ,245,OK
+iscas99-b14,rand7,yosys abc -dff -D 1,1.484,0,EQ,245,OK
+iscas99-b14,rand7,yosys abc9 -dff,2.816,0,EQ,245,OK
+iscas99-b14,rand8,yosys abc -dff,1.867,0,EQ,245,OK
+iscas99-b14,rand8,yosys abc -dff -D 1,1.526,0,EQ,245,OK
+iscas99-b14,rand8,yosys abc9 -dff,2.851,0,EQ,245,OK
+iscas99-b15_1,zero,yosys abc -dff,3.149,0,EQ,448,OK
+iscas99-b15_1,zero,yosys abc -dff -D 1,3.015,0,EQ,448,OK
+iscas99-b15_1,zero,yosys abc9 -dff,6.252,0,EQ,448,OK
+iscas99-b15_1,rand1,yosys abc -dff,3.088,0,EQ,448,OK
+iscas99-b15_1,rand1,yosys abc -dff -D 1,3.099,0,EQ,448,OK
+iscas99-b15_1,rand1,yosys abc9 -dff,5.257,0,EQ,448,OK
+iscas99-b15_1,rand2,yosys abc -dff,3.187,0,EQ,448,OK
+iscas99-b15_1,rand2,yosys abc -dff -D 1,2.938,0,EQ,448,OK
+iscas99-b15_1,rand2,yosys abc9 -dff,5.547,0,EQ,448,OK
+iscas99-b15_1,rand3,yosys abc -dff,3.259,0,EQ,448,OK
+iscas99-b15_1,rand3,yosys abc -dff -D 1,3.094,0,EQ,448,OK
+iscas99-b15_1,rand3,yosys abc9 -dff,5.777,0,EQ,448,OK
+iscas99-b15_1,rand4,yosys abc -dff,2.902,0,EQ,448,OK
+iscas99-b15_1,rand4,yosys abc -dff -D 1,3.076,0,EQ,448,OK
+iscas99-b15_1,rand4,yosys abc9 -dff,5.79,0,EQ,448,OK
+iscas99-b15_1,rand5,yosys abc -dff,3.165,0,EQ,448,OK
+iscas99-b15_1,rand5,yosys abc -dff -D 1,3.332,0,EQ,448,OK
+iscas99-b15_1,rand5,yosys abc9 -dff,5.232,0,EQ,448,OK
+iscas99-b15_1,rand6,yosys abc -dff,3.13,0,EQ,448,OK
+iscas99-b15_1,rand6,yosys abc -dff -D 1,2.914,0,EQ,448,OK
+iscas99-b15_1,rand6,yosys abc9 -dff,5.228,0,EQ,448,OK
+iscas99-b15_1,rand7,yosys abc -dff,2.998,0,EQ,448,OK
+iscas99-b15_1,rand7,yosys abc -dff -D 1,3.052,0,EQ,448,OK
+iscas99-b15_1,rand7,yosys abc9 -dff,5.629,0,EQ,448,OK
+iscas99-b15_1,rand8,yosys abc -dff,3.213,0,EQ,448,OK
+iscas99-b15_1,rand8,yosys abc -dff -D 1,3.278,0,EQ,448,OK
+iscas99-b15_1,rand8,yosys abc9 -dff,5.098,0,EQ,448,OK
+iscas99-b17,zero,yosys abc -dff,9.017,0,EQ,1414,OK
+iscas99-b17,zero,yosys abc -dff -D 1,9.392,0,EQ,1414,OK
+iscas99-b17,zero,yosys abc9 -dff,18.261,0,EQ,1414,OK
+iscas99-b17,rand1,yosys abc -dff,9.342,0,EQ,1414,OK
+iscas99-b17,rand1,yosys abc -dff -D 1,9.038,0,EQ,1414,OK
+iscas99-b17,rand1,yosys abc9 -dff,18.377,0,TIMEOUT,1414,OK
+iscas99-b17,rand2,yosys abc -dff,9.646,0,EQ,1414,OK
+iscas99-b17,rand2,yosys abc -dff -D 1,9.016,0,EQ,1414,OK
+iscas99-b17,rand2,yosys abc9 -dff,18.059,0,EQ,1414,OK
+iscas99-b17,rand3,yosys abc -dff,9.465,0,EQ,1414,OK
+iscas99-b17,rand3,yosys abc -dff -D 1,9.051,0,EQ,1414,OK
+iscas99-b17,rand3,yosys abc9 -dff,19.504,0,EQ,1414,OK
+iscas99-b17,rand4,yosys abc -dff,9.109,0,EQ,1414,OK
+iscas99-b17,rand4,yosys abc -dff -D 1,9.668,0,EQ,1414,OK
+iscas99-b17,rand4,yosys abc9 -dff,18.27,0,TIMEOUT,1414,OK
+iscas99-b17,rand5,yosys abc -dff,9.074,0,EQ,1414,OK
+iscas99-b17,rand5,yosys abc -dff -D 1,9.664,0,EQ,1414,OK
+iscas99-b17,rand5,yosys abc9 -dff,18.535,0,EQ,1414,OK
+iscas99-b17,rand6,yosys abc -dff,9.479,0,EQ,1414,OK
+iscas99-b17,rand6,yosys abc -dff -D 1,9.347,0,EQ,1414,OK
+iscas99-b17,rand6,yosys abc9 -dff,19.532,0,EQ,1414,OK
+iscas99-b17,rand7,yosys abc -dff,8.602,0,EQ,1414,OK
+iscas99-b17,rand7,yosys abc -dff -D 1,9.777,0,EQ,1414,OK
+iscas99-b17,rand7,yosys abc9 -dff,19.393,0,EQ,1414,OK
+iscas99-b17,rand8,yosys abc -dff,8.976,0,EQ,1414,OK
+iscas99-b17,rand8,yosys abc -dff -D 1,8.873,0,EQ,1414,OK
+iscas99-b17,rand8,yosys abc9 -dff,18.321,0,TIMEOUT,1414,OK
+iscas99-b20,zero,yosys abc -dff,2.813,0,EQ,490,OK
+iscas99-b20,zero,yosys abc -dff -D 1,3.006,0,EQ,490,OK
+iscas99-b20,zero,yosys abc9 -dff,6.393,0,EQ,490,OK
+iscas99-b20,rand1,yosys abc -dff,2.916,0,EQ,490,OK
+iscas99-b20,rand1,yosys abc -dff -D 1,3.184,0,EQ,490,OK
+iscas99-b20,rand1,yosys abc9 -dff,5.721,0,EQ,490,OK
+iscas99-b20,rand2,yosys abc -dff,2.805,0,EQ,490,OK
+iscas99-b20,rand2,yosys abc -dff -D 1,3.296,0,EQ,490,OK
+iscas99-b20,rand2,yosys abc9 -dff,5.888,0,EQ,490,OK
+iscas99-b20,rand3,yosys abc -dff,3.041,0,EQ,490,OK
+iscas99-b20,rand3,yosys abc -dff -D 1,3.327,0,EQ,490,OK
+iscas99-b20,rand3,yosys abc9 -dff,6.13,0,EQ,490,OK
+iscas99-b20,rand4,yosys abc -dff,3.439,0,EQ,490,OK
+iscas99-b20,rand4,yosys abc -dff -D 1,3.617,0,EQ,490,OK
+iscas99-b20,rand4,yosys abc9 -dff,6.382,0,EQ,490,OK
+iscas99-b20,rand5,yosys abc -dff,2.534,0,EQ,490,OK
+iscas99-b20,rand5,yosys abc -dff -D 1,2.75,0,EQ,490,OK
+iscas99-b20,rand5,yosys abc9 -dff,4.877,0,EQ,490,OK
+iscas99-b20,rand6,yosys abc -dff,3.729,0,EQ,490,OK
+iscas99-b20,rand6,yosys abc -dff -D 1,3.628,0,EQ,490,OK
+iscas99-b20,rand6,yosys abc9 -dff,5.546,0,EQ,490,OK
+iscas99-b20,rand7,yosys abc -dff,2.855,0,EQ,490,OK
+iscas99-b20,rand7,yosys abc -dff -D 1,3.238,0,EQ,490,OK
+iscas99-b20,rand7,yosys abc9 -dff,4.98,0,EQ,490,OK
+iscas99-b20,rand8,yosys abc -dff,3.886,0,EQ,490,OK
+iscas99-b20,rand8,yosys abc -dff -D 1,3.61,0,EQ,490,OK
+iscas99-b20,rand8,yosys abc9 -dff,5.505,0,EQ,490,OK
+iscas99-b21,zero,yosys abc -dff,2.879,0,EQ,490,OK
+iscas99-b21,zero,yosys abc -dff -D 1,3.348,0,EQ,490,OK
+iscas99-b21,zero,yosys abc9 -dff,5.669,0,EQ,490,OK
+iscas99-b21,rand1,yosys abc -dff,3.072,0,EQ,490,OK
+iscas99-b21,rand1,yosys abc -dff -D 1,3.092,0,EQ,490,OK
+iscas99-b21,rand1,yosys abc9 -dff,5.378,0,EQ,490,OK
+iscas99-b21,rand2,yosys abc -dff,3.574,0,EQ,490,OK
+iscas99-b21,rand2,yosys abc -dff -D 1,3.445,0,EQ,490,OK
+iscas99-b21,rand2,yosys abc9 -dff,5.825,0,EQ,490,OK
+iscas99-b21,rand3,yosys abc -dff,3.175,0,EQ,490,OK
+iscas99-b21,rand3,yosys abc -dff -D 1,3.345,0,EQ,490,OK
+iscas99-b21,rand3,yosys abc9 -dff,5.175,0,EQ,490,OK
+iscas99-b21,rand4,yosys abc -dff,3.363,0,EQ,490,OK
+iscas99-b21,rand4,yosys abc -dff -D 1,3.251,0,EQ,490,OK
+iscas99-b21,rand4,yosys abc9 -dff,5.457,0,EQ,490,OK
+iscas99-b21,rand5,yosys abc -dff,2.826,0,EQ,490,OK
+iscas99-b21,rand5,yosys abc -dff -D 1,3.302,0,EQ,490,OK
+iscas99-b21,rand5,yosys abc9 -dff,4.901,0,EQ,490,OK
+iscas99-b21,rand6,yosys abc -dff,3.13,0,EQ,490,OK
+iscas99-b21,rand6,yosys abc -dff -D 1,3.316,0,EQ,490,OK
+iscas99-b21,rand6,yosys abc9 -dff,5.707,0,EQ,490,OK
+iscas99-b21,rand7,yosys abc -dff,2.909,0,EQ,490,OK
+iscas99-b21,rand7,yosys abc -dff -D 1,2.895,0,EQ,490,OK
+iscas99-b21,rand7,yosys abc9 -dff,6.197,0,EQ,490,OK
+iscas99-b21,rand8,yosys abc -dff,2.934,0,EQ,490,OK
+iscas99-b21,rand8,yosys abc -dff -D 1,3.226,0,EQ,490,OK
+iscas99-b21,rand8,yosys abc9 -dff,5.474,0,EQ,490,OK
+iscas99-b22,zero,yosys abc -dff,4.64,0,EQ,703,OK
+iscas99-b22,zero,yosys abc -dff -D 1,4.783,0,EQ,703,OK
+iscas99-b22,zero,yosys abc9 -dff,7.863,0,EQ,703,OK
+iscas99-b22,rand1,yosys abc -dff,4.241,0,EQ,703,OK
+iscas99-b22,rand1,yosys abc -dff -D 1,4.117,0,EQ,703,OK
+iscas99-b22,rand1,yosys abc9 -dff,7.926,0,EQ,703,OK
+iscas99-b22,rand2,yosys abc -dff,4.313,0,EQ,703,OK
+iscas99-b22,rand2,yosys abc -dff -D 1,4.511,0,EQ,703,OK
+iscas99-b22,rand2,yosys abc9 -dff,8.1,0,EQ,703,OK
+iscas99-b22,rand3,yosys abc -dff,4.546,0,EQ,703,OK
+iscas99-b22,rand3,yosys abc -dff -D 1,4.979,0,EQ,703,OK
+iscas99-b22,rand3,yosys abc9 -dff,7.528,0,EQ,703,OK
+iscas99-b22,rand4,yosys abc -dff,4.048,0,EQ,703,OK
+iscas99-b22,rand4,yosys abc -dff -D 1,4.484,0,EQ,703,OK
+iscas99-b22,rand4,yosys abc9 -dff,9.264,0,EQ,703,OK
+iscas99-b22,rand5,yosys abc -dff,4.38,0,EQ,703,OK
+iscas99-b22,rand5,yosys abc -dff -D 1,4.197,0,EQ,703,OK
+iscas99-b22,rand5,yosys abc9 -dff,8.897,0,EQ,703,OK
+iscas99-b22,rand6,yosys abc -dff,4.674,0,EQ,703,OK
+iscas99-b22,rand6,yosys abc -dff -D 1,4.621,0,EQ,703,OK
+iscas99-b22,rand6,yosys abc9 -dff,8.204,0,EQ,703,OK
+iscas99-b22,rand7,yosys abc -dff,4.656,0,EQ,703,OK
+iscas99-b22,rand7,yosys abc -dff -D 1,4.766,0,EQ,703,OK
+iscas99-b22,rand7,yosys abc9 -dff,9.9,0,EQ,703,OK
+iscas99-b22,rand8,yosys abc -dff,4.816,0,EQ,703,OK
+iscas99-b22,rand8,yosys abc -dff -D 1,4.611,0,EQ,703,OK
+iscas99-b22,rand8,yosys abc9 -dff,9.705,0,EQ,703,OK
+iscas99-b18,zero,yosys abc -dff,21.608,0,,,INTERFACE_MISMATCH
+iscas99-b18,zero,yosys abc -dff -D 1,22.816,0,,,INTERFACE_MISMATCH
+iscas99-b18,zero,yosys abc9 -dff,115.847,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand1,yosys abc -dff,22.539,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand1,yosys abc -dff -D 1,22.976,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand1,yosys abc9 -dff,107.031,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand2,yosys abc -dff,23.038,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand2,yosys abc -dff -D 1,23.502,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand2,yosys abc9 -dff,114.869,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand3,yosys abc -dff,22.649,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand3,yosys abc -dff -D 1,21.446,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand3,yosys abc9 -dff,114.525,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand4,yosys abc -dff,20.942,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand4,yosys abc -dff -D 1,21.831,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand4,yosys abc9 -dff,108.42,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand5,yosys abc -dff,22.648,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand5,yosys abc -dff -D 1,22.238,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand5,yosys abc9 -dff,113.743,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand6,yosys abc -dff,22.528,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand6,yosys abc -dff -D 1,21.805,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand6,yosys abc9 -dff,113.202,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand7,yosys abc -dff,21.773,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand7,yosys abc -dff -D 1,21.744,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand7,yosys abc9 -dff,110.305,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand8,yosys abc -dff,21.275,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand8,yosys abc -dff -D 1,21.8,0,,,INTERFACE_MISMATCH
+iscas99-b18,rand8,yosys abc9 -dff,113.124,0,,,INTERFACE_MISMATCH
+iwls05-sasc,zero,yosys abc -dff,0.261,0,EQ,116,OK
+iwls05-sasc,zero,yosys abc -dff -D 1,0.235,0,EQ,116,OK
+iwls05-sasc,zero,yosys abc9 -dff,0.516,0,EQ,116,OK
+iwls05-sasc,rand1,yosys abc -dff,0.282,0,EQ,116,OK
+iwls05-sasc,rand1,yosys abc -dff -D 1,0.272,0,EQ,116,OK
+iwls05-sasc,rand1,yosys abc9 -dff,0.577,0,EQ,116,OK
+iwls05-sasc,rand2,yosys abc -dff,0.239,0,EQ,116,OK
+iwls05-sasc,rand2,yosys abc -dff -D 1,0.218,0,EQ,116,OK
+iwls05-sasc,rand2,yosys abc9 -dff,0.478,0,EQ,116,OK
+iwls05-sasc,rand3,yosys abc -dff,0.215,0,EQ,116,OK
+iwls05-sasc,rand3,yosys abc -dff -D 1,0.243,0,EQ,116,OK
+iwls05-sasc,rand3,yosys abc9 -dff,0.57,0,EQ,116,OK
+iwls05-sasc,rand4,yosys abc -dff,0.317,0,EQ,116,OK
+iwls05-sasc,rand4,yosys abc -dff -D 1,0.286,0,EQ,116,OK
+iwls05-sasc,rand4,yosys abc9 -dff,0.528,0,EQ,116,OK
+iwls05-sasc,rand5,yosys abc -dff,0.209,0,EQ,116,OK
+iwls05-sasc,rand5,yosys abc -dff -D 1,0.193,0,EQ,116,OK
+iwls05-sasc,rand5,yosys abc9 -dff,0.519,0,EQ,116,OK
+iwls05-sasc,rand6,yosys abc -dff,0.266,0,EQ,116,OK
+iwls05-sasc,rand6,yosys abc -dff -D 1,0.242,0,EQ,116,OK
+iwls05-sasc,rand6,yosys abc9 -dff,0.571,0,EQ,116,OK
+iwls05-sasc,rand7,yosys abc -dff,0.294,0,EQ,116,OK
+iwls05-sasc,rand7,yosys abc -dff -D 1,0.31,0,EQ,116,OK
+iwls05-sasc,rand7,yosys abc9 -dff,0.663,0,EQ,116,OK
+iwls05-sasc,rand8,yosys abc -dff,0.204,0,EQ,116,OK
+iwls05-sasc,rand8,yosys abc -dff -D 1,0.374,0,EQ,116,OK
+iwls05-sasc,rand8,yosys abc9 -dff,0.572,0,EQ,116,OK
+iwls05-ss_pcm,zero,yosys abc -dff,0.283,0,EQ,87,OK
+iwls05-ss_pcm,zero,yosys abc -dff -D 1,0.245,0,EQ,87,OK
+iwls05-ss_pcm,zero,yosys abc9 -dff,0.339,0,EQ,87,OK
+iwls05-ss_pcm,rand1,yosys abc -dff,0.217,0,EQ,87,OK
+iwls05-ss_pcm,rand1,yosys abc -dff -D 1,0.193,0,EQ,87,OK
+iwls05-ss_pcm,rand1,yosys abc9 -dff,0.38,0,EQ,87,OK
+iwls05-ss_pcm,rand2,yosys abc -dff,0.187,0,EQ,87,OK
+iwls05-ss_pcm,rand2,yosys abc -dff -D 1,0.18,0,EQ,87,OK
+iwls05-ss_pcm,rand2,yosys abc9 -dff,0.345,0,EQ,87,OK
+iwls05-ss_pcm,rand3,yosys abc -dff,0.231,0,EQ,87,OK
+iwls05-ss_pcm,rand3,yosys abc -dff -D 1,0.202,0,EQ,87,OK
+iwls05-ss_pcm,rand3,yosys abc9 -dff,0.313,0,EQ,87,OK
+iwls05-ss_pcm,rand4,yosys abc -dff,0.196,0,EQ,87,OK
+iwls05-ss_pcm,rand4,yosys abc -dff -D 1,0.231,0,EQ,87,OK
+iwls05-ss_pcm,rand4,yosys abc9 -dff,0.288,0,EQ,87,OK
+iwls05-ss_pcm,rand5,yosys abc -dff,0.193,0,EQ,87,OK
+iwls05-ss_pcm,rand5,yosys abc -dff -D 1,0.141,0,EQ,87,OK
+iwls05-ss_pcm,rand5,yosys abc9 -dff,0.325,0,EQ,87,OK
+iwls05-ss_pcm,rand6,yosys abc -dff,0.263,0,EQ,87,OK
+iwls05-ss_pcm,rand6,yosys abc -dff -D 1,0.194,0,EQ,87,OK
+iwls05-ss_pcm,rand6,yosys abc9 -dff,0.277,0,EQ,87,OK
+iwls05-ss_pcm,rand7,yosys abc -dff,0.195,0,EQ,87,OK
+iwls05-ss_pcm,rand7,yosys abc -dff -D 1,0.19,0,EQ,87,OK
+iwls05-ss_pcm,rand7,yosys abc9 -dff,0.288,0,EQ,87,OK
+iwls05-ss_pcm,rand8,yosys abc -dff,0.201,0,EQ,87,OK
+iwls05-ss_pcm,rand8,yosys abc -dff -D 1,0.17,0,EQ,87,OK
+iwls05-ss_pcm,rand8,yosys abc9 -dff,0.31,0,EQ,87,OK
+iwls05-usb_phy,zero,yosys abc -dff,0.26,0,EQ,98,OK
+iwls05-usb_phy,zero,yosys abc -dff -D 1,0.197,0,EQ,98,OK
+iwls05-usb_phy,zero,yosys abc9 -dff,0.313,0,EQ,98,OK
+iwls05-usb_phy,rand1,yosys abc -dff,0.258,0,EQ,98,OK
+iwls05-usb_phy,rand1,yosys abc -dff -D 1,0.228,0,EQ,98,OK
+iwls05-usb_phy,rand1,yosys abc9 -dff,0.407,0,EQ,98,OK
+iwls05-usb_phy,rand2,yosys abc -dff,0.27,0,EQ,98,OK
+iwls05-usb_phy,rand2,yosys abc -dff -D 1,0.256,0,EQ,98,OK
+iwls05-usb_phy,rand2,yosys abc9 -dff,0.291,0,EQ,98,OK
+iwls05-usb_phy,rand3,yosys abc -dff,0.221,0,EQ,98,OK
+iwls05-usb_phy,rand3,yosys abc -dff -D 1,0.224,0,EQ,98,OK
+iwls05-usb_phy,rand3,yosys abc9 -dff,0.336,0,EQ,98,OK
+iwls05-usb_phy,rand4,yosys abc -dff,0.222,0,EQ,98,OK
+iwls05-usb_phy,rand4,yosys abc -dff -D 1,0.198,0,EQ,98,OK
+iwls05-usb_phy,rand4,yosys abc9 -dff,0.348,0,EQ,98,OK
+iwls05-usb_phy,rand5,yosys abc -dff,0.215,0,EQ,98,OK
+iwls05-usb_phy,rand5,yosys abc -dff -D 1,0.209,0,EQ,98,OK
+iwls05-usb_phy,rand5,yosys abc9 -dff,0.264,0,EQ,98,OK
+iwls05-usb_phy,rand6,yosys abc -dff,0.203,0,EQ,98,OK
+iwls05-usb_phy,rand6,yosys abc -dff -D 1,0.185,0,EQ,98,OK
+iwls05-usb_phy,rand6,yosys abc9 -dff,0.321,0,EQ,98,OK
+iwls05-usb_phy,rand7,yosys abc -dff,0.268,0,EQ,98,OK
+iwls05-usb_phy,rand7,yosys abc -dff -D 1,0.272,0,EQ,98,OK
+iwls05-usb_phy,rand7,yosys abc9 -dff,0.304,0,EQ,98,OK
+iwls05-usb_phy,rand8,yosys abc -dff,0.239,0,EQ,98,OK
+iwls05-usb_phy,rand8,yosys abc -dff -D 1,0.186,0,EQ,98,OK
+iwls05-usb_phy,rand8,yosys abc9 -dff,0.327,0,EQ,98,OK
+iwls05-simple_spi,zero,yosys abc -dff,0.26,0,EQ,131,OK
+iwls05-simple_spi,zero,yosys abc -dff -D 1,0.277,0,EQ,131,OK
+iwls05-simple_spi,zero,yosys abc9 -dff,0.63,0,EQ,131,OK
+iwls05-simple_spi,rand1,yosys abc -dff,0.335,0,EQ,131,OK
+iwls05-simple_spi,rand1,yosys abc -dff -D 1,0.321,0,EQ,131,OK
+iwls05-simple_spi,rand1,yosys abc9 -dff,0.634,0,EQ,131,OK
+iwls05-simple_spi,rand2,yosys abc -dff,0.334,0,EQ,131,OK
+iwls05-simple_spi,rand2,yosys abc -dff -D 1,0.325,0,EQ,131,OK
+iwls05-simple_spi,rand2,yosys abc9 -dff,0.571,0,EQ,131,OK
+iwls05-simple_spi,rand3,yosys abc -dff,0.29,0,EQ,131,OK
+iwls05-simple_spi,rand3,yosys abc -dff -D 1,0.348,0,EQ,131,OK
+iwls05-simple_spi,rand3,yosys abc9 -dff,0.663,0,EQ,131,OK
+iwls05-simple_spi,rand4,yosys abc -dff,0.35,0,EQ,131,OK
+iwls05-simple_spi,rand4,yosys abc -dff -D 1,0.369,0,EQ,131,OK
+iwls05-simple_spi,rand4,yosys abc9 -dff,0.59,0,EQ,131,OK
+iwls05-simple_spi,rand5,yosys abc -dff,0.396,0,EQ,131,OK
+iwls05-simple_spi,rand5,yosys abc -dff -D 1,0.308,0,EQ,131,OK
+iwls05-simple_spi,rand5,yosys abc9 -dff,0.577,0,EQ,131,OK
+iwls05-simple_spi,rand6,yosys abc -dff,0.441,0,EQ,131,OK
+iwls05-simple_spi,rand6,yosys abc -dff -D 1,0.286,0,EQ,131,OK
+iwls05-simple_spi,rand6,yosys abc9 -dff,0.603,0,EQ,131,OK
+iwls05-simple_spi,rand7,yosys abc -dff,0.335,0,EQ,131,OK
+iwls05-simple_spi,rand7,yosys abc -dff -D 1,0.32,0,EQ,131,OK
+iwls05-simple_spi,rand7,yosys abc9 -dff,0.627,0,EQ,131,OK
+iwls05-simple_spi,rand8,yosys abc -dff,0.336,0,EQ,131,OK
+iwls05-simple_spi,rand8,yosys abc -dff -D 1,0.285,0,EQ,131,OK
+iwls05-simple_spi,rand8,yosys abc9 -dff,0.662,0,EQ,131,OK
+iwls05-i2c,zero,yosys abc -dff,0.4,0,EQ,126,OK
+iwls05-i2c,zero,yosys abc -dff -D 1,0.348,0,EQ,126,OK
+iwls05-i2c,zero,yosys abc9 -dff,0.609,0,EQ,126,OK
+iwls05-i2c,rand1,yosys abc -dff,0.367,0,EQ,126,OK
+iwls05-i2c,rand1,yosys abc -dff -D 1,0.326,0,EQ,126,OK
+iwls05-i2c,rand1,yosys abc9 -dff,0.933,0,EQ,126,OK
+iwls05-i2c,rand2,yosys abc -dff,0.377,0,EQ,126,OK
+iwls05-i2c,rand2,yosys abc -dff -D 1,0.329,0,EQ,126,OK
+iwls05-i2c,rand2,yosys abc9 -dff,0.874,0,EQ,126,OK
+iwls05-i2c,rand3,yosys abc -dff,0.366,0,EQ,126,OK
+iwls05-i2c,rand3,yosys abc -dff -D 1,0.367,0,EQ,126,OK
+iwls05-i2c,rand3,yosys abc9 -dff,0.975,0,EQ,126,OK
+iwls05-i2c,rand4,yosys abc -dff,0.351,0,EQ,126,OK
+iwls05-i2c,rand4,yosys abc -dff -D 1,0.363,0,EQ,126,OK
+iwls05-i2c,rand4,yosys abc9 -dff,0.737,0,EQ,126,OK
+iwls05-i2c,rand5,yosys abc -dff,0.361,0,EQ,126,OK
+iwls05-i2c,rand5,yosys abc -dff -D 1,0.39,0,EQ,126,OK
+iwls05-i2c,rand5,yosys abc9 -dff,0.81,0,EQ,126,OK
+iwls05-i2c,rand6,yosys abc -dff,0.452,0,EQ,126,OK
+iwls05-i2c,rand6,yosys abc -dff -D 1,0.435,0,EQ,126,OK
+iwls05-i2c,rand6,yosys abc9 -dff,0.875,0,EQ,126,OK
+iwls05-i2c,rand7,yosys abc -dff,0.562,0,EQ,126,OK
+iwls05-i2c,rand7,yosys abc -dff -D 1,0.572,0,EQ,126,OK
+iwls05-i2c,rand7,yosys abc9 -dff,0.99,0,EQ,126,OK
+iwls05-i2c,rand8,yosys abc -dff,0.375,0,EQ,126,OK
+iwls05-i2c,rand8,yosys abc -dff -D 1,0.354,0,EQ,126,OK
+iwls05-i2c,rand8,yosys abc9 -dff,0.684,0,EQ,126,OK
+iwls05-spi,zero,yosys abc -dff,1.148,0,EQ,229,OK
+iwls05-spi,zero,yosys abc -dff -D 1,1.045,0,EQ,229,OK
+iwls05-spi,zero,yosys abc9 -dff,2.241,0,EQ,229,OK
+iwls05-spi,rand1,yosys abc -dff,0.989,0,EQ,229,OK
+iwls05-spi,rand1,yosys abc -dff -D 1,1.001,0,EQ,229,OK
+iwls05-spi,rand1,yosys abc9 -dff,2.131,0,EQ,229,OK
+iwls05-spi,rand2,yosys abc -dff,0.995,0,EQ,229,OK
+iwls05-spi,rand2,yosys abc -dff -D 1,0.982,0,EQ,229,OK
+iwls05-spi,rand2,yosys abc9 -dff,2.194,0,EQ,229,OK
+iwls05-spi,rand3,yosys abc -dff,1.149,0,EQ,229,OK
+iwls05-spi,rand3,yosys abc -dff -D 1,1.266,0,EQ,229,OK
+iwls05-spi,rand3,yosys abc9 -dff,2.128,0,EQ,229,OK
+iwls05-spi,rand4,yosys abc -dff,0.984,0,EQ,229,OK
+iwls05-spi,rand4,yosys abc -dff -D 1,1.126,0,EQ,229,OK
+iwls05-spi,rand4,yosys abc9 -dff,2.053,0,EQ,229,OK
+iwls05-spi,rand5,yosys abc -dff,1.078,0,EQ,229,OK
+iwls05-spi,rand5,yosys abc -dff -D 1,1.069,0,EQ,229,OK
+iwls05-spi,rand5,yosys abc9 -dff,2.06,0,EQ,229,OK
+iwls05-spi,rand6,yosys abc -dff,1.1,0,EQ,229,OK
+iwls05-spi,rand6,yosys abc -dff -D 1,1.045,0,EQ,229,OK
+iwls05-spi,rand6,yosys abc9 -dff,2.258,0,EQ,229,OK
+iwls05-spi,rand7,yosys abc -dff,1.006,0,EQ,229,OK
+iwls05-spi,rand7,yosys abc -dff -D 1,1.011,0,EQ,229,OK
+iwls05-spi,rand7,yosys abc9 -dff,1.892,0,EQ,229,OK
+iwls05-spi,rand8,yosys abc -dff,1.154,0,EQ,229,OK
+iwls05-spi,rand8,yosys abc -dff -D 1,1.038,0,EQ,229,OK
+iwls05-spi,rand8,yosys abc9 -dff,2.18,0,EQ,229,OK
+iwls05-tv80,zero,yosys abc -dff,3.07,0,EQ,347,OK
+iwls05-tv80,zero,yosys abc -dff -D 1,3.062,0,EQ,347,OK
+iwls05-tv80,zero,yosys abc9 -dff,5.488,0,EQ,347,OK
+iwls05-tv80,rand1,yosys abc -dff,3.537,0,EQ,347,OK
+iwls05-tv80,rand1,yosys abc -dff -D 1,3.211,0,EQ,347,OK
+iwls05-tv80,rand1,yosys abc9 -dff,5.526,0,EQ,347,OK
+iwls05-tv80,rand2,yosys abc -dff,3.312,0,EQ,347,OK
+iwls05-tv80,rand2,yosys abc -dff -D 1,3.152,0,EQ,347,OK
+iwls05-tv80,rand2,yosys abc9 -dff,5.82,0,EQ,347,OK
+iwls05-tv80,rand3,yosys abc -dff,3.223,0,EQ,347,OK
+iwls05-tv80,rand3,yosys abc -dff -D 1,3.117,0,EQ,347,OK
+iwls05-tv80,rand3,yosys abc9 -dff,5.713,0,EQ,347,OK
+iwls05-tv80,rand4,yosys abc -dff,3.015,0,EQ,347,OK
+iwls05-tv80,rand4,yosys abc -dff -D 1,3.351,0,EQ,347,OK
+iwls05-tv80,rand4,yosys abc9 -dff,6.063,0,EQ,347,OK
+iwls05-tv80,rand5,yosys abc -dff,3.136,0,EQ,347,OK
+iwls05-tv80,rand5,yosys abc -dff -D 1,3.089,0,EQ,347,OK
+iwls05-tv80,rand5,yosys abc9 -dff,6.153,0,EQ,347,OK
+iwls05-tv80,rand6,yosys abc -dff,3.095,0,EQ,347,OK
+iwls05-tv80,rand6,yosys abc -dff -D 1,3.249,0,EQ,347,OK
+iwls05-tv80,rand6,yosys abc9 -dff,5.66,0,EQ,347,OK
+iwls05-tv80,rand7,yosys abc -dff,3.349,0,EQ,347,OK
+iwls05-tv80,rand7,yosys abc -dff -D 1,3.384,0,EQ,347,OK
+iwls05-tv80,rand7,yosys abc9 -dff,6.064,0,EQ,347,OK
+iwls05-tv80,rand8,yosys abc -dff,3.459,0,EQ,347,OK
+iwls05-tv80,rand8,yosys abc -dff -D 1,3.215,0,EQ,347,OK
+iwls05-tv80,rand8,yosys abc9 -dff,6.291,0,EQ,347,OK
+iwls05-wb_dma,zero,yosys abc -dff,1.279,0,EQ,521,OK
+iwls05-wb_dma,zero,yosys abc -dff -D 1,1.087,0,EQ,521,OK
+iwls05-wb_dma,zero,yosys abc9 -dff,2.067,0,EQ,521,OK
+iwls05-wb_dma,rand1,yosys abc -dff,1.172,0,EQ,521,OK
+iwls05-wb_dma,rand1,yosys abc -dff -D 1,1.158,0,EQ,521,OK
+iwls05-wb_dma,rand1,yosys abc9 -dff,2.39,0,EQ,521,OK
+iwls05-wb_dma,rand2,yosys abc -dff,1.192,0,EQ,521,OK
+iwls05-wb_dma,rand2,yosys abc -dff -D 1,1.401,0,EQ,521,OK
+iwls05-wb_dma,rand2,yosys abc9 -dff,2.526,0,EQ,521,OK
+iwls05-wb_dma,rand3,yosys abc -dff,1.189,0,EQ,521,OK
+iwls05-wb_dma,rand3,yosys abc -dff -D 1,1.195,0,EQ,521,OK
+iwls05-wb_dma,rand3,yosys abc9 -dff,2.714,0,EQ,521,OK
+iwls05-wb_dma,rand4,yosys abc -dff,1.52,0,EQ,521,OK
+iwls05-wb_dma,rand4,yosys abc -dff -D 1,1.314,0,EQ,521,OK
+iwls05-wb_dma,rand4,yosys abc9 -dff,2.397,0,EQ,521,OK
+iwls05-wb_dma,rand5,yosys abc -dff,1.277,0,EQ,521,OK
+iwls05-wb_dma,rand5,yosys abc -dff -D 1,1.309,0,EQ,521,OK
+iwls05-wb_dma,rand5,yosys abc9 -dff,2.449,0,EQ,521,OK
+iwls05-wb_dma,rand6,yosys abc -dff,1.329,0,EQ,521,OK
+iwls05-wb_dma,rand6,yosys abc -dff -D 1,1.209,0,EQ,521,OK
+iwls05-wb_dma,rand6,yosys abc9 -dff,2.055,0,EQ,521,OK
+iwls05-wb_dma,rand7,yosys abc -dff,1.272,0,EQ,521,OK
+iwls05-wb_dma,rand7,yosys abc -dff -D 1,1.253,0,EQ,521,OK
+iwls05-wb_dma,rand7,yosys abc9 -dff,2.275,0,EQ,521,OK
+iwls05-wb_dma,rand8,yosys abc -dff,1.126,0,EQ,521,OK
+iwls05-wb_dma,rand8,yosys abc -dff -D 1,1.134,0,EQ,521,OK
+iwls05-wb_dma,rand8,yosys abc9 -dff,2.315,0,EQ,521,OK
+iwls05-aes_core,zero,yosys abc -dff,5.761,0,EQ,562,OK
+iwls05-aes_core,zero,yosys abc -dff -D 1,5.511,0,EQ,562,OK
+iwls05-aes_core,zero,yosys abc9 -dff,8.408,0,EQ,562,OK
+iwls05-aes_core,rand1,yosys abc -dff,5.329,0,EQ,562,OK
+iwls05-aes_core,rand1,yosys abc -dff -D 1,5.19,0,EQ,562,OK
+iwls05-aes_core,rand1,yosys abc9 -dff,9.22,0,EQ,562,OK
+iwls05-aes_core,rand2,yosys abc -dff,6.034,0,EQ,562,OK
+iwls05-aes_core,rand2,yosys abc -dff -D 1,5.788,0,EQ,562,OK
+iwls05-aes_core,rand2,yosys abc9 -dff,8.903,0,EQ,562,OK
+iwls05-aes_core,rand3,yosys abc -dff,5.26,0,EQ,562,OK
+iwls05-aes_core,rand3,yosys abc -dff -D 1,5.669,0,EQ,562,OK
+iwls05-aes_core,rand3,yosys abc9 -dff,8.589,0,EQ,562,OK
+iwls05-aes_core,rand4,yosys abc -dff,5.068,0,EQ,562,OK
+iwls05-aes_core,rand4,yosys abc -dff -D 1,4.905,0,EQ,562,OK
+iwls05-aes_core,rand4,yosys abc9 -dff,9.049,0,EQ,562,OK
+iwls05-aes_core,rand5,yosys abc -dff,5.459,0,EQ,562,OK
+iwls05-aes_core,rand5,yosys abc -dff -D 1,5.469,0,EQ,562,OK
+iwls05-aes_core,rand5,yosys abc9 -dff,8.829,0,EQ,562,OK
+iwls05-aes_core,rand6,yosys abc -dff,5.689,0,EQ,562,OK
+iwls05-aes_core,rand6,yosys abc -dff -D 1,5.362,0,EQ,562,OK
+iwls05-aes_core,rand6,yosys abc9 -dff,8.655,0,EQ,562,OK
+iwls05-aes_core,rand7,yosys abc -dff,5.241,0,EQ,562,OK
+iwls05-aes_core,rand7,yosys abc -dff -D 1,5.332,0,EQ,562,OK
+iwls05-aes_core,rand7,yosys abc9 -dff,9.635,0,EQ,562,OK
+iwls05-aes_core,rand8,yosys abc -dff,5.734,0,EQ,562,OK
+iwls05-aes_core,rand8,yosys abc -dff -D 1,5.506,0,EQ,562,OK
+iwls05-aes_core,rand8,yosys abc9 -dff,8.9,0,EQ,562,OK
+iwls05-mem_ctrl,zero,yosys abc -dff,3.24,0,EQ,1083,OK
+iwls05-mem_ctrl,zero,yosys abc -dff -D 1,3.151,0,EQ,1083,OK
+iwls05-mem_ctrl,zero,yosys abc9 -dff,6.14,0,EQ,1083,OK
+iwls05-mem_ctrl,rand1,yosys abc -dff,3.183,0,EQ,1083,OK
+iwls05-mem_ctrl,rand1,yosys abc -dff -D 1,2.819,0,EQ,1083,OK
+iwls05-mem_ctrl,rand1,yosys abc9 -dff,6.159,0,EQ,1083,OK
+iwls05-mem_ctrl,rand2,yosys abc -dff,3.512,0,EQ,1083,OK
+iwls05-mem_ctrl,rand2,yosys abc -dff -D 1,2.923,0,EQ,1083,OK
+iwls05-mem_ctrl,rand2,yosys abc9 -dff,6.261,0,EQ,1083,OK
+iwls05-mem_ctrl,rand3,yosys abc -dff,3.121,0,EQ,1083,OK
+iwls05-mem_ctrl,rand3,yosys abc -dff -D 1,3.163,0,EQ,1083,OK
+iwls05-mem_ctrl,rand3,yosys abc9 -dff,6.242,0,EQ,1083,OK
+iwls05-mem_ctrl,rand4,yosys abc -dff,3.086,0,EQ,1083,OK
+iwls05-mem_ctrl,rand4,yosys abc -dff -D 1,2.936,0,EQ,1083,OK
+iwls05-mem_ctrl,rand4,yosys abc9 -dff,6.215,0,EQ,1083,OK
+iwls05-mem_ctrl,rand5,yosys abc -dff,3.074,0,EQ,1083,OK
+iwls05-mem_ctrl,rand5,yosys abc -dff -D 1,3.266,0,EQ,1083,OK
+iwls05-mem_ctrl,rand5,yosys abc9 -dff,6.206,0,EQ,1083,OK
+iwls05-mem_ctrl,rand6,yosys abc -dff,2.919,0,EQ,1083,OK
+iwls05-mem_ctrl,rand6,yosys abc -dff -D 1,3.253,0,EQ,1083,OK
+iwls05-mem_ctrl,rand6,yosys abc9 -dff,6.57,0,EQ,1083,OK
+iwls05-mem_ctrl,rand7,yosys abc -dff,2.89,0,EQ,1083,OK
+iwls05-mem_ctrl,rand7,yosys abc -dff -D 1,2.991,0,EQ,1083,OK
+iwls05-mem_ctrl,rand7,yosys abc9 -dff,5.979,0,EQ,1083,OK
+iwls05-mem_ctrl,rand8,yosys abc -dff,3.42,0,EQ,1083,OK
+iwls05-mem_ctrl,rand8,yosys abc -dff -D 1,3.234,0,EQ,1083,OK
+iwls05-mem_ctrl,rand8,yosys abc9 -dff,6.283,0,EQ,1083,OK
+iwls05-ac97_ctrl,zero,yosys abc -dff,2.701,0,EQ,2211,OK
+iwls05-ac97_ctrl,zero,yosys abc -dff -D 1,2.594,0,EQ,2211,OK
+iwls05-ac97_ctrl,zero,yosys abc9 -dff,5.303,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand1,yosys abc -dff,2.299,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand1,yosys abc -dff -D 1,2.303,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand1,yosys abc9 -dff,5.873,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand2,yosys abc -dff,2.674,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand2,yosys abc -dff -D 1,2.631,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand2,yosys abc9 -dff,5.784,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand3,yosys abc -dff,2.396,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand3,yosys abc -dff -D 1,2.418,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand3,yosys abc9 -dff,5.458,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand4,yosys abc -dff,2.613,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand4,yosys abc -dff -D 1,2.114,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand4,yosys abc9 -dff,6.405,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand5,yosys abc -dff,2.137,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand5,yosys abc -dff -D 1,2.269,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand5,yosys abc9 -dff,5.771,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand6,yosys abc -dff,2.34,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand6,yosys abc -dff -D 1,2.345,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand6,yosys abc9 -dff,5.715,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand7,yosys abc -dff,2.268,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand7,yosys abc -dff -D 1,2.449,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand7,yosys abc9 -dff,6.12,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand8,yosys abc -dff,2.283,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand8,yosys abc -dff -D 1,3.032,0,EQ,2211,OK
+iwls05-ac97_ctrl,rand8,yosys abc9 -dff,5.899,0,EQ,2211,OK
+iwls05-pci,zero,yosys abc -dff,6.768,0,TIMEOUT,3229,OK
+iwls05-pci,zero,yosys abc -dff -D 1,6.453,0,TIMEOUT,3229,OK
+iwls05-pci,zero,yosys abc9 -dff,14.693,0,TIMEOUT,3229,OK
+iwls05-pci,rand1,yosys abc -dff,6.643,0,EQ,3229,OK
+iwls05-pci,rand1,yosys abc -dff -D 1,6.805,0,EQ,3229,OK
+iwls05-pci,rand1,yosys abc9 -dff,16.776,0,EQ,3229,OK
+iwls05-pci,rand2,yosys abc -dff,6.094,0,EQ,3229,OK
+iwls05-pci,rand2,yosys abc -dff -D 1,6.603,0,EQ,3229,OK
+iwls05-pci,rand2,yosys abc9 -dff,16.334,0,EQ,3229,OK
+iwls05-pci,rand3,yosys abc -dff,6.793,0,EQ,3229,OK
+iwls05-pci,rand3,yosys abc -dff -D 1,6.342,0,EQ,3229,OK
+iwls05-pci,rand3,yosys abc9 -dff,15.772,0,EQ,3229,OK
+iwls05-pci,rand4,yosys abc -dff,6.485,0,EQ,3229,OK
+iwls05-pci,rand4,yosys abc -dff -D 1,6.538,0,EQ,3229,OK
+iwls05-pci,rand4,yosys abc9 -dff,14.471,0,EQ,3229,OK
+iwls05-pci,rand5,yosys abc -dff,7.143,0,EQ,3229,OK
+iwls05-pci,rand5,yosys abc -dff -D 1,7.79,0,EQ,3229,OK
+iwls05-pci,rand5,yosys abc9 -dff,15.752,0,EQ,3229,OK
+iwls05-pci,rand6,yosys abc -dff,7.512,0,EQ,3229,OK
+iwls05-pci,rand6,yosys abc -dff -D 1,7.136,0,EQ,3229,OK
+iwls05-pci,rand6,yosys abc9 -dff,15.873,0,EQ,3229,OK
+iwls05-pci,rand7,yosys abc -dff,7.275,0,EQ,3229,OK
+iwls05-pci,rand7,yosys abc -dff -D 1,7.159,0,EQ,3229,OK
+iwls05-pci,rand7,yosys abc9 -dff,13.96,0,EQ,3229,OK
+iwls05-pci,rand8,yosys abc -dff,6.449,0,EQ,3229,OK
+iwls05-pci,rand8,yosys abc -dff -D 1,5.61,0,EQ,3229,OK
+iwls05-pci,rand8,yosys abc9 -dff,14.385,0,EQ,3229,OK
+iwls05-wb_conmax,zero,yosys abc -dff,10.276,0,EQ,770,OK
+iwls05-wb_conmax,zero,yosys abc -dff -D 1,9.213,0,EQ,770,OK
+iwls05-wb_conmax,zero,yosys abc9 -dff,19.981,0,TIMEOUT,770,OK
+iwls05-wb_conmax,rand1,yosys abc -dff,9.961,0,EQ,770,OK
+iwls05-wb_conmax,rand1,yosys abc -dff -D 1,10.024,0,EQ,770,OK
+iwls05-wb_conmax,rand1,yosys abc9 -dff,19.895,0,TIMEOUT,770,OK
+iwls05-wb_conmax,rand2,yosys abc -dff,9.997,0,EQ,770,OK
+iwls05-wb_conmax,rand2,yosys abc -dff -D 1,9.585,0,EQ,770,OK
+iwls05-wb_conmax,rand2,yosys abc9 -dff,19.897,0,TIMEOUT,770,OK
+iwls05-wb_conmax,rand3,yosys abc -dff,9.261,0,EQ,770,OK
+iwls05-wb_conmax,rand3,yosys abc -dff -D 1,9.43,0,EQ,770,OK
+iwls05-wb_conmax,rand3,yosys abc9 -dff,19.076,0,TIMEOUT,770,OK
+iwls05-wb_conmax,rand4,yosys abc -dff,8.984,0,EQ,770,OK
+iwls05-wb_conmax,rand4,yosys abc -dff -D 1,9.262,0,EQ,770,OK
+iwls05-wb_conmax,rand4,yosys abc9 -dff,20.84,0,TIMEOUT,770,OK
+iwls05-wb_conmax,rand5,yosys abc -dff,8.767,0,EQ,770,OK
+iwls05-wb_conmax,rand5,yosys abc -dff -D 1,8.973,0,EQ,770,OK
+iwls05-wb_conmax,rand5,yosys abc9 -dff,20.224,0,TIMEOUT,770,OK
+iwls05-wb_conmax,rand6,yosys abc -dff,9.302,0,EQ,770,OK
+iwls05-wb_conmax,rand6,yosys abc -dff -D 1,9.079,0,EQ,770,OK
+iwls05-wb_conmax,rand6,yosys abc9 -dff,19.948,0,TIMEOUT,770,OK
+iwls05-wb_conmax,rand7,yosys abc -dff,8.708,0,EQ,770,OK
+iwls05-wb_conmax,rand7,yosys abc -dff -D 1,8.387,0,EQ,770,OK
+iwls05-wb_conmax,rand7,yosys abc9 -dff,20.04,0,TIMEOUT,770,OK
+iwls05-wb_conmax,rand8,yosys abc -dff,9.144,0,EQ,770,OK
+iwls05-wb_conmax,rand8,yosys abc -dff -D 1,9.257,0,EQ,770,OK
+iwls05-wb_conmax,rand8,yosys abc9 -dff,19.414,0,EQ,770,OK
+iwls05-ethernet,zero,yosys abc -dff,23.445,0,TIMEOUT,10544,OK
+iwls05-ethernet,zero,yosys abc -dff -D 1,23.71,0,TIMEOUT,10544,OK
+iwls05-ethernet,zero,yosys abc9 -dff,84.799,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand1,yosys abc -dff,22.989,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand1,yosys abc -dff -D 1,23.952,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand1,yosys abc9 -dff,87.45,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand2,yosys abc -dff,23.341,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand2,yosys abc -dff -D 1,23.765,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand2,yosys abc9 -dff,88.356,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand3,yosys abc -dff,22.611,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand3,yosys abc -dff -D 1,23.3,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand3,yosys abc9 -dff,83.233,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand4,yosys abc -dff,23.69,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand4,yosys abc -dff -D 1,22.34,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand4,yosys abc9 -dff,88.034,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand5,yosys abc -dff,24.31,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand5,yosys abc -dff -D 1,24.917,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand5,yosys abc9 -dff,87.143,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand6,yosys abc -dff,25.213,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand6,yosys abc -dff -D 1,23.593,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand6,yosys abc9 -dff,90.621,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand7,yosys abc -dff,24.832,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand7,yosys abc -dff -D 1,23.66,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand7,yosys abc9 -dff,86.293,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand8,yosys abc -dff,24.433,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand8,yosys abc -dff -D 1,24.254,0,TIMEOUT,10544,OK
+iwls05-ethernet,rand8,yosys abc9 -dff,87.52,0,TIMEOUT,10544,OK
+iscas99-b19,zero,yosys abc -dff,54.948,0,EQ,6542,OK
+iscas99-b19,zero,yosys abc -dff -D 1,51.447,0,EQ,6542,OK
+iscas99-b19,zero,yosys abc9 -dff,538.291,0,TIMEOUT,6542,OK
+iscas99-b19,rand1,yosys abc -dff,53.426,0,TIMEOUT,6542,OK
+iscas99-b19,rand1,yosys abc -dff -D 1,54.078,0,TIMEOUT,6542,OK
+iscas99-b19,rand1,yosys abc9 -dff,526.948,0,TIMEOUT,6542,OK
+iscas99-b19,rand2,yosys abc -dff,55.352,0,TIMEOUT,6542,OK
+iscas99-b19,rand2,yosys abc -dff -D 1,55.818,0,TIMEOUT,6542,OK
+iscas99-b19,rand2,yosys abc9 -dff,527.029,0,TIMEOUT,6542,OK
+iscas99-b19,rand3,yosys abc -dff,55.258,0,TIMEOUT,6542,OK
+iscas99-b19,rand3,yosys abc -dff -D 1,53.143,0,TIMEOUT,6542,OK
+iscas99-b19,rand3,yosys abc9 -dff,522.747,0,TIMEOUT,6542,OK
+iscas99-b19,rand4,yosys abc -dff,54.213,0,TIMEOUT,6542,OK
+iscas99-b19,rand4,yosys abc -dff -D 1,55.519,0,TIMEOUT,6542,OK
+iscas99-b19,rand4,yosys abc9 -dff,515.423,0,TIMEOUT,6542,OK
+iscas99-b19,rand5,yosys abc -dff,54.285,0,TIMEOUT,6542,OK
+iscas99-b19,rand5,yosys abc -dff -D 1,54.522,0,TIMEOUT,6542,OK
+iscas99-b19,rand5,yosys abc9 -dff,529.366,0,TIMEOUT,6542,OK
+iscas99-b19,rand6,yosys abc -dff,53.614,0,TIMEOUT,6542,OK
+iscas99-b19,rand6,yosys abc -dff -D 1,53.602,0,TIMEOUT,6542,OK
+iscas99-b19,rand6,yosys abc9 -dff,472.256,0,TIMEOUT,6542,OK
+iscas99-b19,rand7,yosys abc -dff,51.671,0,TIMEOUT,6542,OK
+iscas99-b19,rand7,yosys abc -dff -D 1,49.082,0,TIMEOUT,6542,OK
+iscas99-b19,rand7,yosys abc9 -dff,387.752,0,TIMEOUT,6542,OK
+iscas99-b19,rand8,yosys abc -dff,48.255,0,TIMEOUT,6542,OK
+iscas99-b19,rand8,yosys abc -dff -D 1,47.929,0,TIMEOUT,6542,OK
+iscas99-b19,rand8,yosys abc9 -dff,356.755,0,TIMEOUT,6542,OK

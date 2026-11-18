@@ -1,0 +1,16 @@
+\centering
+\caption{RQ5: the reset-agnostic rule set on 60 instances (one per circuit, random reset state). False merges: simulation from reset finds an e-class whose members differ; rejected and accepted: verdict of the checker.}
+\label{tab:agnostic}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrr}
+\toprule
+extracted circuit (SEC) & runs & false merges & rejected & accepted \\
+\midrule
+inequivalent & 34 & 34 & 34 & 0 \\
+undecided & 1 & 1 & 1 & 0 \\
+equivalent & 25 & 21 & 9 & 16 \\
+\midrule
+total & 60 & 56 & 44 & 16 \\
+\bottomrule
+\end{tabular}

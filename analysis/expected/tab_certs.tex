@@ -1,0 +1,17 @@
+\centering
+\caption{RQ4: certificate checking time in seconds (totals over the rounds of a run), and median number of steps and size of the certificates. All are accepted.}
+\label{tab:certs}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+certificates & count & median & 90th pct. & max & $>600$\,s & steps & MB & max MB \\
+\midrule
+all results & 1295 & 1.29 & 7.67 & 4119 & 16 & 30{,}438 & 2.8 & 39.9 \\
+\quad decided by SEC & 1253 & 1.26 & 5.11 & 4119 & 11 & 29{,}581 & 2.8 & 39.9 \\
+\quad undecided by SEC & 42 & 4.92 & 1470 & 1914 & 5 & 45{,}761 & 6.8 & 25.6 \\
+\quad main configuration & 120 & 1.93 & 23.4 & 4034 & 4 & 46{,}058 & 3.8 & 33.3 \\
+\midrule
+\texttt{dc2} certificates, first run & 2781 & 0.16 & 14.1 & 3597 & 91 & n/a & n/a & n/a \\
+\bottomrule
+\end{tabular}

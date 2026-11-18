@@ -1,0 +1,26 @@
+\centering
+\caption{The rule library: 12 combinational rules, 11 register rules, and the seven register rules of the reset-agnostic set. $D$ is the register depth; check is the result of the $D{+}1$ checks of Lemma~\ref{lem:rules}.}
+\label{tab:rules}
+\footnotesize
+\setlength{\tabcolsep}{4.6pt}
+\begin{tabular}{llllc@{\hspace{24pt}}llllc}
+\toprule
+rule & left side & right side & $D$ & check & rule & left side & right side & $D$ & check \\
+\midrule
+\textsf{comm} & $a\wedge b$ & $b\wedge a$ & 0 & valid & \textsf{bwd-0} & $\mathsf{r}_{0}(a\wedge b)$ & $\mathsf{r}_{0}(a)\wedge \mathsf{r}_{0}(b)$ & 1 & valid \\
+\textsf{assoc-l} & $a\wedge (b\wedge c)$ & $(a\wedge b)\wedge c$ & 0 & valid & \textsf{bwd-1} & $\mathsf{r}_{1}(a\wedge b)$ & $\mathsf{r}_{1}(a)\wedge \mathsf{r}_{1}(b)$ & 1 & valid \\
+\textsf{assoc-r} & $(a\wedge b)\wedge c$ & $a\wedge (b\wedge c)$ & 0 & valid & \textsf{not-r0} & $\neg \mathsf{r}_{0}(a)$ & $\mathsf{r}_{1}(\neg a)$ & 1 & valid \\
+\textsf{dneg} & $\neg \neg a$ & $a$ & 0 & valid & \textsf{not-r1} & $\neg \mathsf{r}_{1}(a)$ & $\mathsf{r}_{0}(\neg a)$ & 1 & valid \\
+\textsf{idem} & $a\wedge a$ & $a$ & 0 & valid & \textsf{r1-not} & $\mathsf{r}_{1}(\neg a)$ & $\neg \mathsf{r}_{0}(a)$ & 1 & valid \\
+\textsf{contra} & $a\wedge \neg a$ & $0$ & 0 & valid & \textsf{r0-not} & $\mathsf{r}_{0}(\neg a)$ & $\neg \mathsf{r}_{1}(a)$ & 1 & valid \\
+\textsf{zero} & $a\wedge 0$ & $0$ & 0 & valid & \textsf{r0-c0} & $\mathsf{r}_{0}(0)$ & $0$ & 1 & valid \\
+\textsf{one} & $a\wedge \neg 0$ & $a$ & 0 & valid & \textsf{r1-c1} & $\mathsf{r}_{1}(\neg 0)$ & $\neg 0$ & 1 & valid \\
+\textsf{absorb} & $a\wedge \neg (\neg a\wedge b)$ & $a$ & 0 & valid & \multicolumn{5}{@{}l}{\emph{reset-agnostic set (RQ5): always initial value 0}} \\
+\textsf{absorb-neg} & $a\wedge \neg (a\wedge b)$ & $a\wedge \neg b$ & 0 & valid & \textsf{ag-fwd-00} & $\mathsf{r}_{0}(a)\wedge \mathsf{r}_{0}(b)$ & $\mathsf{r}_{0}(a\wedge b)$ & 1 & valid \\
+\textsf{factor} & $\neg (\neg (a\wedge b)\wedge \neg (a\wedge c))$ & $a\wedge \neg (\neg b\wedge \neg c)$ & 0 & valid & \textsf{ag-fwd-01} & $\mathsf{r}_{0}(a)\wedge \mathsf{r}_{1}(b)$ & $\mathsf{r}_{0}(a\wedge b)$ & 1 & valid \\
+\textsf{distrib} & $a\wedge \neg (\neg b\wedge \neg c)$ & $\neg (\neg (a\wedge b)\wedge \neg (a\wedge c))$ & 0 & valid & \textsf{ag-fwd-11} & $\mathsf{r}_{1}(a)\wedge \mathsf{r}_{1}(b)$ & $\mathsf{r}_{0}(a\wedge b)$ & 1 & \textbf{invalid} \\
+\textsf{fwd-00} & $\mathsf{r}_{0}(a)\wedge \mathsf{r}_{0}(b)$ & $\mathsf{r}_{0}(a\wedge b)$ & 1 & valid & \textsf{ag-bwd-0} & $\mathsf{r}_{0}(a\wedge b)$ & $\mathsf{r}_{0}(a)\wedge \mathsf{r}_{0}(b)$ & 1 & valid \\
+\textsf{fwd-01} & $\mathsf{r}_{0}(a)\wedge \mathsf{r}_{1}(b)$ & $\mathsf{r}_{0}(a\wedge b)$ & 1 & valid & \textsf{ag-bwd-1} & $\mathsf{r}_{1}(a\wedge b)$ & $\mathsf{r}_{0}(a)\wedge \mathsf{r}_{0}(b)$ & 1 & \textbf{invalid} \\
+\textsf{fwd-11} & $\mathsf{r}_{1}(a)\wedge \mathsf{r}_{1}(b)$ & $\mathsf{r}_{1}(a\wedge b)$ & 1 & valid & \textsf{ag-not-r0} & $\neg \mathsf{r}_{0}(a)$ & $\mathsf{r}_{0}(\neg a)$ & 1 & \textbf{invalid} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,16 @@
+\centering
+\caption{Clock-period bounds $T=\lfloor\varphi L\rfloor$ of the last round, with $L$ the AND depth of the input of this round and $\varphi$ in the first column, 120 instances. Met: extraction returns a circuit within the bound; infeas.: CP-SAT proves that the e-graph contains none; unknown: neither within the time limit. Paired: instances that meet the bound and have ABC's min-delay retiming flow verified; reductions are geometric means on these, relative to the input, with the generic library and with NanGate~45\,nm; faster / smaller counts the paired instances on which \sysname{} is strictly better.}
+\label{tab:period}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{llrrrrccccc}
+\toprule
+bound & rules & met & infeas. & unkn. & paired & \sysname{}: delay / area & ABC: delay / area & faster / smaller & \sysname{}, NanGate & ABC, NanGate \\
+\midrule
+$1\times$ & all rules & 120 & 0 & 0 & 108 & $-$19.6\% / $-$34.9\% & $-$24.3\% / $-$31.5\% & 41 / 86 & $-$7.9\% / $-$22.7\% & $-$12.5\% / $-$11.2\% \\
+$0.85\times$ & all rules & 69 & 47 & 4 & 65 & $-$24.0\% / $-$36.4\% & $-$25.7\% / $-$33.1\% & 35 / 48 & $-$13.7\% / $-$20.2\% & $-$15.5\% / $-$12.1\% \\
+$0.85\times$ & no retiming rules & 56 & 48 & 16 & 53 & $-$24.1\% / $-$39.6\% & $-$27.5\% / $-$36.2\% & 24 / 39 & $-$11.5\% / $-$26.4\% & $-$15.7\% / $-$17.7\% \\
+$0.7\times$ & all rules & 44 & 71 & 5 & 41 & $-$29.3\% / $-$35.0\% & $-$27.8\% / $-$31.5\% & 22 / 27 & $-$28.0\% / $-$15.5\% & $-$22.3\% / $-$8.1\% \\
+$0.7\times$ & no retiming rules & 14 & 89 & 17 & 11 & $-$19.4\% / $-$39.9\% & $-$29.9\% / $-$37.8\% & 2 / 6 & $-$6.6\% / $-$22.5\% & $-$10.7\% / $-$17.4\% \\
+\bottomrule
+\end{tabular}

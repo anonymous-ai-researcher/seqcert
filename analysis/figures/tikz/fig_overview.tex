@@ -1,0 +1,164 @@
+% Fig. 1: SeqCert overview. Compile: xelatex fig_overview.tex
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Inter}[UprightFont=*-Regular, BoldFont=*-SemiBold, ItalicFont=*-Italic,
+  BoldItalicFont=*-SemiBoldItalic, Path=/usr/share/fonts/opentype/inter/, Extension=.otf]
+\newfontfamily\mono{DejaVu Sans Mono}[Scale=0.90]
+\newfontfamily\sym{DejaVu Sans}[Scale=0.95]
+\usetikzlibrary{arrows.meta,positioning,calc,backgrounds,fit,shapes.geometric}
+\definecolor{ours}{HTML}{1F4FA8}\definecolor{oursmid}{HTML}{6C8FD6}
+\definecolor{ourslight}{HTML}{C9D7F2}\definecolor{ourspale}{HTML}{EAF0FA}
+\definecolor{bad}{HTML}{B5402F}\definecolor{badlight}{HTML}{F2CFC7}\definecolor{badpale}{HTML}{FBEDEA}
+\definecolor{slate}{HTML}{6B7385}\definecolor{slatemid}{HTML}{A9B0BE}\definecolor{slatelight}{HTML}{E9ECF1}
+\definecolor{lane}{HTML}{F1F3F6}
+\definecolor{ink}{HTML}{161A22}\definecolor{ink2}{HTML}{3D4452}\definecolor{ink3}{HTML}{6B7385}
+% notation (matches the paper: registers r_0, r_1 with initial value as index)
+\newcommand{\rz}{r\textsubscript{0}}
+\newcommand{\ro}{r\textsubscript{1}}
+\newcommand{\vi}[1]{\textit{#1}}
+\newcommand{\e}[1]{\textit{e}\textsubscript{#1}}
+\newcommand{\eqv}{{\sym ≈}}
+\newcommand{\mrg}{{\sym ∼}}
+\newcommand{\maps}{{\sym ↦}}
+\newcommand{\leqs}{{\sym ≤}}
+\newcommand{\rst}{{\sym ≃}\textsubscript{rst}}
+\newcommand{\fs}{\fontsize{7.5}{8.7}\selectfont}
+\newcommand{\fss}{\fontsize{7.0}{8.4}\selectfont}
+\newcommand{\fh}{\fontsize{7.5}{9.0}\selectfont\bfseries}
+\newcommand{\fr}{\fontsize{7.0}{8.2}\selectfont}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>={Stealth[length=1.9mm,width=1.5mm]},
+  font=\fs, text=ink,
+  wire/.style={line width=0.7pt, draw=ink2},
+  flow/.style={->, line width=0.9pt, draw=ink2},
+  tflow/.style={->, line width=0.9pt, draw=ours},
+  reg/.style={draw=ink2, line width=0.7pt, fill=white, minimum width=0.52cm, minimum height=0.46cm,
+              inner sep=0pt, rounded corners=1pt},
+  inv/.style={draw=ink2, line width=0.7pt, fill=white, isosceles triangle, isosceles triangle apex angle=60,
+              minimum height=0.36cm, inner sep=0pt},
+  eclass/.style={draw=slate, dash pattern=on 1.6pt off 1.1pt, line width=0.6pt, rounded corners=5pt,
+                 inner sep=2.4pt},
+  enode/.style={draw=ink2, line width=0.6pt, fill=white, rounded corners=2.2pt, minimum height=0.38cm,
+                minimum width=0.52cm, inner sep=1.2pt, font=\fs},
+  pick/.style={enode, draw=ours, fill=ours, text=white, font=\fs\bfseries},
+  edge/.style={->, line width=0.55pt, draw=ink3, >={Stealth[length=1.3mm,width=1.1mm]}},
+  pedge/.style={edge, draw=ours, line width=0.85pt},
+  chip/.style={fill=slatelight, rounded corners=6pt, inner xsep=4.5pt, inner ysep=2.4pt, font=\fss,
+             text height=5.4pt, text depth=1.5pt},
+  card/.style={draw=slatemid, line width=0.6pt, fill=white, rounded corners=3pt},
+  clab/.style={font=\fss, text=ink3, inner sep=1pt, label distance=1.6pt},
+]
+\def\W{18.18}
+% ---------------------------------------------------------------- lanes
+\fill[lane, rounded corners=4pt] (0,3.00) rectangle (\W,6.30);
+\fill[ourspale, rounded corners=4pt] (0,0) rectangle (\W,2.78);
+\node[anchor=north west, inner sep=0pt, text=ink2, font=\fss\bfseries] at (0.24,6.16) {SYNTHESIS\enspace (untrusted)};
+\node[anchor=north west, inner sep=0pt, text=ours, font=\fss\bfseries] at (0.24,2.65) {CERTIFICATION\enspace (trusted)};
+
+\begin{scope}[yshift=0mm]
+% ---------------------------------------------------------------- input circuit
+\begin{scope}[shift={(0.24,0)}]
+  \node[anchor=base west, font=\fh, inner sep=0pt] at (0,5.298) {Input circuit \vi{C}};
+  \node[anchor=east, inner sep=1pt] (a) at (0.30,4.38) {\vi{a}};
+  \node[reg] (r) at (0.98,4.38) {\fss\rz};
+  \node[inv] (n) at (1.84,4.38) {};
+  \draw[line width=0.7pt, draw=ink2, fill=white] ($(n.apex)+(0.055,0)$) circle (0.055);
+  \node[anchor=west, inner sep=1pt] (y) at (2.36,4.38) {\vi{y}};
+  \draw[wire,->] (a) -- (r);
+  \draw[wire] (r) -- (n.west);
+  \draw[wire,->] ($(n.apex)+(0.11,0)$) -- (y);
+  \node[anchor=north, text=ink2, font=\fss, inner sep=0pt] at (0.98,4.06) {init 0};
+  \node[anchor=north west, inner sep=0pt, text=ink2] at (0,3.58) {\vi{y} = ¬\,\rz(\vi{a})};
+\end{scope}
+
+% ---------------------------------------------------------------- e-graph engine card
+\node[card, anchor=south west, minimum width=11.21cm, minimum height=2.56cm] (eng) at (3.52,3.14) {};
+\node[chip, anchor=north west] (s1) at (3.70,5.58) {\textbf{1}\enspace Inductive merges};
+\node[chip, anchor=west] (s2) at ($(s1.east)+(1.08,0)$) {\textbf{2}\enspace Reset-aware saturation};
+\node[chip, anchor=west] (s3) at ($(s2.east)+(1.08,0)$) {\textbf{3}\enspace Guarded extraction};
+\draw[->, line width=0.6pt, draw=ink3] (s1) -- (s2);
+\draw[->, line width=0.6pt, draw=ink3] (s2) -- (s3);
+% e-classes: e1 {a}, e2 {not}, e3 {r0}, e4 {not, r1}
+\node[pick] (na) at (4.85,4.14) {\vi{a}};  % vertical centre of e2 (4.48) and e3 (3.80)
+\node[eclass, fit=(na), label={[clab]below:\e{1}}] (c1) {};
+\node[pick] (nn) at (6.80,4.48) {¬};
+\node[eclass, fit=(nn), label={[clab]above:\e{2}}] (c2) {};
+\node[enode] (nr) at (6.80,3.80) {\rz};
+\node[eclass, fit=(nr), label={[clab]below:\e{3}}] (c3) {};
+\node[pick] (m2) at (8.85,4.48) {\ro};
+\node[enode] (m1) at (8.85,3.80) {¬};
+\node[eclass, fit=(m1)(m2), inner sep=3pt, label={[clab]above right:\e{4}}] (c4) {};
+\draw[edge] (nr.west) -- (c1.east);   % both edges end at the middle of the right side, like the others
+\draw[pedge] (nn.west) -- (c1.east);  % drawn last: the extracted edge stays on top
+\draw[edge] (m1.west) -- (c3.east);
+\draw[pedge] (m2.west) -- (c2.east);
+% merge reason
+\node[fill=white, draw=ours, line width=0.6pt, rounded corners=5pt, inner xsep=4.5pt, inner ysep=2.6pt,
+      anchor=west, align=left, font=\fs] (badge) at (10.35,4.38)
+  {\textbf{merge} \e{4}\textbf{:} rule \textsf{not-r0}\\[0.5pt]¬\,\rz(\vi{x}) \eqv\ \ro(¬\vi{x})};
+\draw[line width=0.6pt, draw=ours] (badge.west) -- (c4.east |- badge.west);
+\node[anchor=north west, align=left, text=ink2, font=\fss, inner sep=0pt] at (10.35,3.82)
+  {\textcolor{ours}{\textbf{filled}}: extracted e-nodes;\\every cycle passes a register};
+
+% ---------------------------------------------------------------- output circuit
+\begin{scope}[shift={(15.39,0)}]
+  \node[anchor=base west, font=\fh, inner sep=0pt] at (0,5.298) {Output circuit \vi{C}\textsubscript{\vi{X}}};
+  \node[anchor=east, inner sep=1pt] (a2) at (0.30,4.38) {\vi{a}};
+  \node[inv] (n2) at (0.80,4.38) {};
+  \draw[line width=0.7pt, draw=ink2, fill=white] ($(n2.apex)+(0.055,0)$) circle (0.055);
+  \node[reg, draw=ours, line width=0.85pt] (r2) at (1.78,4.38) {\fss\ro};
+  \node[anchor=west, inner sep=1pt] (y2) at (2.36,4.38) {\vi{y}};
+  \draw[wire,->] (a2) -- (n2.west);
+  \draw[wire,->] ($(n2.apex)+(0.11,0)$) -- (r2);
+  \draw[wire,->] (r2) -- (y2);
+  \node[anchor=north, text=ink2, font=\fss, inner sep=0pt] at (1.78,4.06) {init 1};
+  \node[anchor=north west, inner sep=0pt, text=ink2] at (0,3.58) {\vi{y} = \ro(¬\,\vi{a})};
+\end{scope}
+\draw[flow] (2.98,4.38) -- (eng.west |- 0,4.38);
+\draw[flow] (eng.east |- 0,4.38) -- (15.27,4.38);
+% next round
+\draw[->, line width=0.6pt, draw=ink3, rounded corners=4pt]
+  (16.91,5.60) -- (16.91,5.92) -- (s1.north |- 0,5.92) -- (s1.north);
+\node[anchor=south, inner sep=0pt, font=\fss, text=ink2] at (10.99,5.99)
+  {next round starts from the certified circuit, after a certified ABC {\mono dc2}};
+
+\end{scope}
+% ---------------------------------------------------------------- merge history bus
+\draw[line width=0.85pt, draw=ours, dash pattern=on 2.4pt off 1.6pt, ->] (4.55,3.14) -- (4.55,2.42);
+\node[anchor=west, text=ours, font=\fss\bfseries, inner sep=0pt] at (4.70,2.89) {merge history};
+
+% ---------------------------------------------------------------- certificate card
+\node[card, anchor=north west, minimum width=6.05cm, minimum height=2.22cm] (cert) at (0.24,2.42) {};
+\node[anchor=base west, font=\fh, inner sep=0pt] at ($(cert.north west)+(0.16,-0.394)$) {Certificate};
+\node[anchor=north west, inner sep=0pt, text=ink2, font=\fr] at ($(cert.north west)+(0.16,-0.520)$)
+ {\begin{tabular}{@{}l@{\hspace{9pt}}l@{\hspace{11pt}}l@{}}
+  {\mono\textcolor{ink}{def}}  & \e{3} := \rz(\e{1})   & register, initial value \\[0.6pt]
+  {\mono\textcolor{ink}{rule}} & \e{4} \mrg\ \ro(\e{2}) & rule \textsf{not-r0} \\[0.6pt]
+  {\mono\textcolor{ink}{ind}}  & invariant \vi{R}       & base and step \\[0.6pt]
+  {\mono\textcolor{ink}{ext}}  & \e{4}\,\maps\,\ro, \e{2}\,\maps\,¬ & chosen e-nodes\\[0.6pt]
+  {\mono\textcolor{ink}{comb}} & ABC {\mono dc2} step  & SAT sweeping
+  \end{tabular}};
+
+% ---------------------------------------------------------------- checker card
+\node[card, draw=ours, line width=0.9pt, anchor=north west, minimum width=5.63cm, minimum height=2.22cm] (chk) at (7.27,2.42) {};
+\node[anchor=base west, font=\fh, text=ours, inner sep=0pt] (chkt) at ($(chk.north west)+(0.16,-0.394)$) {Independent checker};
+\node[anchor=south east, font=\fss, text=ink3, inner sep=0pt] at ($(chk.north east)+(0,0.07)$) {shares no code with synthesis};
+\node[anchor=north west, align=left, inner sep=0pt, text=ink2, font=\fr] at ($(chk.north west)+(0.16,-0.542)$)
+ {\textcolor{ours}{\textbf{✓}}\ \ recomputes congruence closure\\[0.6pt]
+  \textcolor{ours}{\textbf{✓}}\ \ matches each rule, SAT over \leqs\,2 frames\\[0.6pt]
+  \textcolor{ours}{\textbf{✓}}\ \ proves \vi{R} from reset: base and step\\[0.6pt]
+  \textcolor{ours}{\textbf{✓}}\ \ checks guardedness, rebuilds \vi{C}\textsubscript{\vi{X}}\\[0.6pt]
+  \textcolor{ours}{\textbf{✓}}\ \ checks each {\mono dc2} step combinationally};
+\draw[tflow] (cert.east) -- (chk.west);
+
+% ---------------------------------------------------------------- outcomes
+\node[card, draw=ours, fill=ours, anchor=north west, minimum width=4.08cm, minimum height=1.02cm,
+      text=white, align=center, font=\fr] (acc) at (13.88,2.42)
+  {{\fs\textbf{Certified circuit}}\\[1.5pt]\vi{C}\textsubscript{\vi{X}} \rst\ \vi{C}\ (equivalent from reset)};
+\node[card, draw=bad, fill=badpale, line width=0.8pt, anchor=south west, minimum width=4.08cm, minimum height=1.02cm,
+      align=center, font=\fr] (rej) at (13.88,0.20)
+  {{\fs\textcolor{bad}{\textbf{{\sym ✗}\ Rejected}}}\\[1.5pt]any invalid step, e.g.\ \rz(¬\vi{a})};
+\draw[tflow] (chk.east |- acc.west) -- node[above, font=\fss\bfseries, text=ours, inner sep=1.6pt] {accept} (acc.west);
+\draw[->, line width=0.9pt, draw=bad] (chk.east |- rej.west) -- node[below, font=\fss\bfseries, text=bad, inner sep=1.6pt] {reject} (rej.west);
+\end{tikzpicture}
+\end{document}

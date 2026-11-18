@@ -1,0 +1,201 @@
+{
+ "description": "Smoke test: 4 tiny circuits, used by run_all.sh --smoke to check the installation in a few minutes.",
+ "seed": 2027,
+ "init_modes": [
+  "zero",
+  "rand"
+ ],
+ "circuits": [
+  "iscas89-s27",
+  "iscas89-s208",
+  "iscas89-s298",
+  "iscas89-s386",
+  "iscas99-b01",
+  "iscas99-b02",
+  "iwls05-ss_pcm"
+ ],
+ "stage1": {
+  "qor_flows": {
+   "comb_dc2": "dc2; dc2",
+   "comb_resyn2": "balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance",
+   "scorr": "scorr; dc2; dc2",
+   "scorr_dretime": "scorr; dc2; dretime; dc2",
+   "vss_like": "lcorr; scorr; dc2; dretime; dc2; scorr; dc2",
+   "mindelay_ret": "scorr; dc2; retime -M 4; strash; dc2",
+   "iter3": "scorr; dc2; dretime; dc2; scorr; dc2; dretime; dc2; scorr; dc2; dretime; dc2"
+  },
+  "flow_timeout": 300,
+  "flow_verify_timeout": 20,
+  "verif_round": "retime -M 4; strash; dc2; dretime; dc2; retime -M 1; strash; dc2",
+  "verif_rounds": [
+   1,
+   2
+  ],
+  "verifiers": [
+   "dsec",
+   "pdr",
+   "dprove"
+  ],
+  "verif_timeout": 20
+ },
+ "stage2": {
+  "circuits": [
+   "iscas89-s27",
+   "iscas89-s208",
+   "iscas89-s298",
+   "iscas99-b01",
+   "iscas99-b02"
+  ],
+  "init_modes": [
+   "zero",
+   "rand"
+  ],
+  "node_limit": 5000,
+  "iter_limit": 12,
+  "time_limit": 30,
+  "extract_time_limit": 20,
+  "verify_timeout": 30,
+  "rulesets": [
+   "comb",
+   "comb+retime",
+   "comb+retime+ind"
+  ],
+  "seed_flow": "iter3",
+  "w_reg": 3.0,
+  "audit_cycles": 16,
+  "agnostic_ablation": true,
+  "certify": true,
+  "cert_timeout": 3600,
+  "sec_engines": [
+   "dsec",
+   "pdr",
+   "dprove"
+  ],
+  "periods": [
+   1.0,
+   0.7
+  ],
+  "extract_workers": 2,
+  "period_ruleset": "comb+retime+ind",
+  "ind_time_limit": 600,
+  "seqcert_rounds": 2,
+  "round_dc2": true,
+  "period_time_factor": 2.0,
+  "ablations": [
+   {
+    "name": "abl:ind+dc2, no saturation",
+    "ruleset": "comb+ind",
+    "overrides": {
+     "iter_limit": 0
+    },
+    "circuits": [
+     "iscas89-s27",
+     "iscas89-s208"
+    ]
+   },
+   {
+    "name": "abl:no retiming rules",
+    "ruleset": "comb+ind",
+    "circuits": [
+     "iscas89-s27",
+     "iscas89-s208"
+    ]
+   },
+   {
+    "name": "abl:1 round",
+    "ruleset": "comb+retime+ind",
+    "overrides": {
+     "seqcert_rounds": 1
+    },
+    "circuits": [
+     "iscas89-s27",
+     "iscas89-s208"
+    ]
+   },
+   {
+    "name": "abl:no dc2 between rounds",
+    "ruleset": "comb+retime+ind",
+    "overrides": {
+     "round_dc2": false
+    },
+    "circuits": [
+     "iscas89-s27",
+     "iscas89-s208"
+    ]
+   },
+   {
+    "name": "seed:2",
+    "ruleset": "comb+retime+ind",
+    "overrides": {
+     "extract_seed": 2
+    },
+    "circuits": [
+     "iscas89-s27"
+    ]
+   },
+   {
+    "name": "seed:3",
+    "ruleset": "comb+retime+ind",
+    "overrides": {
+     "extract_seed": 3
+    },
+    "circuits": [
+     "iscas89-s27"
+    ]
+   },
+   {
+    "name": "ovh:no history",
+    "ruleset": "comb+retime",
+    "overrides": {
+     "certify": false
+    },
+    "circuits": [
+     "iscas89-s27",
+     "iscas89-s208"
+    ]
+   }
+  ]
+ },
+ "stage3": {
+  "hazard_commands": {
+   "retime": "retime",
+   "retime_M2": "retime -M 2",
+   "retime_M3": "retime -M 3",
+   "retime_M4": "retime -M 4",
+   "retime_M6": "retime -M 6",
+   "dretime": "dretime",
+   "dretime_b": "dretime -b",
+   "dretime_m": "dretime -m"
+  },
+  "hazard_seeds": 1,
+  "hazard_rounds": [
+   1
+  ],
+  "bounded_rounds": [
+   1,
+   2
+  ],
+  "timeout": 120,
+  "verify_timeout": 60,
+  "bounded_round": "dretime -m; strash; dc2; dretime; dc2"
+ },
+ "stage4": {
+  "certificates": 2,
+  "mutants": 16,
+  "ruleset": "comb+retime+ind",
+  "verify_timeout": 300
+ },
+ "stage3_yosys": {
+  "flows": {
+   "yosys abc -dff": "abc -dff -clk clk",
+   "yosys abc -dff -D 1": "abc -dff -clk clk -D 1",
+   "yosys abc9 -dff": "abc9 -dff -lut 6"
+  },
+  "timeout": 120,
+  "verify_timeout": 60
+ },
+ "stage4_drat": {
+  "certificates": 2,
+  "timeout": 3600
+ }
+}

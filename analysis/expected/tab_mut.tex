@@ -1,0 +1,21 @@
+\centering
+\caption{RQ5: 200 mutants of each of 40 certificates of the main configuration. n/a: the mutation has no target in the certificate; EQ: the circuit written for an accepted mutant is proved equivalent from reset by \texttt{dsec}.}
+\label{tab:mut}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+mutation & mutants & n/a & rejected & accepted & EQ \\
+\midrule
+rename the rule of a step & 1000 & 50 & 950 & 0 & 0 \\
+retarget a step & 1000 & 0 & 1000 & 0 & 0 \\
+drop a step & 1000 & 0 & 93 & 907 & 907 \\
+inject a merge step & 1000 & 0 & 1000 & 0 & 0 \\
+rewire a table entry & 1000 & 0 & 1000 & 0 & 0 \\
+flip an initial value & 1000 & 0 & 1000 & 0 & 0 \\
+tamper with $R$ & 1000 & 675 & 324 & 1 & 1 \\
+swap a selected e-node & 1000 & 27 & 971 & 2 & 2 \\
+\midrule
+total & 8000 & 752 & 6338 & 910 & 910 \\
+\bottomrule
+\end{tabular}

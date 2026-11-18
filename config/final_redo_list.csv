@@ -1,0 +1,30 @@
+config,circuit,init,ruleset
+full,iscas89-s13207,rand,abl:1 round
+full,iscas89-s13207,rand,comb+retime+ind|P0.7
+full,iscas89-s13207,rand,seed:3
+full,iscas89-s15850,zero,comb
+full,iscas89-s15850,zero,comb+retime
+full,iscas99-b13,rand,comb
+full,iscas99-b17,rand,comb
+full,iscas99-b17,rand,comb+retime
+full,iscas99-b17,zero,comb+retime
+full,iscas99-b18,rand,comb
+full,iscas99-b18,rand,comb+retime
+full,iscas99-b18,zero,comb
+full,iscas99-b18,zero,comb+retime
+full,iscas99-b19,rand,abl:1 round
+full,iscas99-b19,rand,abl:no dc2 between rounds
+full,iscas99-b19,rand,comb
+full,iscas99-b19,rand,comb+retime
+full,iscas99-b19,zero,abl:1 round
+full,iscas99-b19,zero,"abl:ind+dc2, no saturation"
+full,iscas99-b19,zero,abl:no dc2 between rounds
+full,iscas99-b19,zero,abl:no retiming rules
+full,iscas99-b19,zero,comb
+full,iscas99-b19,zero,comb+retime
+full,iscas99-b19,zero,comb+retime+ind
+full,iscas99-b19,zero,comb+retime+ind|P1
+full,iwls05-pci,rand,comb
+full,iwls05-pci,rand,comb+retime
+full,iwls05-pci,zero,comb
+full,iwls05-pci,zero,comb+retime

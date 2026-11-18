@@ -1,0 +1,10 @@
+circuit,init,ok,path,o_pi,o_po,o_lat,o_and,o_lev,o_map_area,o_map_delay,o_lut6,o_lut6_depth,o_lib_area,o_lib_delay
+iscas99-b19,zero,True,work/big/stage3/iscas99-b19__zero.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31
+iscas99-b19,rand1,True,work/big/stage3/iscas99-b19__rand1.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31
+iscas99-b19,rand2,True,work/big/stage3/iscas99-b19__rand2.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31
+iscas99-b19,rand3,True,work/big/stage3/iscas99-b19__rand3.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31
+iscas99-b19,rand4,True,work/big/stage3/iscas99-b19__rand4.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31
+iscas99-b19,rand5,True,work/big/stage3/iscas99-b19__rand5.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31
+iscas99-b19,rand6,True,work/big/stage3/iscas99-b19__rand6.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31
+iscas99-b19,rand7,True,work/big/stage3/iscas99-b19__rand7.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31
+iscas99-b19,rand8,True,work/big/stage3/iscas99-b19__rand8.aig,24,30,6642,163520,138,296303.0,191.4,36086,27,119753.464,3058.31

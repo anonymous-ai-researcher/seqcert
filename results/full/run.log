@@ -1,0 +1,463 @@
+config=full jobs=120 started 2026-11-11T17:10:03 on server1
+
+== stage 0: benchmark preparation
+  prep iscas89-s27      zero  lat=3 and=8 ok
+  prep iscas89-s27      rand  lat=3 and=8 ok
+  prep iscas89-s208     zero  lat=8 and=70 ok
+  prep iscas89-s208     rand  lat=8 and=70 ok
+  prep iscas89-s298     zero  lat=14 and=102 ok
+  prep iscas89-s298     rand  lat=14 and=102 ok
+  prep iscas89-s344     zero  lat=15 and=105 ok
+  prep iscas89-s344     rand  lat=15 and=105 ok
+  prep iscas89-s382     zero  lat=21 and=140 ok
+  prep iscas89-s382     rand  lat=21 and=140 ok
+  prep iscas89-s386     zero  lat=6 and=166 ok
+  prep iscas89-s386     rand  lat=6 and=166 ok
+  prep iscas89-s400     zero  lat=21 and=148 ok
+  prep iscas89-s400     rand  lat=21 and=148 ok
+  prep iscas89-s420     zero  lat=16 and=140 ok
+  prep iscas89-s420     rand  lat=16 and=140 ok
+  prep iscas89-s444     zero  lat=21 and=155 ok
+  prep iscas89-s444     rand  lat=21 and=155 ok
+  prep iscas89-s510     zero  lat=6 and=213 ok
+  prep iscas89-s510     rand  lat=6 and=213 ok
+  prep iscas89-s526     zero  lat=21 and=203 ok
+  prep iscas89-s526     rand  lat=21 and=203 ok
+  prep iscas89-s641     zero  lat=19 and=146 ok
+  prep iscas89-s641     rand  lat=19 and=146 ok
+  prep iscas89-s713     zero  lat=19 and=160 ok
+  prep iscas89-s713     rand  lat=19 and=160 ok
+  prep iscas89-s820     zero  lat=5 and=345 ok
+  prep iscas89-s820     rand  lat=5 and=345 ok
+  prep iscas89-s838     zero  lat=32 and=280 ok
+  prep iscas89-s838     rand  lat=32 and=280 ok
+  prep iscas89-s953     zero  lat=29 and=347 ok
+  prep iscas89-s953     rand  lat=29 and=347 ok
+  prep iscas89-s1196    zero  lat=18 and=477 ok
+  prep iscas89-s1196    rand  lat=18 and=477 ok
+  prep iscas89-s1423    zero  lat=74 and=462 ok
+  prep iscas89-s1423    rand  lat=74 and=462 ok
+  prep iscas89-s1488    zero  lat=6 and=663 ok
+  prep iscas89-s1488    rand  lat=6 and=663 ok
+  prep iscas89-s5378    zero  lat=179 and=1389 ok
+  prep iscas89-s5378    rand  lat=179 and=1389 ok
+  prep iscas89-s9234    zero  lat=211 and=1958 ok
+  prep iscas89-s9234    rand  lat=211 and=1958 ok
+  prep iscas89-s13207   zero  lat=638 and=2719 ok
+  prep iscas89-s13207   rand  lat=638 and=2719 ok
+  prep iscas89-s15850   zero  lat=534 and=3560 ok
+  prep iscas89-s15850   rand  lat=534 and=3560 ok
+  prep iscas89-s35932   zero  lat=1728 and=11948 ok
+  prep iscas89-s35932   rand  lat=1728 and=11948 ok
+  prep iscas89-s38417   zero  lat=1636 and=9219 ok
+  prep iscas89-s38417   rand  lat=1636 and=9219 ok
+  prep iscas89-s38584   zero  lat=1426 and=12400 ok
+  prep iscas89-s38584   rand  lat=1426 and=12400 ok
+  prep iscas99-b01      zero  lat=5 and=40 ok
+  prep iscas99-b01      rand  lat=5 and=40 ok
+  prep iscas99-b02      zero  lat=4 and=21 ok
+  prep iscas99-b02      rand  lat=4 and=21 ok
+  prep iscas99-b03      zero  lat=30 and=129 ok
+  prep iscas99-b03      rand  lat=30 and=129 ok
+  prep iscas99-b04      zero  lat=66 and=546 ok
+  prep iscas99-b04      rand  lat=66 and=546 ok
+  prep iscas99-b06      zero  lat=9 and=42 ok
+  prep iscas99-b06      rand  lat=9 and=42 ok
+  prep iscas99-b07      zero  lat=49 and=366 ok
+  prep iscas99-b07      rand  lat=49 and=366 ok
+  prep iscas99-b08      zero  lat=21 and=155 ok
+  prep iscas99-b08      rand  lat=21 and=155 ok
+  prep iscas99-b09      zero  lat=28 and=136 ok
+  prep iscas99-b09      rand  lat=28 and=136 ok
+  prep iscas99-b10      zero  lat=17 and=180 ok
+  prep iscas99-b10      rand  lat=17 and=180 ok
+  prep iscas99-b11      zero  lat=31 and=611 ok
+  prep iscas99-b11      rand  lat=31 and=611 ok
+  prep iscas99-b13      zero  lat=53 and=262 ok
+  prep iscas99-b13      rand  lat=53 and=262 ok
+  prep iscas99-b12      zero  lat=121 and=1002 ok
+  prep iscas99-b12      rand  lat=121 and=1002 ok
+  prep iscas99-b14      zero  lat=245 and=6070 ok
+  prep iscas99-b14      rand  lat=245 and=6070 ok
+  prep iscas99-b15_1    zero  lat=449 and=8993 ok
+  prep iscas99-b15_1    rand  lat=449 and=8993 ok
+  prep iscas99-b17      zero  lat=1415 and=27567 ok
+  prep iscas99-b17      rand  lat=1415 and=27567 ok
+  prep iscas99-b20      zero  lat=490 and=12219 ok
+  prep iscas99-b20      rand  lat=490 and=12219 ok
+  prep iscas99-b21      zero  lat=490 and=12782 ok
+  prep iscas99-b21      rand  lat=490 and=12782 ok
+  prep iscas99-b22      zero  lat=735 and=18488 ok
+  prep iscas99-b22      rand  lat=735 and=18488 ok
+  prep iscas99-b18      zero  lat=3320 and=81710 ok
+  prep iscas99-b18      rand  lat=3320 and=81710 ok
+  prep iscas99-b19      zero  lat=None and=None ok
+  prep iscas99-b19      rand  lat=None and=None ok
+  prep iwls05-sasc      zero  lat=116 and=689 ok
+  prep iwls05-sasc      rand  lat=116 and=689 ok
+  prep iwls05-ss_pcm    zero  lat=87 and=420 ok
+  prep iwls05-ss_pcm    rand  lat=87 and=420 ok
+  prep iwls05-usb_phy   zero  lat=98 and=545 ok
+  prep iwls05-usb_phy   rand  lat=98 and=545 ok
+  prep iwls05-simple_spi zero  lat=131 and=1051 ok
+  prep iwls05-simple_spi rand  lat=131 and=1051 ok
+  prep iwls05-i2c       zero  lat=126 and=1492 ok
+  prep iwls05-i2c       rand  lat=126 and=1492 ok
+  prep iwls05-spi       zero  lat=229 and=4156 ok
+  prep iwls05-spi       rand  lat=229 and=4156 ok
+  prep iwls05-tv80      zero  lat=347 and=11701 ok
+  prep iwls05-tv80      rand  lat=347 and=11701 ok
+  prep iwls05-wb_dma    zero  lat=521 and=4779 ok
+  prep iwls05-wb_dma    rand  lat=521 and=4779 ok
+  prep iwls05-aes_core  zero  lat=562 and=22022 ok
+  prep iwls05-aes_core  rand  lat=562 and=22022 ok
+  prep iwls05-mem_ctrl  zero  lat=1083 and=11578 ok
+  prep iwls05-mem_ctrl  rand  lat=1083 and=11578 ok
+  prep iwls05-ac97_ctrl zero  lat=2211 and=12730 ok
+  prep iwls05-ac97_ctrl rand  lat=2211 and=12730 ok
+  prep iwls05-pci       zero  lat=3229 and=21777 ok
+  prep iwls05-pci       rand  lat=3229 and=21777 ok
+  prep iwls05-wb_conmax zero  lat=770 and=50261 ok
+  prep iwls05-wb_conmax rand  lat=770 and=50261 ok
+  prep iwls05-ethernet  zero  lat=10544 and=71977 ok
+  prep iwls05-ethernet  rand  lat=10544 and=71977 ok
+prepared 120/120 benchmark instances
+
+== stage 0b: stream validity of every e-graph rule (Lemma 2)
+rule          D  result
+comm          0  VALID
+assoc-l       0  VALID
+assoc-r       0  VALID
+dneg          0  VALID
+idem          0  VALID
+contra        0  VALID
+zero          0  VALID
+one           0  VALID
+absorb        0  VALID
+absorb-neg    0  VALID
+factor        0  VALID
+distrib       0  VALID
+fwd-00        1  VALID
+fwd-01        1  VALID
+fwd-11        1  VALID
+bwd-0         1  VALID
+bwd-1         1  VALID
+not-r0        1  VALID
+not-r1        1  VALID
+r1-not        1  VALID
+r0-not        1  VALID
+r0-c0         1  VALID
+r1-c1         1  VALID
+ag-fwd-00     1  VALID
+ag-fwd-01     1  VALID
+ag-fwd-11     1  INVALID (t=0, {'?a': (0, 0), '?b': (0, 0)})
+ag-bwd-0      1  VALID
+ag-bwd-1      1  INVALID (t=0, {'?a': (0, 0), '?b': (0, 0)})
+ag-not-r0     1  INVALID (t=0, {'?a': (0, 0)})
+ag-not-r1     1  VALID
+
+23 init-aware rules, 0 invalid; 7 init-agnostic ablation rules (expected to include invalid ones)
+certificate checker rule library identical to the engine's init-aware rules: YES (23 rules)
+
+== stage 1: ABC ceiling + verification bottleneck
+stage1a: 960 flow runs on 120 instances, jobs=120
+  [stage1a] 48/960 done, 1s elapsed
+  [stage1a] 96/960 done, 1s elapsed
+  [stage1a] 144/960 done, 1s elapsed
+  [stage1a] 192/960 done, 1s elapsed
+  [stage1a] 240/960 done, 2s elapsed
+  [stage1a] 288/960 done, 2s elapsed
+  [stage1a] 336/960 done, 3s elapsed
+  [stage1a] 384/960 done, 4s elapsed
+  [stage1a] 432/960 done, 5s elapsed
+  [stage1a] 480/960 done, 6s elapsed
+  [stage1a] 528/960 done, 6s elapsed
+  [stage1a] 576/960 done, 10s elapsed
+  [stage1a] 624/960 done, 19s elapsed
+  [stage1a] 672/960 done, 22s elapsed
+  [stage1a] 720/960 done, 25s elapsed
+  [stage1a] 768/960 done, 29s elapsed
+  [stage1a] 816/960 done, 47s elapsed
+  [stage1a] 864/960 done, 69s elapsed
+  [stage1a] 912/960 done, 204s elapsed
+  [stage1a] 960/960 done, 1756s elapsed
+stage1b: building 600 retiming+resynthesis chains
+  [stage1b-chains] 30/600 done, 1s elapsed
+  [stage1b-chains] 60/600 done, 1s elapsed
+  [stage1b-chains] 90/600 done, 1s elapsed
+  [stage1b-chains] 120/600 done, 1s elapsed
+  [stage1b-chains] 150/600 done, 1s elapsed
+  [stage1b-chains] 180/600 done, 1s elapsed
+  [stage1b-chains] 210/600 done, 2s elapsed
+  [stage1b-chains] 240/600 done, 2s elapsed
+  [stage1b-chains] 270/600 done, 2s elapsed
+  [stage1b-chains] 300/600 done, 3s elapsed
+  [stage1b-chains] 330/600 done, 4s elapsed
+  [stage1b-chains] 360/600 done, 5s elapsed
+  [stage1b-chains] 390/600 done, 6s elapsed
+  [stage1b-chains] 420/600 done, 6s elapsed
+  [stage1b-chains] 450/600 done, 10s elapsed
+  [stage1b-chains] 480/600 done, 14s elapsed
+  [stage1b-chains] 510/600 done, 18s elapsed
+  [stage1b-chains] 540/600 done, 23s elapsed
+  [stage1b-chains] 570/600 done, 31s elapsed
+  [stage1b-chains] 600/600 done, 59s elapsed
+stage1b: 1653 verification runs (timeout 600s each)
+  [stage1b-verify] 82/1653 done, 0s elapsed
+  [stage1b-verify] 164/1653 done, 0s elapsed
+  [stage1b-verify] 246/1653 done, 1s elapsed
+  [stage1b-verify] 328/1653 done, 1s elapsed
+  [stage1b-verify] 410/1653 done, 1s elapsed
+  [stage1b-verify] 492/1653 done, 2s elapsed
+  [stage1b-verify] 574/1653 done, 10s elapsed
+  [stage1b-verify] 656/1653 done, 14s elapsed
+  [stage1b-verify] 738/1653 done, 31s elapsed
+  [stage1b-verify] 820/1653 done, 46s elapsed
+  [stage1b-verify] 902/1653 done, 112s elapsed
+  [stage1b-verify] 984/1653 done, 231s elapsed
+  [stage1b-verify] 1066/1653 done, 603s elapsed
+  [stage1b-verify] 1148/1653 done, 628s elapsed
+  [stage1b-verify] 1230/1653 done, 651s elapsed
+  [stage1b-verify] 1312/1653 done, 710s elapsed
+  [stage1b-verify] 1394/1653 done, 792s elapsed
+  [stage1b-verify] 1476/1653 done, 1103s elapsed
+  [stage1b-verify] 1558/1653 done, 1341s elapsed
+  [stage1b-verify] 1640/1653 done, 1854s elapsed
+  [stage1b-verify] 1653/1653 done, 1891s elapsed
+stage1 done
+
+== stage 2: sequential e-graph prototype
+stage2: 1532 e-graph runs, 15 at a time x 8 CP-SAT workers
+  [stage2] 76/1532 done, 1415s elapsed
+  [stage2] 152/1532 done, 3414s elapsed
+  [stage2] 228/1532 done, 5695s elapsed
+  [stage2] 304/1532 done, 7847s elapsed
+  [stage2] 380/1532 done, 9873s elapsed
+  [stage2] 456/1532 done, 13332s elapsed
+  [stage2] 532/1532 done, 15638s elapsed
+  [stage2] 608/1532 done, 18150s elapsed
+  [stage2] 684/1532 done, 21010s elapsed
+  [stage2] 760/1532 done, 24091s elapsed
+  [stage2] 836/1532 done, 28620s elapsed
+  [stage2] 912/1532 done, 34370s elapsed
+  [stage2] 988/1532 done, 39917s elapsed
+  [stage2] 1064/1532 done, 44990s elapsed
+  [stage2] 1140/1532 done, 48986s elapsed
+  [stage2] 1216/1532 done, 68989s elapsed
+  [stage2] 1292/1532 done, 72287s elapsed
+  [stage2] 1368/1532 done, 77195s elapsed
+  [stage2] 1444/1532 done, 83858s elapsed
+  [stage2] 1520/1532 done, 92769s elapsed
+  [stage2] 1532/1532 done, 94781s elapsed
+stage2 done
+
+== stage 3: reset hazards in ABC retiming + register-bounded chains
+stage3a: preparing 540 instances (60 circuits x 9 reset states)
+  [stage3-prep] 27/540 done, 0s elapsed
+  [stage3-prep] 54/540 done, 1s elapsed
+  [stage3-prep] 81/540 done, 1s elapsed
+  [stage3-prep] 108/540 done, 1s elapsed
+  [stage3-prep] 135/540 done, 1s elapsed
+  [stage3-prep] 162/540 done, 1s elapsed
+  [stage3-prep] 189/540 done, 1s elapsed
+  [stage3-prep] 216/540 done, 2s elapsed
+  [stage3-prep] 243/540 done, 2s elapsed
+  [stage3-prep] 270/540 done, 2s elapsed
+  [stage3-prep] 297/540 done, 2s elapsed
+  [stage3-prep] 324/540 done, 3s elapsed
+  [stage3-prep] 351/540 done, 3s elapsed
+  [stage3-prep] 378/540 done, 4s elapsed
+  [stage3-prep] 405/540 done, 5s elapsed
+  [stage3-prep] 432/540 done, 7s elapsed
+  [stage3-prep] 459/540 done, 9s elapsed
+  [stage3-prep] 486/540 done, 11s elapsed
+  [stage3-prep] 513/540 done, 17s elapsed
+  [stage3-prep] 540/540 done, 32s elapsed
+stage3a: 6480 retiming runs
+  [stage3-hazard] 324/6480 done, 2s elapsed
+  [stage3-hazard] 648/6480 done, 3s elapsed
+  [stage3-hazard] 972/6480 done, 4s elapsed
+  [stage3-hazard] 1296/6480 done, 6s elapsed
+  [stage3-hazard] 1620/6480 done, 7s elapsed
+  [stage3-hazard] 1944/6480 done, 9s elapsed
+  [stage3-hazard] 2268/6480 done, 12s elapsed
+  [stage3-hazard] 2592/6480 done, 25s elapsed
+  [stage3-hazard] 2916/6480 done, 33s elapsed
+  [stage3-hazard] 3240/6480 done, 40s elapsed
+  [stage3-hazard] 3564/6480 done, 44s elapsed
+  [stage3-hazard] 3888/6480 done, 47s elapsed
+  [stage3-hazard] 4212/6480 done, 86s elapsed
+  [stage3-hazard] 4536/6480 done, 169s elapsed
+  [stage3-hazard] 4860/6480 done, 264s elapsed
+  [stage3-hazard] 5184/6480 done, 282s elapsed
+  [stage3-hazard] 5508/6480 done, 328s elapsed
+  [stage3-hazard] 5832/6480 done, 407s elapsed
+  [stage3-hazard] 6156/6480 done, 491s elapsed
+  [stage3-hazard] 6480/6480 done, 1442s elapsed
+stage3b: building 480 register-bounded chains
+  [stage3-bounded] 24/480 done, 1s elapsed
+  [stage3-bounded] 48/480 done, 1s elapsed
+  [stage3-bounded] 72/480 done, 1s elapsed
+  [stage3-bounded] 96/480 done, 1s elapsed
+  [stage3-bounded] 120/480 done, 1s elapsed
+  [stage3-bounded] 144/480 done, 1s elapsed
+  [stage3-bounded] 168/480 done, 1s elapsed
+  [stage3-bounded] 192/480 done, 2s elapsed
+  [stage3-bounded] 216/480 done, 2s elapsed
+  [stage3-bounded] 240/480 done, 2s elapsed
+  [stage3-bounded] 264/480 done, 3s elapsed
+  [stage3-bounded] 288/480 done, 4s elapsed
+  [stage3-bounded] 312/480 done, 5s elapsed
+  [stage3-bounded] 336/480 done, 8s elapsed
+  [stage3-bounded] 360/480 done, 12s elapsed
+  [stage3-bounded] 384/480 done, 19s elapsed
+  [stage3-bounded] 408/480 done, 33s elapsed
+  [stage3-bounded] 432/480 done, 39s elapsed
+  [stage3-bounded] 456/480 done, 57s elapsed
+  [stage3-bounded] 480/480 done, 129s elapsed
+stage3b: 1416 verification runs
+  [stage3-bounded-verify] 70/1416 done, 0s elapsed
+  [stage3-bounded-verify] 140/1416 done, 0s elapsed
+  [stage3-bounded-verify] 210/1416 done, 0s elapsed
+  [stage3-bounded-verify] 280/1416 done, 1s elapsed
+  [stage3-bounded-verify] 350/1416 done, 1s elapsed
+  [stage3-bounded-verify] 420/1416 done, 1s elapsed
+  [stage3-bounded-verify] 490/1416 done, 6s elapsed
+  [stage3-bounded-verify] 560/1416 done, 15s elapsed
+  [stage3-bounded-verify] 630/1416 done, 18s elapsed
+  [stage3-bounded-verify] 700/1416 done, 20s elapsed
+  [stage3-bounded-verify] 770/1416 done, 53s elapsed
+  [stage3-bounded-verify] 840/1416 done, 117s elapsed
+  [stage3-bounded-verify] 910/1416 done, 225s elapsed
+  [stage3-bounded-verify] 980/1416 done, 602s elapsed
+  [stage3-bounded-verify] 1050/1416 done, 604s elapsed
+  [stage3-bounded-verify] 1120/1416 done, 610s elapsed
+  [stage3-bounded-verify] 1190/1416 done, 635s elapsed
+  [stage3-bounded-verify] 1260/1416 done, 768s elapsed
+  [stage3-bounded-verify] 1330/1416 done, 1211s elapsed
+  [stage3-bounded-verify] 1400/1416 done, 1390s elapsed
+  [stage3-bounded-verify] 1416/1416 done, 1474s elapsed
+stage3 done
+
+== stage 3c: Yosys sequential flows (skipped if yosys is not installed)
+stage3c: 1620 Yosys runs
+  [stage3-yosys] 81/1620 done, 0s elapsed
+  [stage3-yosys] 162/1620 done, 1s elapsed
+  [stage3-yosys] 243/1620 done, 1s elapsed
+  [stage3-yosys] 324/1620 done, 1s elapsed
+  [stage3-yosys] 405/1620 done, 1s elapsed
+  [stage3-yosys] 486/1620 done, 2s elapsed
+  [stage3-yosys] 567/1620 done, 2s elapsed
+  [stage3-yosys] 648/1620 done, 4s elapsed
+  [stage3-yosys] 729/1620 done, 5s elapsed
+  [stage3-yosys] 810/1620 done, 5s elapsed
+  [stage3-yosys] 891/1620 done, 6s elapsed
+  [stage3-yosys] 972/1620 done, 9s elapsed
+  [stage3-yosys] 1053/1620 done, 23s elapsed
+  [stage3-yosys] 1134/1620 done, 57s elapsed
+  [stage3-yosys] 1215/1620 done, 63s elapsed
+  [stage3-yosys] 1296/1620 done, 67s elapsed
+  [stage3-yosys] 1377/1620 done, 100s elapsed
+  [stage3-yosys] 1458/1620 done, 113s elapsed
+  [stage3-yosys] 1539/1620 done, 186s elapsed
+  [stage3-yosys] 1620/1620 done, 424s elapsed
+stage3c done
+
+== stage 4: mutation testing of the certificate checker
+stage4: 40 certificates x 200 mutants
+  [stage4] 2/40 done, 45s elapsed
+  [stage4] 4/40 done, 48s elapsed
+  [stage4] 6/40 done, 51s elapsed
+  [stage4] 8/40 done, 54s elapsed
+  [stage4] 10/40 done, 58s elapsed
+  [stage4] 12/40 done, 61s elapsed
+  [stage4] 14/40 done, 65s elapsed
+  [stage4] 16/40 done, 67s elapsed
+  [stage4] 18/40 done, 72s elapsed
+  [stage4] 20/40 done, 77s elapsed
+  [stage4] 22/40 done, 81s elapsed
+  [stage4] 24/40 done, 96s elapsed
+  [stage4] 26/40 done, 116s elapsed
+  [stage4] 28/40 done, 123s elapsed
+  [stage4] 30/40 done, 131s elapsed
+  [stage4] 32/40 done, 142s elapsed
+  [stage4] 34/40 done, 153s elapsed
+  [stage4] 36/40 done, 173s elapsed
+  [stage4] 38/40 done, 318s elapsed
+  [stage4] 40/40 done, 371s elapsed
+stage4 done
+
+== stage 4b: certificates with DRAT-verified SAT answers (skipped without drat-trim)
+stage4b: 30 certificates checked with and without DRAT
+  [stage4-drat] 1/30 done, 0s elapsed
+  [stage4-drat] 2/30 done, 0s elapsed
+  [stage4-drat] 3/30 done, 0s elapsed
+  [stage4-drat] 4/30 done, 0s elapsed
+  [stage4-drat] 5/30 done, 0s elapsed
+  [stage4-drat] 6/30 done, 0s elapsed
+  [stage4-drat] 7/30 done, 0s elapsed
+  [stage4-drat] 8/30 done, 0s elapsed
+  [stage4-drat] 9/30 done, 0s elapsed
+  [stage4-drat] 10/30 done, 1s elapsed
+  [stage4-drat] 11/30 done, 1s elapsed
+  [stage4-drat] 12/30 done, 1s elapsed
+  [stage4-drat] 13/30 done, 1s elapsed
+  [stage4-drat] 14/30 done, 1s elapsed
+  [stage4-drat] 15/30 done, 1s elapsed
+  [stage4-drat] 16/30 done, 1s elapsed
+  [stage4-drat] 17/30 done, 1s elapsed
+  [stage4-drat] 18/30 done, 1s elapsed
+  [stage4-drat] 19/30 done, 1s elapsed
+  [stage4-drat] 20/30 done, 1s elapsed
+  [stage4-drat] 21/30 done, 1s elapsed
+  [stage4-drat] 22/30 done, 2s elapsed
+  [stage4-drat] 23/30 done, 2s elapsed
+  [stage4-drat] 24/30 done, 2s elapsed
+  [stage4-drat] 25/30 done, 3s elapsed
+  [stage4-drat] 26/30 done, 3s elapsed
+  [stage4-drat] 27/30 done, 7s elapsed
+  [stage4-drat] 28/30 done, 12s elapsed
+  [stage4-drat] 29/30 done, 3829s elapsed
+  [stage4-drat] 30/30 done, 7202s elapsed
+stage4b done
+
+== summary
+wrote results/full/SUMMARY.md
+total wall time: 109814 s
+NOTE  16 ABC flow runs did not finish (timeout/unreadable)
+NOTE  init-agnostic ablation: 56/60 e-graphs contain unsound unions (expected > 0; this is the point of the ablation)
+NOTE  init-agnostic ablation: 43/60 certificates rejected by the checker (unsound rules are not in its library)
+NOTE  RESET HAZARD: ABC fell back to don't-care initial values and the output is NOT equivalent from reset on 618 runs: iscas89-s526/rand/mindelay_ret, iwls05-wb_dma/rand/mindelay_ret, iwls05-ac97_ctrl/rand/mindelay_ret, iscas89-s382/rand/chain k=2, iscas89-s382/rand/chain k=3, iscas89-s382/rand/chain k=4, iscas89-s382/rand/chain k=6, iscas89-s1488/zero/chain k=3 (research finding, see SUMMARY.md)
+FAIL  dc2 step not certified: iscas99-b18/zero/comb: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/zero/comb+retime: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/zero/comb+retime+ind: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/zero/comb+retime+ind|P1: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/zero/abl:ind+dc2, no saturation: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/zero/abl:no retiming rules: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/zero/abl:1 round: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/zero/abl:no dc2 between rounds: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/rand/comb: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/rand/comb+retime: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/rand/comb+retime+ind: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/rand/comb+retime+ind|P1: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/rand/abl:ind+dc2, no saturation: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/rand/abl:no retiming rules: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/rand/abl:1 round: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b18/rand/abl:no dc2 between rounds: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/zero/comb: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/zero/comb+retime: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/zero/comb+retime+ind: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/zero/comb+retime+ind|P1: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/zero/abl:ind+dc2, no saturation: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/zero/abl:no retiming rules: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/zero/abl:1 round: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/zero/abl:no dc2 between rounds: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/rand/comb: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/rand/comb+retime: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/rand/comb+retime+ind: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/rand/comb+retime+ind|P1: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/rand/abl:ind+dc2, no saturation: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/rand/abl:no retiming rules: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/rand/abl:1 round: CHECK_ERROR
+FAIL  dc2 step not certified: iscas99-b19/rand/abl:no dc2 between rounds: CHECK_ERROR
+CHECK: FAIL
